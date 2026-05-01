@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+*.egg-info/
+dist/
+build/
+
+# Node / frontend build
+node_modules/
+dashboard/web/dist/
+dashboard/web/.vite/
+
+# App data (local only — never commit)
+data/findmeahouse.db
+data/findmeahouse.db-journal
+data/findmeahouse.db-wal
+data/findmeahouse.db-shm
+data/images/
+data/logs/
+data/backups/
+data/geocode_cache.json
+data/config.json
+
+# Local config
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/
