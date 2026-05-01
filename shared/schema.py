@@ -103,7 +103,6 @@ class RawListing(BaseModel):
     rooms_text: str | None = None  # raw e.g. "2-soban", "2 + 1"
     bedrooms: int | None = None
     property_type_text: str | None = None
-    municipality: str | None = None
     municipality_text: str | None = None
     neighborhood_text: str | None = None
     address_text: str | None = None

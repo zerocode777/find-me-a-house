@@ -26,7 +26,7 @@ def test_raw_listing_minimal_valid():
         price_eur=185000,
         area_m2=65.0,
         rooms_text="2-soban",
-        municipality="Rijeka",
+        municipality_text="Rijeka",
         raw_data={"any": "json"},
     )
     assert raw.source_site == SourceSite.NJUSKALO
