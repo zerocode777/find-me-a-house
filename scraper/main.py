@@ -15,13 +15,31 @@ from scraper import server as scrape_server
 from scraper.http_client import PoliteClient
 from scraper.pipeline import PipelineConfig, ScraperPipeline
 from scraper.sources.base import SourceAdapter
+from scraper.sources.burza import BurzaAdapter
+from scraper.sources.crozilla import CrozillaAdapter
+from scraper.sources.dogma import DogmaAdapter
+from scraper.sources.dux import DuxAdapter
+from scraper.sources.index_oglasi import IndexOglasiAdapter
+from scraper.sources.nekretnine_hr import NekretnineHrAdapter
 from scraper.sources.njuskalo import NjuskaloAdapter
+from scraper.sources.plavi_oglasnik import PlaviOglasnikAdapter
+from scraper.sources.spatium import SpatiumAdapter
 from shared.db import init_db
 from shared.schema import SourceSite
 
 log = structlog.get_logger()
 
-ADAPTER_CLASSES: list[type[SourceAdapter]] = [NjuskaloAdapter]
+ADAPTER_CLASSES: list[type[SourceAdapter]] = [
+    NjuskaloAdapter,
+    IndexOglasiAdapter,
+    CrozillaAdapter,
+    PlaviOglasnikAdapter,
+    BurzaAdapter,
+    NekretnineHrAdapter,
+    SpatiumAdapter,
+    DuxAdapter,
+    DogmaAdapter,
+]
 
 
 def _build_adapters(client: PoliteClient, only: SourceSite | None) -> list[SourceAdapter]:
