@@ -1,0 +1,54 @@
+# Croatian → canonical enum mapping. Case-insensitive, longest match wins.
+
+heating:
+  central: [centralno, centralno grijanje, etažno + centralno]
+  gas: [plinsko, plin, plinsko grijanje]
+  electric: [struja, električno, klima uređaj]
+  etazno: [etažno, etazno, etažno grijanje]
+  heat_pump: [dizalica topline, toplinska pumpa]
+  none: [bez grijanja, nema grijanja]
+
+condition:
+  new_build: [novogradnja, nova gradnja, novoizgrađeno, u izgradnji]
+  renovated: [renovirano, obnovljeno, kompletno renovirano, nedavno renovirano]
+  good: [u dobrom stanju, useljivo, redovno održavano]
+  needs_renovation: [za adaptaciju, za renovaciju, potreban remont, staro stanje, za uređenje]
+
+property_type:
+  apartment: [stan, apartmen, dvosoban, trosoban, jednosoban]
+  house: [kuća, kuca, samostojeća kuća, obiteljska kuća, vila]
+  studio: [garsonijera, garsoniera, studio]
+  land: [zemljište, parcela, građevinsko zemljište]
+  commercial: [poslovni prostor, ured, lokal, skladište]
+  vacation_home: [apartman za odmor, vikendica]
+
+energy_class:
+  "A+": ["a+", "a +"]
+  A: ["a"]
+  B: ["b"]
+  C: ["c"]
+  D: ["d"]
+  E: ["e"]
+  F: ["f"]
+  G: ["g"]
+
+floor:
+  -2: [suteren]
+  -1: [visoko prizemlje, vp]
+  0: [prizemlje, pr]
+  attic: [potkrovlje, tavan, mansarda]
+
+listed_by:
+  agency: [agencija, posredstvom agencije]
+  private: [privatno, prodaje vlasnik, vlasnik]
+
+amenity:
+  sea_view: [pogled na more, more, morski pogled]
+  balcony: [balkon, balkonom]
+  terrace: [terasa, terasom]
+  garden: [vrt, vrtom, dvorište]
+  parking: [parking, parkirno mjesto]
+  garage: [garaža, garaze]
+  elevator: [lift, dizalo]
+  ac: [klima, klima uređaj]
+  pool: [bazen, bazenom]
