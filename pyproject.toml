@@ -40,6 +40,8 @@ ignore = ["E501"]
 include = ["shared", "scraper", "dashboard", "tests"]
 typeCheckingMode = "standard"
 pythonVersion = "3.12"
+venvPath = "."
+venv = ".venv"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
