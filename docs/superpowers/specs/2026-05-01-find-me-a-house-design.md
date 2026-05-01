@@ -1,4 +1,4 @@
-# find-me-a-house — Design Document
+u# find-me-a-house — Design Document
 
 **Date:** 2026-05-01
 **Status:** Approved (awaiting spec review)
