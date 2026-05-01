@@ -35,12 +35,12 @@ def test_raw_listing_minimal_valid():
 
 def test_raw_listing_url_required():
     with pytest.raises(ValidationError):
-        RawListing(
+        RawListing(  # pyright: ignore[reportCallIssue]
             source_site=SourceSite.NJUSKALO,
             source_listing_id="x",
             title="x",
             raw_data={},
-        )  # missing source_url
+        )  # missing source_url is the point of this test
 
 
 def test_listing_amenities_jsonable():
