@@ -1,12 +1,21 @@
 import pytest
+from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
+from sqlalchemy.pool import StaticPool
 
-from shared.db import init_db
+from shared.db import Base
 
 
 @pytest.fixture
 def db_session():
-    engine = init_db("sqlite:///:memory:")
+    # StaticPool + check_same_thread=False so TestClient (worker threads) can share the in-memory DB.
+    engine = create_engine(
+        "sqlite:///:memory:",
+        connect_args={"check_same_thread": False},
+        poolclass=StaticPool,
+        future=True,
+    )
+    Base.metadata.create_all(engine)
     session_factory = sessionmaker(bind=engine)
     session = session_factory()
     try:
