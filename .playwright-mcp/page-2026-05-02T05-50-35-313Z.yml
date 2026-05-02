@@ -1,0 +1,267 @@
+- generic [active] [ref=e1]:
+  - region "Ova web-stranica koristi kolačiće" [ref=e2]:
+    - generic [ref=e5]:
+      - heading "Ova web-stranica koristi kolačiće" [level=2] [ref=e6]
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - paragraph [ref=e9]: Kolačiće koristimo kako bi stranica radila kako treba, prikazivala vam relevantne oglase i pomogla nam razumjeti kako koristite Plavi Oglasnik. Za analizu i prikaz oglasa koristimo alate naših partnera za društvene mreže, oglašavanje i analitiku.
+          - paragraph [ref=e10]: Više o korištenju kolačića i obradi podataka možete pročitati u našim pravilima privatnosti.
+          - paragraph [ref=e11]:
+            - link "Politika kolačića" [ref=e12] [cursor=pointer]:
+              - /url: https://beta.oglasnik.hr/info/pravila-o-postupanju-s-kolacicima
+        - generic [ref=e13]:
+          - button "Prilagodi" [ref=e14] [cursor=pointer]
+          - button "Ne prihvaćam" [ref=e15] [cursor=pointer]
+          - button "Prihvaćam sve" [ref=e16] [cursor=pointer]
+  - main [ref=e18]:
+    - generic [ref=e19]:
+      - generic [ref=e21]:
+        - generic [ref=e22]:
+          - button "Sve Kategorije" [ref=e24] [cursor=pointer]:
+            - img [ref=e25]
+            - generic [ref=e27]: Sve Kategorije
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - link "Pomoć" [ref=e30] [cursor=pointer]:
+                - /url: /info/pomoc
+                - paragraph [ref=e31]: Pomoć
+              - button "Prijavi se" [ref=e33] [cursor=pointer]
+              - link "Registriraj se" [ref=e34] [cursor=pointer]:
+                - /url: /user/signup
+                - paragraph [ref=e35]: Registriraj se
+            - button [ref=e37] [cursor=pointer]:
+              - img [ref=e39]
+        - generic [ref=e41]:
+          - link "Olgasnik Oglasnik" [ref=e43] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e44]: Olgasnik
+            - img "Oglasnik" [ref=e45]
+          - generic [ref=e48]:
+            - textbox "Pretraži oglase" [ref=e49]
+            - generic [ref=e50]:
+              - button "Očisti" [ref=e51]
+              - img [ref=e52]
+          - button "Predaj oglas" [ref=e54] [cursor=pointer]:
+            - img [ref=e55]
+            - text: Predaj oglas
+      - generic [ref=e57]:
+        - link "Naslovnica /" [ref=e58] [cursor=pointer]:
+          - /url: /
+        - link "Nekretnine /" [ref=e59] [cursor=pointer]:
+          - /url: /nekretnine
+        - link "Stanovi /" [ref=e60] [cursor=pointer]:
+          - /url: /stanovi
+        - link "Prodaja" [ref=e61] [cursor=pointer]:
+          - /url: /stanovi-prodaja
+        - generic [ref=e62]: / PROJEKT UMAG - zgrada B stan 4, prizemlje
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - generic [ref=e65]:
+            - generic [ref=e66]:
+              - img [ref=e67]
+              - paragraph [ref=e69]: Super Top Oglas
+            - generic [ref=e71]:
+              - generic [ref=e73]:
+                - button [ref=e74] [cursor=pointer]:
+                  - img [ref=e75]
+                - button [ref=e77] [cursor=pointer]:
+                  - img [ref=e78]
+                - generic [ref=e81]:
+                  - img "Image 6781582 - 1" [ref=e83] [cursor=pointer]
+                  - img "Image 6781582 - 2" [ref=e85] [cursor=pointer]
+                  - img "Image 6781582 - 3" [ref=e87] [cursor=pointer]
+                  - img "Image 6781582 - 4" [ref=e89] [cursor=pointer]
+                  - img "Image 6781582 - 5" [ref=e91] [cursor=pointer]
+                  - img "Image 6781582 - 6" [ref=e93] [cursor=pointer]
+                  - img "Image 6781582 - 7" [ref=e95] [cursor=pointer]
+                  - img "Image 6781582 - 8" [ref=e97] [cursor=pointer]
+                  - img "Image 6781582 - 9" [ref=e99] [cursor=pointer]
+                  - img "Image 6781582 - 10" [ref=e101] [cursor=pointer]
+                  - img "Image 6781582 - 11" [ref=e103] [cursor=pointer]
+                  - img "Image 6781582 - 12" [ref=e105] [cursor=pointer]
+                  - img "Image 6781582 - 13" [ref=e107] [cursor=pointer]
+                  - img "Image 6781582 - 14" [ref=e109] [cursor=pointer]
+                  - img "Image 6781582 - 15" [ref=e111] [cursor=pointer]
+                  - img "Image 6781582 - 16" [ref=e113] [cursor=pointer]
+                  - img "Image 6781582 - 17" [ref=e115] [cursor=pointer]
+                  - img "Image 6781582 - 18" [ref=e117] [cursor=pointer]
+              - generic [ref=e120]:
+                - img "Thumbnail 6781582 - 1" [ref=e122]
+                - img "Thumbnail 6781582 - 2" [ref=e124]
+                - img "Thumbnail 6781582 - 3" [ref=e126]
+                - img "Thumbnail 6781582 - 4" [ref=e128]
+                - img "Thumbnail 6781582 - 5" [ref=e130]
+                - img "Thumbnail 6781582 - 6" [ref=e132]
+                - img "Thumbnail 6781582 - 7" [ref=e134]
+                - img "Thumbnail 6781582 - 8" [ref=e136]
+                - img "Thumbnail 6781582 - 9" [ref=e138]
+                - img "Thumbnail 6781582 - 10" [ref=e140]
+                - img "Thumbnail 6781582 - 11" [ref=e142]
+                - img "Thumbnail 6781582 - 12" [ref=e144]
+                - img "Thumbnail 6781582 - 13" [ref=e146]
+                - img "Thumbnail 6781582 - 14" [ref=e148]
+                - img "Thumbnail 6781582 - 15" [ref=e150]
+                - img "Thumbnail 6781582 - 16" [ref=e152]
+                - img "Thumbnail 6781582 - 17" [ref=e154]
+                - img "Thumbnail 6781582 - 18" [ref=e156]
+          - generic [ref=e157]:
+            - paragraph [ref=e158]: PROJEKT UMAG - zgrada B stan 4, prizemlje
+            - paragraph [ref=e159]: 162.412 €
+          - generic [ref=e162]:
+            - heading "Opis oglasa" [level=3] [ref=e163]
+            - generic [ref=e164]:
+              - generic [ref=e165]:
+                - generic [ref=e166]:
+                  - text: NOVOGRADNJA UMAG – MODERNI STANOVI NA TOP LOKACIJI, 600 m OD MORA
+                  - text: Predstavljamo Projekt Umag, ekskluzivnu novogradnju na jednoj od najboljih
+                - text: …
+              - generic [ref=e167]: "lokacija u Istri, idealnoj za stanovanje, odmor ili investiciju. Projekt se sastoji od 4 moderne stambene zgrade katnosti prizemlje + 9 katova, s ukupno 192 kvalitetno projektirana stana različitih kvadratura. Zgrade su opremljene podzemnim garažama koje osiguravaju siguran i komforan parking za stanare. - Izvrsna lokacija • Samo 600 metara od mora i uređenih plaža • Blizina svih sadržaja: trgovine, škole, vrtići, restorani, šetnice i sportski sadržaji • Mirna i atraktivna urbana zona Umaga U CIJENI URAČUNATO PARKIRNO MJESTO U GARAŽI - Plan gradnje • Početak gradnje: veljača 2026. • Završetak gradnje: lipanj 2028. - POSEBNA POGODNOST Za prvih 50 prodanih stanova odobravamo POPUST od 5%! Dodatni popusti od 2% - 8% za avansno plaćanje. Projekt Umag spaja modernu arhitekturu, vrhunsku lokaciju i dugoročnu vrijednost, što ga čini rijetkom prilikom na tržištu nekretnina u Istri. - Rezervirajte svoj stan na vrijeme i iskoristite povoljnije uvjete kupnje! Za više informacija, tlocrte i dostupne stanove – kontaktirajte nas već danas."
+              - button "Prikaži više" [ref=e168] [cursor=pointer]:
+                - paragraph [ref=e169]: Prikaži više
+                - img [ref=e170]
+          - generic [ref=e175]:
+            - paragraph [ref=e176]: Osnovni podaci
+            - generic [ref=e177]:
+              - generic [ref=e178]:
+                - paragraph [ref=e179]: Vrsta stana
+                - paragraph [ref=e181]: stan u zgradi
+              - generic [ref=e182]:
+                - paragraph [ref=e183]: Broj soba
+                - paragraph [ref=e185]: 1-sobni
+              - generic [ref=e186]:
+                - paragraph [ref=e187]: Površina
+                - paragraph [ref=e189]: 44 m²
+              - generic [ref=e190]:
+                - paragraph [ref=e191]: Tip gradnje
+                - paragraph [ref=e193]: novogradnja
+        - generic [ref=e194]:
+          - generic [ref=e195]:
+            - paragraph [ref=e196]:
+              - text: "Aktivan od:"
+              - generic [ref=e197]: 10.4.2026.
+            - paragraph [ref=e198]:
+              - text: "Oglas pregledan:"
+              - generic [ref=e199]: 2791 puta
+          - generic [ref=e200]:
+            - button "Spremi oglas" [ref=e202] [cursor=pointer]:
+              - generic [ref=e203]:
+                - img [ref=e204]
+                - generic [ref=e206]: Spremi oglas
+            - button "Podijeli oglas" [ref=e207] [cursor=pointer]:
+              - generic [ref=e208]:
+                - img [ref=e209]
+                - paragraph [ref=e214]: Podijeli oglas
+          - generic [ref=e216]:
+            - paragraph [ref=e217]: Oglašivač
+            - 'link "DOGMA NEKRETNINE d.o.o. DOGMA NEKRETNINE d.o.o. Korisnik od: 25.10.2018 Pogledaj sve oglase" [ref=e218] [cursor=pointer]':
+              - /url: /trgovina/dogmanekretnine
+              - generic [ref=e219]:
+                - generic [ref=e220]:
+                  - img "DOGMA NEKRETNINE d.o.o." [ref=e221]
+                  - generic [ref=e222]:
+                    - paragraph [ref=e223]: DOGMA NEKRETNINE d.o.o.
+                    - paragraph [ref=e224]: "Korisnik od: 25.10.2018"
+                - generic [ref=e225]:
+                  - paragraph [ref=e226]: Pogledaj sve oglase
+                  - img [ref=e227]
+            - button "Nazovi oglašivača" [ref=e232] [cursor=pointer]:
+              - img [ref=e233]
+              - text: Nazovi oglašivača
+          - generic [ref=e235]:
+            - heading "Lokacija oglasa" [level=3] [ref=e236]
+            - link "Hrvatska, Istarska, Umag Otvori u kartama" [ref=e237] [cursor=pointer]:
+              - /url: https://www.google.com/maps?q=Hrvatska,Istarska,Umag@45.43925826500000, 13.55405700000000
+              - generic [ref=e238]:
+                - generic [ref=e239]:
+                  - img [ref=e240]
+                  - paragraph [ref=e242]: Hrvatska, Istarska, Umag
+                - generic [ref=e244]:
+                  - paragraph [ref=e245]: Otvori u kartama
+                  - img [ref=e246]
+          - iframe [ref=e251]:
+            - generic [active] [ref=f41e1]:
+              - img [ref=f41e5] [cursor=pointer]
+              - button [ref=f41e8] [cursor=pointer]:
+                - img [ref=f41e9]
+              - link [ref=f41e17] [cursor=pointer]:
+                - /url: https://pagead2.googlesyndication.com/pcs/click?xai=AKAOjss4298Q0sQa1HerYzjuOoYea-eoqd2NcystPbZ6tmVoFMqbFdepBJDYfATm2iZ2vqEkje5OL30CQszkhO--d1l6iMOV9TDiPHdb821QFfeSm53CNPTkmUPzPEDcjWfMoEYdlOZk3i0mhpg37Du2OKLXX4ikf5u-kaIUL4aWQviSXiPrqTv2QqWkrSyNqosDdCdGZPtlx3HeqeIb8Bg4-Yt-XcRJbLezaZbRrM9wVSLCd7wI_DQVWRmliwpUC3A0Y6za7lHvdUEXT8qTVC7xnqb-6zPvtXs1acquuptbaTTh31Bt0IRhXVjMIZ6QNBYmrkjjJSoE72lu_lKl9MylhIhteOVF3zTNxlWk3eOwFCv74XWRdKRGxjbGHckSAnCb&sig=Cg0ArKJSzAiBQtZOJ7DhEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.smjestajradnika.hr/smjestaj/?utm_source=oglasnik_banner
+                - img [ref=f41e18]
+      - generic [ref=e255]:
+        - paragraph [ref=e257]: "Šifra oglasa: 6781582"
+        - link "Prijavi ovaj oglas" [ref=e258] [cursor=pointer]:
+          - /url: /oglas/report/6781582
+      - generic [ref=e259]:
+        - generic [ref=e260]:
+          - generic [ref=e261]:
+            - img "oglasnik" [ref=e262]
+            - generic [ref=e263]:
+              - link "Registracija" [ref=e264] [cursor=pointer]:
+                - /url: /user/signup
+              - link "Predaja oglasa" [ref=e265] [cursor=pointer]:
+                - /url: /predaja-oglasa
+              - link "Vaš kutak" [ref=e266] [cursor=pointer]:
+                - /url: /moj-kutak
+              - link "Cjenik" [ref=e267] [cursor=pointer]:
+                - /url: /info/cjenik
+              - link "O nama" [ref=e268] [cursor=pointer]:
+                - /url: /info/o-nama
+          - generic [ref=e269]:
+            - paragraph [ref=e270]: Sigurnost
+            - generic [ref=e271]:
+              - link "Sigurnost plaćanja" [ref=e272] [cursor=pointer]:
+                - /url: /info/sigurnost-placanja
+              - link "Uvjeti korištenja" [ref=e273] [cursor=pointer]:
+                - /url: /info/uvjeti-koristenja
+              - link "Privatnost podataka" [ref=e274] [cursor=pointer]:
+                - /url: /info/privatnost-podataka
+              - link "Politika kolačića" [ref=e275] [cursor=pointer]:
+                - /url: /info/pravila-o-postupanju-s-kolacicima
+              - link "Sigurnost" [ref=e276] [cursor=pointer]:
+                - /url: /info/sigurnost
+          - generic [ref=e277]:
+            - paragraph [ref=e278]: Pomoć
+            - generic [ref=e279]:
+              - link "Kontakt i podrška" [ref=e280] [cursor=pointer]:
+                - /url: /info/kontakt-i-podrska
+              - link "Zaboravljena lozinka" [ref=e281] [cursor=pointer]:
+                - /url: /user/pwdforgot
+              - link "Česta pitanja" [ref=e282] [cursor=pointer]:
+                - /url: /info/cesto-postavljana-pitanja
+              - link "Uvjeti kupnje" [ref=e283] [cursor=pointer]:
+                - /url: /info/uvjeti-kupnje
+              - link "Pomoć" [ref=e284] [cursor=pointer]:
+                - /url: /info/pomoc
+          - generic [ref=e285]:
+            - paragraph [ref=e286]: Grupacija
+            - generic [ref=e287]:
+              - generic [ref=e288]:
+                - link "Plavi Oglasnik" [ref=e289] [cursor=pointer]:
+                  - /url: /
+                - link "posao.hr" [ref=e290] [cursor=pointer]:
+                  - /url: https://www.posao.hr/
+                - link "auti.hr" [ref=e291] [cursor=pointer]:
+                  - /url: https://www.auti.hr/
+              - generic [ref=e292]:
+                - link [ref=e293] [cursor=pointer]:
+                  - /url: https://www.facebook.com/plavioglasnik
+                  - img [ref=e294]
+                - link [ref=e296] [cursor=pointer]:
+                  - /url: https://www.instagram.com/plavioglasnik/
+                  - img [ref=e297]
+                - link [ref=e299] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/oglasnik-d.o.o.
+                  - img [ref=e300]
+        - generic [ref=e303]:
+          - generic [ref=e304]:
+            - paragraph [ref=e305]: 1989-2026 © Oglasnik d.o.o. Sva prava pridržana. Sadržaj ove web stranice isključiva je odgovornost tvrtke Oglasnik d.o.o.
+            - paragraph [ref=e306]:
+              - text: Unaprijeđenje internetske stranice sufinancirala je Europska unija iz Kohezijskog fonda.
+              - link "Detalji projekta" [ref=e307] [cursor=pointer]:
+                - /url: /info/eu-projekt
+          - generic [ref=e308]:
+            - img "eu" [ref=e310]
+            - link "strukturni fondovi" [ref=e311] [cursor=pointer]:
+              - /url: https://eufondovi.gov.hr/
+              - img "strukturni fondovi" [ref=e312]
+            - img "esi fondovi 2014-2020 - operativne konkurentnost i kohezije" [ref=e314]
+  - alert [ref=e315]

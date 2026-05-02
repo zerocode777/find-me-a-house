@@ -14,7 +14,7 @@ def _read(name: str) -> str:
 def test_plavi_oglasnik_parse_extracts_core_fields():
     html = _read("listing_page.html")
     adapter = PlaviOglasnikAdapter(client=PoliteClient())
-    listing = adapter.parse(html, "https://www.plavioglasnik.hr/nekretnine/stan-rijeka-kantrida-12345")
+    listing = adapter.parse(html, "https://oglasnik.hr/stanovi-prodaja/projekt-umag-zgrada-b-stan-4-prizemlje-oglas-6781582")
     assert listing.source_site == SourceSite.PLAVI_OGLASNIK
     assert listing.title  # any non-empty
     assert listing.price_eur is not None and listing.price_eur > 0

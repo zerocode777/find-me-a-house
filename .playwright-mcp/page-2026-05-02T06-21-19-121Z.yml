@@ -1,0 +1,1262 @@
+- generic [active] [ref=e1]:
+  - dialog "This website uses cookies" [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e5]:
+        - img "logo" [ref=e7]
+        - link "Cookiebot by Usercentrics - opens in a new window" [ref=e8] [cursor=pointer]:
+          - /url: https://www.cookiebot.com/en/what-is-behind-powered-by-cookiebot/?utm_source=banner_cb&utm_medium=referral&utm_content=v2
+          - img [ref=e9]
+      - tabpanel "Consent" [ref=e36]:
+        - generic [ref=e38]:
+          - heading "This website uses cookies" [level=2] [ref=e39]
+          - generic [ref=e40]: We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services.
+        - generic [ref=e41]:
+          - group "Consent Selection" [ref=e47]:
+            - generic [ref=e48]: Consent Selection
+            - generic [ref=e49]:
+              - generic [ref=e50]:
+                - strong [ref=e52]: Necessary
+                - generic [ref=e53]:
+                  - checkbox "Necessary" [checked] [disabled]
+              - generic [ref=e54]:
+                - strong [ref=e56] [cursor=pointer]: Preferences
+                - switch "Preferences" [ref=e58] [cursor=pointer]
+              - generic [ref=e59]:
+                - strong [ref=e61] [cursor=pointer]: Statistics
+                - switch "Statistics" [ref=e63] [cursor=pointer]
+              - generic [ref=e64]:
+                - strong [ref=e66] [cursor=pointer]: Marketing
+                - switch "Marketing" [ref=e68] [cursor=pointer]
+          - link "Show details" [ref=e70] [cursor=pointer]:
+            - /url: "#"
+      - generic [ref=e74]:
+        - button "Deny" [ref=e75] [cursor=pointer]
+        - button "Allow selection" [ref=e76] [cursor=pointer]
+        - button "Allow all" [ref=e77] [cursor=pointer]
+  - generic [ref=e78]:
+    - banner [ref=e79]:
+      - generic [ref=e80]:
+        - generic [ref=e84]:
+          - link "Spatium nekretnine" [ref=e86] [cursor=pointer]:
+            - /url: https://spatium.hr/
+            - img "Spatium nekretnine" [ref=e87]
+          - generic [ref=e88]:
+            - navigation "Glavna navigacija":
+              - list [ref=e89]:
+                - listitem [ref=e90]:
+                  - link "Naslovnica" [ref=e91] [cursor=pointer]:
+                    - /url: https://spatium.hr/
+                - listitem [ref=e92]:
+                  - link "Prodaja" [ref=e93] [cursor=pointer]:
+                    - /url: "#"
+                  - list [ref=e94]:
+                    - listitem [ref=e95]:
+                      - link "Ekskluzivno u Spatiumu" [ref=e96] [cursor=pointer]:
+                        - /url: https://spatium.hr/prodaja/ekskluzivno-u-spatiumu
+                    - listitem [ref=e97]:
+                      - link "Novo u ponudi" [ref=e98] [cursor=pointer]:
+                        - /url: https://spatium.hr/prodaja/novo-u-ponudi
+                    - listitem [ref=e99]:
+                      - link "Stanovi" [ref=e100] [cursor=pointer]:
+                        - /url: https://spatium.hr/prodaja/stanovi
+                    - listitem [ref=e101]:
+                      - link "Kuće" [ref=e102] [cursor=pointer]:
+                        - /url: https://spatium.hr/prodaja/kuce
+                    - listitem [ref=e103]:
+                      - link " Zemljišta" [ref=e104] [cursor=pointer]:
+                        - /url: https://spatium.hr/prodaja/zemljista
+                      - list [ref=e105]:
+                        - listitem [ref=e106]:
+                          - link "Građevinska zemljišta" [ref=e107] [cursor=pointer]:
+                            - /url: https://spatium.hr/prodaja/zemljista/gradevinska-zemljista
+                        - listitem [ref=e108]:
+                          - link "Poljoprivredna zemljišta" [ref=e109] [cursor=pointer]:
+                            - /url: https://spatium.hr/prodaja/zemljista/poljoprivredna-zemljista
+                    - listitem [ref=e110]:
+                      - link "Poslovni prostori" [ref=e111] [cursor=pointer]:
+                        - /url: https://spatium.hr/prodaja/poslovni-prostori
+                    - listitem [ref=e112]:
+                      - link "Garaže" [ref=e113] [cursor=pointer]:
+                        - /url: https://spatium.hr/prodaja/garaze
+                - listitem [ref=e114]:
+                  - link "Najam" [ref=e115] [cursor=pointer]:
+                    - /url: "#"
+                  - list [ref=e116]:
+                    - listitem [ref=e117]:
+                      - link "Novo u ponudi" [ref=e118] [cursor=pointer]:
+                        - /url: https://spatium.hr/najam/novo-u-ponudi
+                    - listitem [ref=e119]:
+                      - link "Stanovi" [ref=e120] [cursor=pointer]:
+                        - /url: https://spatium.hr/najam/stanovi
+                    - listitem [ref=e121]:
+                      - link "Kuće" [ref=e122] [cursor=pointer]:
+                        - /url: https://spatium.hr/najam/kuce
+                    - listitem [ref=e123]:
+                      - link "Zemljišta" [ref=e124] [cursor=pointer]:
+                        - /url: https://spatium.hr/najam/zemljista
+                    - listitem [ref=e125]:
+                      - link "Poslovni prostori" [ref=e126] [cursor=pointer]:
+                        - /url: https://spatium.hr/najam/poslovni-prostori
+                    - listitem [ref=e127]:
+                      - link "Garaže" [ref=e128] [cursor=pointer]:
+                        - /url: https://spatium.hr/najam/garaze
+                - listitem [ref=e129]:
+                  - link "Turističke nekretnine" [ref=e130] [cursor=pointer]:
+                    - /url: https://spatium.hr/turisticke-nekretnine
+                  - list [ref=e131]:
+                    - listitem [ref=e132]:
+                      - link "Poslovni prostori" [ref=e133] [cursor=pointer]:
+                        - /url: https://spatium.hr/turisticke-nekretnine/poslovni-prostori
+                    - listitem [ref=e134]:
+                      - link "Kuće" [ref=e135] [cursor=pointer]:
+                        - /url: https://spatium.hr/turisticke-nekretnine/kuce
+                    - listitem [ref=e136]:
+                      - link "Zemljišta" [ref=e137] [cursor=pointer]:
+                        - /url: https://spatium.hr/turisticke-nekretnine/zemljista
+                    - listitem [ref=e138]:
+                      - link "Stanovi" [ref=e139] [cursor=pointer]:
+                        - /url: https://spatium.hr/turisticke-nekretnine/stanovi
+                - listitem [ref=e140]:
+                  - link "O nama" [ref=e141] [cursor=pointer]:
+                    - /url: "#"
+                  - list [ref=e142]:
+                    - listitem [ref=e143]:
+                      - link "O nama" [ref=e144] [cursor=pointer]:
+                        - /url: https://spatium.hr/o-nama/o-nama
+                    - listitem [ref=e145]:
+                      - link "Naš tim" [ref=e146] [cursor=pointer]:
+                        - /url: https://spatium.hr/o-nama/nas-tim
+                    - listitem [ref=e147]:
+                      - link "Blog" [ref=e148] [cursor=pointer]:
+                        - /url: https://spatium.hr/o-nama/blog
+                    - listitem [ref=e149]:
+                      - link "Mediji o nama" [ref=e150] [cursor=pointer]:
+                        - /url: https://spatium.hr/o-nama/mediji-o-nama
+                    - listitem [ref=e151]:
+                      - link "Opći uvjeti poslovanja" [ref=e152] [cursor=pointer]:
+                        - /url: https://spatium.hr/o-nama/opci-uvjeti-poslovanja
+                    - listitem [ref=e153]:
+                      - link "Zaštita osobnih podataka" [ref=e154] [cursor=pointer]:
+                        - /url: https://spatium.hr/o-nama/zastita-osobnih-podataka
+                - listitem [ref=e155]:
+                  - link "Karijera" [ref=e156] [cursor=pointer]:
+                    - /url: https://spatium.hr/karijera
+                - listitem [ref=e157]:
+                  - link "Prodajete nekretninu?" [ref=e158] [cursor=pointer]:
+                    - /url: https://spatium.hr/prodajete-nekretninu
+                  - list [ref=e159]:
+                    - listitem [ref=e160]:
+                      - link "Vrijednost vaše nekretnine" [ref=e161] [cursor=pointer]:
+                        - /url: https://spatium.hr/prodajete-nekretninu/vrijednost-vase-nekretnine
+                - listitem [ref=e162]:
+                  - link "Kontakt" [ref=e163] [cursor=pointer]:
+                    - /url: https://spatium.hr/kontakt
+          - list [ref=e165]:
+            - listitem [ref=e166]:
+              - link " hr" [ref=e167] [cursor=pointer]:
+                - /url: "#"
+          - link "" [ref=e169] [cursor=pointer]:
+            - /url: /listings/results?lightbox=1
+            - generic [ref=e170]: 
+        - generic:
+          - generic:
+            - generic:
+              - navigation "Glavna navigacija"
+        - text:         
+    - generic [ref=e172]:
+      - generic [ref=e175]:
+        - generic [ref=e177]:
+          - generic [ref=e179]:
+            - heading "Stanovi (1.053)" [level=1] [ref=e181]
+            - generic [ref=e184]:
+              - generic [ref=e185]:
+                - generic [ref=e186]: "Oglasa po stranici:"
+                - list [ref=e188]:
+                  - listitem [ref=e189]:
+                    - text: 
+                    - textbox "Zapisa po stranici" [ref=e190]: "24"
+              - generic [ref=e191]:
+                - generic [ref=e192]: "Posloži prema:"
+                - list [ref=e194]:
+                  - listitem [ref=e195]:
+                    - text: 
+                    - textbox "Posloži prema" [ref=e196]
+            - list [ref=e198]:
+              - listitem [ref=e199]:
+                - link "" [ref=e200] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e201]:
+                - link "" [ref=e202] [cursor=pointer]:
+                  - /url: "#"
+          - generic [ref=e204]:
+            - generic [ref=e205]:
+              - generic [ref=e207]:
+                - generic [ref=e208]:
+                  - strong [ref=e213]: 139.000€
+                  - list [ref=e216]:
+                    - listitem [ref=e217]:
+                      - link "Dodaj u favorite" [ref=e218] [cursor=pointer]:
+                        - /url: "#"
+                  - link "GORNJA VEŽICA, STAN S PANORAMSKIM POGLEDOM" [ref=e219] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/gornja-vezica-stan-s-panoramskim-pogledom
+                    - img "GORNJA VEŽICA, STAN S PANORAMSKIM POGLEDOM" [ref=e220]
+                - generic [ref=e221]:
+                  - generic [ref=e222]:
+                    - generic [ref=e223]:
+                      - generic [ref=e224]:
+                        - text: ":"
+                        - definition [ref=e225]: Stan ,
+                      - generic [ref=e226]:
+                        - text: ":"
+                        - definition [ref=e227]: Gornja Vežica - Rijeka
+                    - link "GORNJA VEŽICA, STAN S PANORAMSKIM POGLEDOM" [ref=e229] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/gornja-vezica-stan-s-panoramskim-pogledom
+                  - generic [ref=e231]: GORNJA VEŽICA, u ponudi je jednosoban stan površine ukupne 34 m², smješten na...
+                  - generic [ref=e234]:
+                    - generic [ref=e235]:
+                      - text: ":"
+                      - definition [ref=e236]: "1"
+                    - generic [ref=e237]:
+                      - text: ":"
+                      - definition [ref=e238]: "1"
+                    - generic [ref=e239]:
+                      - text: ":"
+                      - definition [ref=e240]:
+                        - text: 34 m
+                        - superscript [ref=e241]: "2"
+              - generic [ref=e243]:
+                - generic [ref=e244]:
+                  - strong [ref=e249]: 350.000€
+                  - list [ref=e252]:
+                    - listitem [ref=e253]:
+                      - link "Dodaj u favorite" [ref=e254] [cursor=pointer]:
+                        - /url: "#"
+                  - link "MARČELJEVA DRAGA, ETAŽA S OKUĆNICOM" [ref=e255] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/marceljeva-draga-etaza-s-okucnicom
+                    - img "MARČELJEVA DRAGA, ETAŽA S OKUĆNICOM" [ref=e256]
+                - generic [ref=e257]:
+                  - generic [ref=e258]:
+                    - generic [ref=e259]:
+                      - generic [ref=e260]:
+                        - text: ":"
+                        - definition [ref=e261]: Stan ,
+                      - generic [ref=e262]:
+                        - text: ":"
+                        - definition [ref=e263]: Marčeljeva Draga - Rijeka
+                    - link "MARČELJEVA DRAGA, ETAŽA S OKUĆNICOM" [ref=e265] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/marceljeva-draga-etaza-s-okucnicom
+                  - generic [ref=e267]: MARČELJEVA DRAGA, u ponudi imamo etažu u prizemlju na atraktivnoj lokaciji,...
+                  - generic [ref=e270]:
+                    - generic [ref=e271]:
+                      - text: ":"
+                      - definition [ref=e272]: "2"
+                    - generic [ref=e273]:
+                      - text: ":"
+                      - definition [ref=e274]: "2"
+                    - generic [ref=e275]:
+                      - text: ":"
+                      - definition [ref=e276]:
+                        - text: 126 m
+                        - superscript [ref=e277]: "2"
+              - generic [ref=e279]:
+                - generic [ref=e280]:
+                  - strong [ref=e285]: 240.000€
+                  - list [ref=e288]:
+                    - listitem [ref=e289]:
+                      - link "Dodaj u favorite" [ref=e290] [cursor=pointer]:
+                        - /url: "#"
+                  - link "GRBCI, STAN U OBITELJSKOJ KUĆI S OKUĆNICOM" [ref=e291] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/gornji-zamet-stan-u-obiteljskoj-kuci-s-okucnicom
+                    - img "GRBCI, STAN U OBITELJSKOJ KUĆI S OKUĆNICOM" [ref=e292]
+                - generic [ref=e293]:
+                  - generic [ref=e294]:
+                    - generic [ref=e295]:
+                      - generic [ref=e296]:
+                        - text: ":"
+                        - definition [ref=e297]: Stan ,
+                      - generic [ref=e298]:
+                        - text: ":"
+                        - definition [ref=e299]: Grbci - Rijeka
+                    - link "GRBCI, STAN U OBITELJSKOJ KUĆI S OKUĆNICOM" [ref=e301] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/gornji-zamet-stan-u-obiteljskoj-kuci-s-okucnicom
+                  - generic [ref=e303]: RIJEKA, GRBCI, u ponudi je trosoban stan površine 80 m2. Sastoji se od...
+                  - generic [ref=e306]:
+                    - generic [ref=e307]:
+                      - text: ":"
+                      - definition [ref=e308]: "3"
+                    - generic [ref=e309]:
+                      - text: ":"
+                      - definition [ref=e310]: "1"
+                    - generic [ref=e311]:
+                      - text: ":"
+                      - definition [ref=e312]:
+                        - text: 80 m
+                        - superscript [ref=e313]: "2"
+            - generic [ref=e314]:
+              - generic [ref=e316]:
+                - generic [ref=e317]:
+                  - strong [ref=e322]: 275.000€
+                  - list [ref=e325]:
+                    - listitem [ref=e326]:
+                      - link "Dodaj u favorite" [ref=e327] [cursor=pointer]:
+                        - /url: "#"
+                  - link "BRAJDA, RENOVIRANI DVOSOBNI STAN S BALKONOM" [ref=e328] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/brajda-renovirani-dvosobni-stan-s-balkonom
+                    - img "BRAJDA, RENOVIRANI DVOSOBNI STAN S BALKONOM" [ref=e329]
+                - generic [ref=e330]:
+                  - generic [ref=e331]:
+                    - generic [ref=e332]:
+                      - generic [ref=e333]:
+                        - text: ":"
+                        - definition [ref=e334]: Stan ,
+                      - generic [ref=e335]:
+                        - text: ":"
+                        - definition [ref=e336]: Brajda - Rijeka
+                    - link "BRAJDA, RENOVIRANI DVOSOBNI STAN S BALKONOM" [ref=e338] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/brajda-renovirani-dvosobni-stan-s-balkonom
+                  - generic [ref=e340]: BRAJDA, u ponudu smo dobili odličan, potpuno renovirani dvosobni stan s...
+                  - generic [ref=e343]:
+                    - generic [ref=e344]:
+                      - text: ":"
+                      - definition [ref=e345]: "2"
+                    - generic [ref=e346]:
+                      - text: ":"
+                      - definition [ref=e347]: "1"
+                    - generic [ref=e348]:
+                      - text: ":"
+                      - definition [ref=e349]:
+                        - text: 84,44 m
+                        - superscript [ref=e350]: "2"
+              - generic [ref=e352]:
+                - generic [ref=e353]:
+                  - strong [ref=e358]: 159.000€
+                  - list [ref=e361]:
+                    - listitem [ref=e362]:
+                      - link "Dodaj u favorite" [ref=e363] [cursor=pointer]:
+                        - /url: "#"
+                  - link "CRIKVENICA, STAN S PANORAMSKIM POGLEDOM NA MORE I BALKONOM" [ref=e364] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/crikvenica-stan-s-panoramskim-pogledom-na-more
+                    - img "CRIKVENICA, STAN S PANORAMSKIM POGLEDOM NA MORE I BALKONOM" [ref=e365]
+                - generic [ref=e366]:
+                  - generic [ref=e367]:
+                    - generic [ref=e368]:
+                      - generic [ref=e369]:
+                        - text: ":"
+                        - definition [ref=e370]: Stan ,
+                      - generic [ref=e371]:
+                        - text: ":"
+                        - definition [ref=e372]: Crikvenica
+                    - link "CRIKVENICA, STAN S PANORAMSKIM POGLEDOM NA MORE I BALKONOM" [ref=e374] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/crikvenica-stan-s-panoramskim-pogledom-na-more
+                  - generic [ref=e376]: CRIKVENICA, u ponudi je jednosoban stan površine 32,40 m2. Sastoji se od...
+                  - generic [ref=e379]:
+                    - generic [ref=e380]:
+                      - text: ":"
+                      - definition [ref=e381]: "1"
+                    - generic [ref=e382]:
+                      - text: ":"
+                      - definition [ref=e383]: "1"
+                    - generic [ref=e384]:
+                      - text: ":"
+                      - definition [ref=e385]:
+                        - text: 32,40 m
+                        - superscript [ref=e386]: "2"
+              - generic [ref=e388]:
+                - generic [ref=e389]:
+                  - strong [ref=e394]: 470.000€
+                  - list [ref=e397]:
+                    - listitem [ref=e398]:
+                      - link "Dodaj u favorite" [ref=e399] [cursor=pointer]:
+                        - /url: "#"
+                  - link "CENTAR, 3 STAMBENE JEDINICE NA SAMOM KORZU" [ref=e400] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/centar3
+                    - img "CENTAR, 3 STAMBENE JEDINICE NA SAMOM KORZU" [ref=e401]
+                - generic [ref=e402]:
+                  - generic [ref=e403]:
+                    - generic [ref=e404]:
+                      - generic [ref=e405]:
+                        - text: ":"
+                        - definition [ref=e406]: Stan ,
+                      - generic [ref=e407]:
+                        - text: ":"
+                        - definition [ref=e408]: Centar - Rijeka
+                    - link "CENTAR, 3 STAMBENE JEDINICE NA SAMOM KORZU" [ref=e410] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/centar3
+                  - generic [ref=e412]: CENTAR, u ponudi imamo vrhunski uređen stan smješten u samom centru Rijeke,...
+                  - generic [ref=e415]:
+                    - generic [ref=e416]:
+                      - text: ":"
+                      - definition [ref=e417]: "3"
+                    - generic [ref=e418]:
+                      - text: ":"
+                      - definition [ref=e419]:
+                        - text: 95,65 m
+                        - superscript [ref=e420]: "2"
+            - generic [ref=e421]:
+              - generic [ref=e423]:
+                - generic [ref=e424]:
+                  - strong [ref=e429]: 149.000€
+                  - list [ref=e432]:
+                    - listitem [ref=e433]:
+                      - link "Dodaj u favorite" [ref=e434] [cursor=pointer]:
+                        - /url: "#"
+                  - link "CRIKVENICA, STAN NA ODLIČNOJ LOKACIJI" [ref=e435] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/crikvenica-stan1777302761
+                    - img "CRIKVENICA, STAN NA ODLIČNOJ LOKACIJI" [ref=e436]
+                - generic [ref=e437]:
+                  - generic [ref=e438]:
+                    - generic [ref=e439]:
+                      - generic [ref=e440]:
+                        - text: ":"
+                        - definition [ref=e441]: Stan ,
+                      - generic [ref=e442]:
+                        - text: ":"
+                        - definition [ref=e443]: Crikvenica
+                    - link "CRIKVENICA, STAN NA ODLIČNOJ LOKACIJI" [ref=e445] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/crikvenica-stan1777302761
+                  - generic [ref=e447]: CRIKVENICA, u ponudi je stan na odličnoj lokaciji, blizu centra i mora....
+                  - generic [ref=e450]:
+                    - generic [ref=e451]:
+                      - text: ":"
+                      - definition [ref=e452]: "1"
+                    - generic [ref=e453]:
+                      - text: ":"
+                      - definition [ref=e454]: "1"
+                    - generic [ref=e455]:
+                      - text: ":"
+                      - definition [ref=e456]:
+                        - text: 36,75 m
+                        - superscript [ref=e457]: "2"
+              - generic [ref=e459]:
+                - generic [ref=e460]:
+                  - strong [ref=e465]: 270.000€
+                  - list [ref=e468]:
+                    - listitem [ref=e469]:
+                      - link "Dodaj u favorite" [ref=e470] [cursor=pointer]:
+                        - /url: "#"
+                  - link "PULA, DVOSOBAN STAN A1 U PRIZEMLJU 89.30 m2" [ref=e471] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/pula-dvosoban-stan-a1-u-prizemlju-8930-m2
+                    - img "PULA, DVOSOBAN STAN A1 U PRIZEMLJU 89.30 m2" [ref=e472]
+                - generic [ref=e473]:
+                  - generic [ref=e474]:
+                    - generic [ref=e475]:
+                      - generic [ref=e476]:
+                        - text: ":"
+                        - definition [ref=e477]: Stan ,
+                      - generic [ref=e478]:
+                        - text: ":"
+                        - definition [ref=e479]: Pula
+                    - link "PULA, DVOSOBAN STAN A1 U PRIZEMLJU 89.30 m2" [ref=e481] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/pula-dvosoban-stan-a1-u-prizemlju-8930-m2
+                  - generic [ref=e483]: PULA, u ponudi imamo stan u prizemlju stambene zgrade s četiri nadzemne i...
+                  - generic [ref=e486]:
+                    - generic [ref=e487]:
+                      - text: ":"
+                      - definition [ref=e488]: "2"
+                    - generic [ref=e489]:
+                      - text: ":"
+                      - definition [ref=e490]: "1"
+                    - generic [ref=e491]:
+                      - text: ":"
+                      - definition [ref=e492]:
+                        - text: 89,30 m
+                        - superscript [ref=e493]: "2"
+              - generic [ref=e495]:
+                - generic [ref=e496]:
+                  - strong [ref=e501]: 125.000€
+                  - list [ref=e504]:
+                    - listitem [ref=e505]:
+                      - link "Dodaj u favorite" [ref=e506] [cursor=pointer]:
+                        - /url: "#"
+                  - link "SELCE, CRIKVENICA, NOVOUREĐEN STAN" [ref=e507] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/selce-crikvenica-stan
+                    - img "SELCE, CRIKVENICA, NOVOUREĐEN STAN" [ref=e508]
+                - generic [ref=e509]:
+                  - generic [ref=e510]:
+                    - generic [ref=e511]:
+                      - generic [ref=e512]:
+                        - text: ":"
+                        - definition [ref=e513]: Stan ,
+                      - generic [ref=e514]:
+                        - text: ":"
+                        - definition [ref=e515]: Selce - Crikvenica
+                    - link "SELCE, CRIKVENICA, NOVOUREĐEN STAN" [ref=e517] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/selce-crikvenica-stan
+                  - generic [ref=e519]: SELCE, u ponudi je novouređen stan na dobroj lokaciji. Površine 42,91m2,...
+                  - generic [ref=e522]:
+                    - generic [ref=e523]:
+                      - text: ":"
+                      - definition [ref=e524]: "1"
+                    - generic [ref=e525]:
+                      - text: ":"
+                      - definition [ref=e526]: "1"
+                    - generic [ref=e527]:
+                      - text: ":"
+                      - definition [ref=e528]:
+                        - text: 42,91 m
+                        - superscript [ref=e529]: "2"
+            - generic [ref=e530]:
+              - generic [ref=e532]:
+                - generic [ref=e533]:
+                  - strong [ref=e538]: 225.000€
+                  - list [ref=e541]:
+                    - listitem [ref=e542]:
+                      - link "Dodaj u favorite" [ref=e543] [cursor=pointer]:
+                        - /url: "#"
+                  - link "NOVI VINODOLSKI, STAN NA ODLIČNOJ LOKACIJI BLIZU MORA" [ref=e544] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/kopija-od-novi-vinodolski-dvoetazni-stan-na-odlicnoj-lokaciji
+                    - img "NOVI VINODOLSKI, STAN NA ODLIČNOJ LOKACIJI BLIZU MORA" [ref=e545]
+                - generic [ref=e546]:
+                  - generic [ref=e547]:
+                    - generic [ref=e548]:
+                      - generic [ref=e549]:
+                        - text: ":"
+                        - definition [ref=e550]: Stan ,
+                      - generic [ref=e551]:
+                        - text: ":"
+                        - definition [ref=e552]: Novi Vinodolski
+                    - link "NOVI VINODOLSKI, STAN NA ODLIČNOJ LOKACIJI BLIZU MORA" [ref=e554] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/kopija-od-novi-vinodolski-dvoetazni-stan-na-odlicnoj-lokaciji
+                  - generic [ref=e556]: NOVI VINODOLSKI, u ponudi imamo stan koji se nalazi na prvom katu lijepe i...
+                  - generic [ref=e559]:
+                    - generic [ref=e560]:
+                      - text: ":"
+                      - definition [ref=e561]: "2"
+                    - generic [ref=e562]:
+                      - text: ":"
+                      - definition [ref=e563]: "1"
+                    - generic [ref=e564]:
+                      - text: ":"
+                      - definition [ref=e565]:
+                        - text: 40,04 m
+                        - superscript [ref=e566]: "2"
+              - generic [ref=e568]:
+                - generic [ref=e569]:
+                  - strong [ref=e574]: 416.000€
+                  - list [ref=e577]:
+                    - listitem [ref=e578]:
+                      - link "Dodaj u favorite" [ref=e579] [cursor=pointer]:
+                        - /url: "#"
+                  - link "VIŠKOVO, NOVOGRADNJA, OBITELJSKI STAN S POGLEDOM NA MORE" [ref=e580] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/viskovo-novogradnja-obiteljski-stan-s-pogledom-na-more
+                    - img "VIŠKOVO, NOVOGRADNJA, OBITELJSKI STAN S POGLEDOM NA MORE" [ref=e581]
+                - generic [ref=e582]:
+                  - generic [ref=e583]:
+                    - generic [ref=e584]:
+                      - generic [ref=e585]:
+                        - text: ":"
+                        - definition [ref=e586]: Stan ,
+                      - generic [ref=e587]:
+                        - text: ":"
+                        - definition [ref=e588]: Marčelji - Viškovo
+                    - link "VIŠKOVO, NOVOGRADNJA, OBITELJSKI STAN S POGLEDOM NA MORE" [ref=e590] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/viskovo-novogradnja-obiteljski-stan-s-pogledom-na-more
+                  - generic [ref=e592]: VIŠKOVO, u ponudi je prostran i funkcionalno raspoređen dvoetažni stan ukupne...
+                  - generic [ref=e595]:
+                    - generic [ref=e596]:
+                      - text: ":"
+                      - definition [ref=e597]: "3"
+                    - generic [ref=e598]:
+                      - text: ":"
+                      - definition [ref=e599]: "2"
+                    - generic [ref=e600]:
+                      - text: ":"
+                      - definition [ref=e601]:
+                        - text: 149 m
+                        - superscript [ref=e602]: "2"
+              - generic [ref=e604]:
+                - generic [ref=e605]:
+                  - strong [ref=e610]: 365.000€
+                  - list [ref=e613]:
+                    - listitem [ref=e614]:
+                      - link "Dodaj u favorite" [ref=e615] [cursor=pointer]:
+                        - /url: "#"
+                  - link "CENTAR, NAMJEŠTEN STAN" [ref=e616] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/centar-namjesten-stan
+                    - img "CENTAR, NAMJEŠTEN STAN" [ref=e617]
+                - generic [ref=e618]:
+                  - generic [ref=e619]:
+                    - generic [ref=e620]:
+                      - generic [ref=e621]:
+                        - text: ":"
+                        - definition [ref=e622]: Stan ,
+                      - generic [ref=e623]:
+                        - text: ":"
+                        - definition [ref=e624]: Centar - Rijeka
+                    - link "CENTAR, NAMJEŠTEN STAN" [ref=e626] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/centar-namjesten-stan
+                  - generic [ref=e628]: CENTAR, u ponudi imamo luksuzno uređen stan u samom srcu starog grada Rijeke,...
+                  - generic [ref=e631]:
+                    - generic [ref=e632]:
+                      - text: ":"
+                      - definition [ref=e633]: "2"
+                    - generic [ref=e634]:
+                      - text: ":"
+                      - definition [ref=e635]:
+                        - text: 64 m
+                        - superscript [ref=e636]: "2"
+            - generic [ref=e637]:
+              - generic [ref=e639]:
+                - generic [ref=e640]:
+                  - strong [ref=e645]: 312.000€
+                  - list [ref=e648]:
+                    - listitem [ref=e649]:
+                      - link "Dodaj u favorite" [ref=e650] [cursor=pointer]:
+                        - /url: "#"
+                  - link "SELCE, PRVI RED DO MORA, STAN S PANORAMSKIM POGLEDOM" [ref=e651] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/selce-prvi-red-do-mora-stan-s-panoramskim-pogledom
+                    - img "SELCE, PRVI RED DO MORA, STAN S PANORAMSKIM POGLEDOM" [ref=e652]
+                - generic [ref=e653]:
+                  - generic [ref=e654]:
+                    - generic [ref=e655]:
+                      - generic [ref=e656]:
+                        - text: ":"
+                        - definition [ref=e657]: Stan ,
+                      - generic [ref=e658]:
+                        - text: ":"
+                        - definition [ref=e659]: Selce - Crikvenica
+                    - link "SELCE, PRVI RED DO MORA, STAN S PANORAMSKIM POGLEDOM" [ref=e661] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/selce-prvi-red-do-mora-stan-s-panoramskim-pogledom
+                  - generic [ref=e663]: SELCE, u ponudi je atraktivan stan smješten u prvom redu do mora, na iznimnoj...
+                  - generic [ref=e666]:
+                    - generic [ref=e667]:
+                      - text: ":"
+                      - definition [ref=e668]: "2"
+                    - generic [ref=e669]:
+                      - text: ":"
+                      - definition [ref=e670]: "1"
+                    - generic [ref=e671]:
+                      - text: ":"
+                      - definition [ref=e672]:
+                        - text: 52,71 m
+                        - superscript [ref=e673]: "2"
+              - generic [ref=e675]:
+                - generic [ref=e676]:
+                  - strong [ref=e681]: 311.000€
+                  - list [ref=e684]:
+                    - listitem [ref=e685]:
+                      - link "Dodaj u favorite" [ref=e686] [cursor=pointer]:
+                        - /url: "#"
+                  - link "PULA, VERUDA, TROSOBAN STAN SA PANORAMSKIM POGLEDOM NA PULU I MORE" [ref=e687] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/pula-veruda-trosoban-stan-sa-panoramskim-pogledom-na-pulu-i-more
+                    - img "PULA, VERUDA, TROSOBAN STAN SA PANORAMSKIM POGLEDOM NA PULU I MORE" [ref=e688]
+                - generic [ref=e689]:
+                  - generic [ref=e690]:
+                    - generic [ref=e691]:
+                      - generic [ref=e692]:
+                        - text: ":"
+                        - definition [ref=e693]: Stan ,
+                      - generic [ref=e694]:
+                        - text: ":"
+                        - definition [ref=e695]: Veruda - Pula
+                    - link "PULA, VERUDA, TROSOBAN STAN SA PANORAMSKIM POGLEDOM NA PULU I MORE" [ref=e697] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/pula-veruda-trosoban-stan-sa-panoramskim-pogledom-na-pulu-i-more
+                  - generic [ref=e699]: PULA, VERUDA, u ponudi imamo fantastičan trosobni stan s panoramskim pogledom...
+                  - generic [ref=e702]:
+                    - generic [ref=e703]:
+                      - text: ":"
+                      - definition [ref=e704]: "3"
+                    - generic [ref=e705]:
+                      - text: ":"
+                      - definition [ref=e706]: "1"
+                    - generic [ref=e707]:
+                      - text: ":"
+                      - definition [ref=e708]:
+                        - text: 86 m
+                        - superscript [ref=e709]: "2"
+              - generic [ref=e711]:
+                - generic [ref=e712]:
+                  - strong [ref=e717]: 72.000€
+                  - list [ref=e720]:
+                    - listitem [ref=e721]:
+                      - link "Dodaj u favorite" [ref=e722] [cursor=pointer]:
+                        - /url: "#"
+                  - link "VIŠKOVO, MARINIĆI, JEDNOSOBAN STAN S DNEVNIM BORAVKOM" [ref=e723] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/viskovo-marinici-jednosoban-stan-s-dnevnim-boravkom
+                    - img "VIŠKOVO, MARINIĆI, JEDNOSOBAN STAN S DNEVNIM BORAVKOM" [ref=e724]
+                - generic [ref=e725]:
+                  - generic [ref=e726]:
+                    - generic [ref=e727]:
+                      - generic [ref=e728]:
+                        - text: ":"
+                        - definition [ref=e729]: Stan ,
+                      - generic [ref=e730]:
+                        - text: ":"
+                        - definition [ref=e731]: Marinići - Viškovo
+                    - link "VIŠKOVO, MARINIĆI, JEDNOSOBAN STAN S DNEVNIM BORAVKOM" [ref=e733] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/viskovo-marinici-jednosoban-stan-s-dnevnim-boravkom
+                  - generic [ref=e735]: VIŠKOVO, MARINIĆI, u ponudi je jednosoban stan s dnevnim boravkom, površine...
+                  - generic [ref=e738]:
+                    - generic [ref=e739]:
+                      - text: ":"
+                      - definition [ref=e740]: "1"
+                    - generic [ref=e741]:
+                      - text: ":"
+                      - definition [ref=e742]: "1"
+                    - generic [ref=e743]:
+                      - text: ":"
+                      - definition [ref=e744]:
+                        - text: 44,41 m
+                        - superscript [ref=e745]: "2"
+            - generic [ref=e746]:
+              - generic [ref=e748]:
+                - generic [ref=e749]:
+                  - strong [ref=e754]: 295.000€
+                  - list [ref=e757]:
+                    - listitem [ref=e758]:
+                      - link "Dodaj u favorite" [ref=e759] [cursor=pointer]:
+                        - /url: "#"
+                  - link "SUŠAK, TROSOBAN STAN U BLIZINI CENTRA" [ref=e760] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/susak-trosoban-stan-u-blizini-centra
+                    - img "SUŠAK, TROSOBAN STAN U BLIZINI CENTRA" [ref=e761]
+                - generic [ref=e762]:
+                  - generic [ref=e763]:
+                    - generic [ref=e764]:
+                      - generic [ref=e765]:
+                        - text: ":"
+                        - definition [ref=e766]: Stan ,
+                      - generic [ref=e767]:
+                        - text: ":"
+                        - definition [ref=e768]: Sušak - Rijeka
+                    - link "SUŠAK, TROSOBAN STAN U BLIZINI CENTRA" [ref=e770] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/susak-trosoban-stan-u-blizini-centra
+                  - generic [ref=e772]: SUŠAK, u ponudi je prostran, trosoban stan površine 92 m2. Sastoji se od...
+                  - generic [ref=e775]:
+                    - generic [ref=e776]:
+                      - text: ":"
+                      - definition [ref=e777]: "3"
+                    - generic [ref=e778]:
+                      - text: ":"
+                      - definition [ref=e779]: "1"
+                    - generic [ref=e780]:
+                      - text: ":"
+                      - definition [ref=e781]:
+                        - text: 92 m
+                        - superscript [ref=e782]: "2"
+              - generic [ref=e784]:
+                - generic [ref=e785]:
+                  - strong [ref=e790]: 255.000€
+                  - list [ref=e793]:
+                    - listitem [ref=e794]:
+                      - link "Dodaj u favorite" [ref=e795] [cursor=pointer]:
+                        - /url: "#"
+                  - link "VIŠKOVO, SARŠONI, ETAŽA KUĆE S OKUĆNICOM" [ref=e796] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/viskovo-sarsoni-etaza-kuce-s-okucnicoom
+                    - img "VIŠKOVO, SARŠONI, ETAŽA KUĆE S OKUĆNICOM" [ref=e797]
+                - generic [ref=e798]:
+                  - generic [ref=e799]:
+                    - generic [ref=e800]:
+                      - generic [ref=e801]:
+                        - text: ":"
+                        - definition [ref=e802]: Stan ,
+                      - generic [ref=e803]:
+                        - text: ":"
+                        - definition [ref=e804]: Saršoni - Viškovo
+                    - link "VIŠKOVO, SARŠONI, ETAŽA KUĆE S OKUĆNICOM" [ref=e806] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/viskovo-sarsoni-etaza-kuce-s-okucnicoom
+                  - generic [ref=e808]: VIŠKOVO SARŠONI, u ponudi je etaža obiteljske kuće, stambene površine 109...
+                  - generic [ref=e811]:
+                    - generic [ref=e812]:
+                      - text: ":"
+                      - definition [ref=e813]: "3"
+                    - generic [ref=e814]:
+                      - text: ":"
+                      - definition [ref=e815]: "1"
+                    - generic [ref=e816]:
+                      - text: ":"
+                      - definition [ref=e817]:
+                        - text: 109 m
+                        - superscript [ref=e818]: "2"
+              - generic [ref=e820]:
+                - generic [ref=e821]:
+                  - strong [ref=e826]: 169.000€
+                  - list [ref=e829]:
+                    - listitem [ref=e830]:
+                      - link "Dodaj u favorite" [ref=e831] [cursor=pointer]:
+                        - /url: "#"
+                  - link "KRNJEVO, JEDNOSOBAN STAN S POGLEDOM NA MORE" [ref=e832] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/krnjevo-jednosoban-stan-s-pogledom-na-more1
+                    - img "KRNJEVO, JEDNOSOBAN STAN S POGLEDOM NA MORE" [ref=e833]
+                - generic [ref=e834]:
+                  - generic [ref=e835]:
+                    - generic [ref=e836]:
+                      - generic [ref=e837]:
+                        - text: ":"
+                        - definition [ref=e838]: Stan ,
+                      - generic [ref=e839]:
+                        - text: ":"
+                        - definition [ref=e840]: Krnjevo - Rijeka
+                    - link "KRNJEVO, JEDNOSOBAN STAN S POGLEDOM NA MORE" [ref=e842] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/krnjevo-jednosoban-stan-s-pogledom-na-more1
+                  - generic [ref=e844]: KRNJEVO, u ponudi je jednosoban stan s balkonom s kojeg se pruža lijep pogled...
+                  - generic [ref=e847]:
+                    - generic [ref=e848]:
+                      - text: ":"
+                      - definition [ref=e849]: "1"
+                    - generic [ref=e850]:
+                      - text: ":"
+                      - definition [ref=e851]:
+                        - text: 32,25 m
+                        - superscript [ref=e852]: "2"
+            - generic [ref=e853]:
+              - generic [ref=e855]:
+                - generic [ref=e856]:
+                  - strong [ref=e861]: 180.000€
+                  - list [ref=e864]:
+                    - listitem [ref=e865]:
+                      - link "Dodaj u favorite" [ref=e866] [cursor=pointer]:
+                        - /url: "#"
+                  - link "POREČ, DVOSOBAN STAN NA 1. KATU" [ref=e867] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/porec-dvosoban-stan-na-1-katu
+                    - img "POREČ, DVOSOBAN STAN NA 1. KATU" [ref=e868]
+                - generic [ref=e869]:
+                  - generic [ref=e870]:
+                    - generic [ref=e871]:
+                      - generic [ref=e872]:
+                        - text: ":"
+                        - definition [ref=e873]: Stan ,
+                      - generic [ref=e874]:
+                        - text: ":"
+                        - definition [ref=e875]: Poreč
+                    - link "POREČ, DVOSOBAN STAN NA 1. KATU" [ref=e877] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/porec-dvosoban-stan-na-1-katu
+                  - generic [ref=e879]: POREČ, Mali Maj, u ponudi imamo stan smješten na 1. katu manje stambene...
+                  - generic [ref=e882]:
+                    - generic [ref=e883]:
+                      - text: ":"
+                      - definition [ref=e884]: "2"
+                    - generic [ref=e885]:
+                      - text: ":"
+                      - definition [ref=e886]: "1"
+                    - generic [ref=e887]:
+                      - text: ":"
+                      - definition [ref=e888]:
+                        - text: 58 m
+                        - superscript [ref=e889]: "2"
+              - generic [ref=e891]:
+                - generic [ref=e892]:
+                  - strong [ref=e897]: 178.000€
+                  - list [ref=e900]:
+                    - listitem [ref=e901]:
+                      - link "Dodaj u favorite" [ref=e902] [cursor=pointer]:
+                        - /url: "#"
+                  - link "PULA, JEDNOSOBAN STAN SA BALKONOM NA ODLIČNOJ LOKACIJI - IMA UPORABNU DOZVOLU" [ref=e903] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/pula-jednosoban-stan-sa-balkonom-na-odlicnoj-lokaciji-ima-uporabnu-dozvolu
+                    - img "PULA, JEDNOSOBAN STAN SA BALKONOM NA ODLIČNOJ LOKACIJI - IMA UPORABNU DOZVOLU" [ref=e904]
+                - generic [ref=e905]:
+                  - generic [ref=e906]:
+                    - generic [ref=e907]:
+                      - generic [ref=e908]:
+                        - text: ":"
+                        - definition [ref=e909]: Stan ,
+                      - generic [ref=e910]:
+                        - text: ":"
+                        - definition [ref=e911]: Vidikovac - Pula
+                    - link "PULA, JEDNOSOBAN STAN SA BALKONOM NA ODLIČNOJ LOKACIJI - IMA UPORABNU DOZVOLU" [ref=e913] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/pula-jednosoban-stan-sa-balkonom-na-odlicnoj-lokaciji-ima-uporabnu-dozvolu
+                  - generic [ref=e915]: PULA, VIDIKOVAC, u ponudi imamo komforan jednosobni stan s balkonom i...
+                  - generic [ref=e918]:
+                    - generic [ref=e919]:
+                      - text: ":"
+                      - definition [ref=e920]: "1"
+                    - generic [ref=e921]:
+                      - text: ":"
+                      - definition [ref=e922]: "1"
+                    - generic [ref=e923]:
+                      - text: ":"
+                      - definition [ref=e924]:
+                        - text: 60,23 m
+                        - superscript [ref=e925]: "2"
+              - generic [ref=e927]:
+                - generic [ref=e928]:
+                  - strong [ref=e933]: 240.000€
+                  - list [ref=e936]:
+                    - listitem [ref=e937]:
+                      - link "Dodaj u favorite" [ref=e938] [cursor=pointer]:
+                        - /url: "#"
+                  - link "CRIKVENICA, DRAMALJ, STAN S PANORAMSKIM POGLEDOM NA MORE" [ref=e939] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/dramalj-stan-s-panoramskim-pogledom-na-more
+                    - img "CRIKVENICA, DRAMALJ, STAN S PANORAMSKIM POGLEDOM NA MORE" [ref=e940]
+                - generic [ref=e941]:
+                  - generic [ref=e942]:
+                    - generic [ref=e943]:
+                      - generic [ref=e944]:
+                        - text: ":"
+                        - definition [ref=e945]: Stan ,
+                      - generic [ref=e946]:
+                        - text: ":"
+                        - definition [ref=e947]: Dramalj - Crikvenica
+                    - link "CRIKVENICA, DRAMALJ, STAN S PANORAMSKIM POGLEDOM NA MORE" [ref=e949] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/dramalj-stan-s-panoramskim-pogledom-na-more
+                  - generic [ref=e951]: CRIKVENICA, DRAMALJ, u ponudi imamo stan s panoramskim pogledom na more...
+                  - generic [ref=e954]:
+                    - generic [ref=e955]:
+                      - text: ":"
+                      - definition [ref=e956]: "2"
+                    - generic [ref=e957]:
+                      - text: ":"
+                      - definition [ref=e958]: "1"
+                    - generic [ref=e959]:
+                      - text: ":"
+                      - definition [ref=e960]:
+                        - text: 60,27 m
+                        - superscript [ref=e961]: "2"
+            - generic [ref=e962]:
+              - generic [ref=e964]:
+                - generic [ref=e965]:
+                  - strong [ref=e970]: 188.000€
+                  - list [ref=e973]:
+                    - listitem [ref=e974]:
+                      - link "Dodaj u favorite" [ref=e975] [cursor=pointer]:
+                        - /url: "#"
+                  - link "MEDULIN, STAN U PRIZEMLJU NOVOGRADNJE" [ref=e976] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/medulin-stan-u-prizemlju-novogradnje
+                    - img "MEDULIN, STAN U PRIZEMLJU NOVOGRADNJE" [ref=e977]
+                - generic [ref=e978]:
+                  - generic [ref=e979]:
+                    - generic [ref=e980]:
+                      - generic [ref=e981]:
+                        - text: ":"
+                        - definition [ref=e982]: Stan ,
+                      - generic [ref=e983]:
+                        - text: ":"
+                        - definition [ref=e984]: Medulin
+                    - link "MEDULIN, STAN U PRIZEMLJU NOVOGRADNJE" [ref=e986] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/medulin-stan-u-prizemlju-novogradnje
+                  - generic [ref=e988]: MEDULIN, u ponudi imamo stan u prizemlju novogradnje. Nalazi se u mirnom...
+                  - generic [ref=e991]:
+                    - generic [ref=e992]:
+                      - text: ":"
+                      - definition [ref=e993]: "1"
+                    - generic [ref=e994]:
+                      - text: ":"
+                      - definition [ref=e995]: "1"
+                    - generic [ref=e996]:
+                      - text: ":"
+                      - definition [ref=e997]:
+                        - text: 53 m
+                        - superscript [ref=e998]: "2"
+              - generic [ref=e1000]:
+                - generic [ref=e1001]:
+                  - strong [ref=e1006]: 150.735€
+                  - list [ref=e1009]:
+                    - listitem [ref=e1010]:
+                      - link "Dodaj u favorite" [ref=e1011] [cursor=pointer]:
+                        - /url: "#"
+                  - link "CRIKVENICA, MODERAN APARTMAN U CENTRU" [ref=e1012] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/novi-vinodolski-moderan-apartman-u-centru
+                    - img "CRIKVENICA, MODERAN APARTMAN U CENTRU" [ref=e1013]
+                - generic [ref=e1014]:
+                  - generic [ref=e1015]:
+                    - generic [ref=e1016]:
+                      - generic [ref=e1017]:
+                        - text: ":"
+                        - definition [ref=e1018]: Stan ,
+                      - generic [ref=e1019]:
+                        - text: ":"
+                        - definition [ref=e1020]: Crikvenica
+                    - link "CRIKVENICA, MODERAN APARTMAN U CENTRU" [ref=e1022] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/novi-vinodolski-moderan-apartman-u-centru
+                  - generic [ref=e1024]: CRIKVENICA - CENTAR, u ponudi imamo luksuzno opremljen apartman smješten u...
+                  - generic [ref=e1027]:
+                    - generic [ref=e1028]:
+                      - text: ":"
+                      - definition [ref=e1029]: "1"
+                    - generic [ref=e1030]:
+                      - text: ":"
+                      - definition [ref=e1031]: "1"
+                    - generic [ref=e1032]:
+                      - text: ":"
+                      - definition [ref=e1033]:
+                        - text: 23,19 m
+                        - superscript [ref=e1034]: "2"
+              - generic [ref=e1036]:
+                - generic [ref=e1037]:
+                  - strong [ref=e1042]: 240.000€
+                  - list [ref=e1045]:
+                    - listitem [ref=e1046]:
+                      - link "Dodaj u favorite" [ref=e1047] [cursor=pointer]:
+                        - /url: "#"
+                  - link "OPATIJA, DVOSOBAN STAN S PANORAMSKIM POGLEDOM NA MORE" [ref=e1048] [cursor=pointer]:
+                    - /url: https://spatium.hr/stan/opatija-dvosoban-stan-s-panoramskim-pogledom-na-more
+                    - img "OPATIJA, DVOSOBAN STAN S PANORAMSKIM POGLEDOM NA MORE" [ref=e1049]
+                - generic [ref=e1050]:
+                  - generic [ref=e1051]:
+                    - generic [ref=e1052]:
+                      - generic [ref=e1053]:
+                        - text: ":"
+                        - definition [ref=e1054]: Stan ,
+                      - generic [ref=e1055]:
+                        - text: ":"
+                        - definition [ref=e1056]: Zora - Opatija
+                    - link "OPATIJA, DVOSOBAN STAN S PANORAMSKIM POGLEDOM NA MORE" [ref=e1058] [cursor=pointer]:
+                      - /url: https://spatium.hr/stan/opatija-dvosoban-stan-s-panoramskim-pogledom-na-more
+                  - generic [ref=e1060]: OPATIJA, U ponudu smo dobili stan na jednoj od najpoželjnijih jadranskih...
+                  - generic [ref=e1063]:
+                    - generic [ref=e1064]:
+                      - text: ":"
+                      - definition [ref=e1065]: "2"
+                    - generic [ref=e1066]:
+                      - text: ":"
+                      - definition [ref=e1067]: "1"
+                    - generic [ref=e1068]:
+                      - text: ":"
+                      - definition [ref=e1069]:
+                        - text: 65 m
+                        - superscript [ref=e1070]: "2"
+          - generic [ref=e1072]:
+            - generic [ref=e1073]: "Prikazano: 1 - 24 od 1.053 oglas(a)"
+            - generic [ref=e1074]:
+              - text: "Stranice:"
+              - generic [ref=e1075]: "1"
+              - link "2" [ref=e1076] [cursor=pointer]:
+                - /url: https://spatium.hr/prodaja/stanovi?page=1
+              - link "3" [ref=e1077] [cursor=pointer]:
+                - /url: https://spatium.hr/prodaja/stanovi?page=2
+              - link "4" [ref=e1078] [cursor=pointer]:
+                - /url: https://spatium.hr/prodaja/stanovi?page=3
+              - link "5" [ref=e1079] [cursor=pointer]:
+                - /url: https://spatium.hr/prodaja/stanovi?page=4
+              - link "..." [ref=e1080] [cursor=pointer]:
+                - /url: https://spatium.hr/prodaja/stanovi?page=5
+              - link "44" [ref=e1081] [cursor=pointer]:
+                - /url: https://spatium.hr/prodaja/stanovi?page=43
+              - link "Sljedeća" [ref=e1082] [cursor=pointer]:
+                - /url: https://spatium.hr/prodaja/stanovi?page=1
+        - generic [ref=e1086]:
+          - search [ref=e1090]:
+            - generic [ref=e1091]:
+              - generic [ref=e1092]:
+                - list [ref=e1094]:
+                  - listitem [ref=e1095]:
+                    - text: 
+                    - textbox "Transakcija" [ref=e1096]: Za prodaju
+                - list [ref=e1098]:
+                  - listitem [ref=e1099]:
+                    - text: 
+                    - textbox "Vrsta nekretnine" [ref=e1100]: Stan
+                - generic [ref=e1101]:
+                  - textbox "Lokacija" [ref=e1102]
+                  - list:
+                    - listitem
+                - generic [ref=e1104]:
+                  - textbox "Cijena (od €)" [ref=e1106]
+                  - textbox "Cijena (do €)" [ref=e1108]
+                - generic [ref=e1110]:
+                  - textbox "Površina (od m²)" [ref=e1112]
+                  - textbox "Površina (do m²)" [ref=e1114]
+                - list [ref=e1116]:
+                  - listitem [ref=e1117]:
+                    - link " Spavaće sobe" [ref=e1118] [cursor=pointer]:
+                      - /url: "#"
+                    - text:      
+                - textbox "ID Kod" [ref=e1120]
+              - button "Pretraživanje" [ref=e1122] [cursor=pointer]:
+                - generic [ref=e1123]: Pretraživanje
+          - generic:         
+      - generic [ref=e1132]:
+        - heading "NAŠA PONUDA Istražite našu raznovrsnu ponudu nekretnina" [level=2] [ref=e1134]:
+          - generic [ref=e1135]: NAŠA PONUDA
+          - text: Istražite
+          - emphasis [ref=e1136]: našu
+          - text: raznovrsnu
+          - text: ponudu nekretnina
+        - list [ref=e1139]:
+          - listitem [ref=e1140]:
+            - link "Prodaja Pronađite dom ili investiciju za budućnost" [ref=e1141] [cursor=pointer]:
+              - /url: /listings/results?id_transaction=1
+              - strong [ref=e1142]: Prodaja
+              - text: Pronađite dom ili investiciju za budućnost
+          - listitem [ref=e1143]:
+            - link "Najam Unajmite idealan prostor za dom ili posao" [ref=e1144] [cursor=pointer]:
+              - /url: /listings/results?id_transaction=2
+              - strong [ref=e1145]: Najam
+              - text: Unajmite idealan prostor za dom ili posao
+          - listitem [ref=e1146]:
+            - link "Turističke Turističke nekretnine - od apartmana do vila" [ref=e1147] [cursor=pointer]:
+              - /url: /turisticke-nekretnine
+              - strong [ref=e1148]: Turističke
+              - text: Turističke nekretnine - od apartmana do vila
+    - contentinfo [ref=e1149]:
+      - generic [ref=e1151]:
+        - generic [ref=e1155]:
+          - generic [ref=e1156]:
+            - generic [ref=e1159]:
+              - heading "Prijavite se na naš newsletter!" [level=2] [ref=e1161]
+              - generic [ref=e1164]:
+                - generic [ref=e1166]: Budite u toku s najboljim ponudama na tržištu.
+                - generic [ref=e1168]:
+                  - textbox "E-mail" [ref=e1170]
+                  - button "Prijavi se" [ref=e1171] [cursor=pointer]:
+                    - generic [ref=e1172]: 
+            - generic [ref=e1177]:
+              - strong [ref=e1178]: E-mail
+              - link "info@spatium.hr" [ref=e1179] [cursor=pointer]:
+                - /url: mailto:info@spatium.hr
+            - list [ref=e1183]:
+              - listitem [ref=e1184]:
+                - link "" [ref=e1185] [cursor=pointer]:
+                  - /url: https://www.facebook.com/profile.php?id=100088172190500
+              - listitem [ref=e1186]:
+                - link "" [ref=e1187] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/spatium-nekretnine/
+              - listitem [ref=e1188]:
+                - link "" [ref=e1189] [cursor=pointer]:
+                  - /url: https://www.instagram.com/spatium_nekretnine/
+              - listitem [ref=e1190]:
+                - link [ref=e1191] [cursor=pointer]:
+                  - /url: https://www.tiktok.com/@spatium_nekretnine
+          - generic [ref=e1197]:
+            - generic [ref=e1198]:
+              - generic [ref=e1199]:
+                - strong [ref=e1200]: Poslovnica Rijeka
+                - link "+385 51 272 903" [ref=e1201] [cursor=pointer]:
+                  - /url: tel:+38551272903
+              - text: Šetalište Andrije Kačića Miošića 5
+              - text: 51000 Rijeka
+              - text: "Radno vrijeme:"
+              - text: "Pon - pet: 09:00 - 19:00h"
+              - text: "Sub: 09:00 - 13:00h"
+              - generic [ref=e1202]:
+                - strong [ref=e1203]: Poslovnica Crikvenica
+                - link "+385 51 452 479" [ref=e1204] [cursor=pointer]:
+                  - /url: tel:+38551452479
+              - text: Vinodolska 10
+              - text: 51260 Crikvenica
+              - text: "Radno vrijeme: prema dogovoru"
+              - generic [ref=e1205]:
+                - strong [ref=e1206]: Poslovnica Opatija
+                - link "+385 51 272 903" [ref=e1207] [cursor=pointer]:
+                  - /url: tel:+38551272903
+              - text: Trg Vladimira Gortana 4/2
+              - text: 51410 Opatija
+              - text: "Radno vrijeme: prema dogovoru"
+            - generic [ref=e1208]:
+              - generic [ref=e1209]:
+                - strong [ref=e1210]: Poslovnica Labin
+                - link "+385 51 272 903" [ref=e1211] [cursor=pointer]:
+                  - /url: tel:+38551272903
+              - text: Prilaz Vala 1
+              - text: 52220 Labin
+              - text: "Radno vrijeme: prema dogovoru"
+              - generic [ref=e1212]:
+                - strong [ref=e1213]: Poslovnica Pula
+                - link "+385 51 272 903" [ref=e1214] [cursor=pointer]:
+                  - /url: tel:+38551272903
+              - text: Krležina ulica 39
+              - text: 52100 Pula
+              - text: "Pon - pet: 09:00 - 19:00h"
+              - text: "Sub: 09:00 - 13:00h"
+              - generic [ref=e1215]:
+                - strong [ref=e1216]: Poslovnica Poreč
+                - link "+385 51 272 903" [ref=e1217] [cursor=pointer]:
+                  - /url: tel:+38551272903
+              - text: Partizanska 15
+              - text: 52440 Poreč
+              - text: "Radno vrijeme: prema dogovoru"
+        - navigation "Lokalna navigacija" [ref=e1238]:
+          - list [ref=e1239]:
+            - listitem [ref=e1240]:
+              - link "Prodaja" [ref=e1241] [cursor=pointer]:
+                - /url: "#"
+              - list [ref=e1242]:
+                - listitem [ref=e1243]:
+                  - link "Ekskluzivno u Spatiumu" [ref=e1244] [cursor=pointer]:
+                    - /url: https://spatium.hr/prodaja/ekskluzivno-u-spatiumu
+                - listitem [ref=e1245]:
+                  - link "Novo u ponudi" [ref=e1246] [cursor=pointer]:
+                    - /url: https://spatium.hr/prodaja/novo-u-ponudi
+                - listitem [ref=e1247]:
+                  - link "Stanovi" [ref=e1248] [cursor=pointer]:
+                    - /url: https://spatium.hr/prodaja/stanovi
+                - listitem [ref=e1249]:
+                  - link "Kuće" [ref=e1250] [cursor=pointer]:
+                    - /url: https://spatium.hr/prodaja/kuce
+                - listitem [ref=e1251]:
+                  - link "Zemljišta" [ref=e1252] [cursor=pointer]:
+                    - /url: https://spatium.hr/prodaja/zemljista
+                - listitem [ref=e1253]:
+                  - link "Poslovni prostori" [ref=e1254] [cursor=pointer]:
+                    - /url: https://spatium.hr/prodaja/poslovni-prostori
+                - listitem [ref=e1255]:
+                  - link "Garaže" [ref=e1256] [cursor=pointer]:
+                    - /url: https://spatium.hr/prodaja/garaze
+            - listitem [ref=e1257]:
+              - link "Najam" [ref=e1258] [cursor=pointer]:
+                - /url: "#"
+              - list [ref=e1259]:
+                - listitem [ref=e1260]:
+                  - link "Novo u ponudi" [ref=e1261] [cursor=pointer]:
+                    - /url: https://spatium.hr/najam/novo-u-ponudi
+                - listitem [ref=e1262]:
+                  - link "Stanovi" [ref=e1263] [cursor=pointer]:
+                    - /url: https://spatium.hr/najam/stanovi
+                - listitem [ref=e1264]:
+                  - link "Kuće" [ref=e1265] [cursor=pointer]:
+                    - /url: https://spatium.hr/najam/kuce
+                - listitem [ref=e1266]:
+                  - link "Zemljišta" [ref=e1267] [cursor=pointer]:
+                    - /url: https://spatium.hr/najam/zemljista
+                - listitem [ref=e1268]:
+                  - link "Poslovni prostori" [ref=e1269] [cursor=pointer]:
+                    - /url: https://spatium.hr/najam/poslovni-prostori
+                - listitem [ref=e1270]:
+                  - link "Garaže" [ref=e1271] [cursor=pointer]:
+                    - /url: https://spatium.hr/najam/garaze
+            - listitem [ref=e1272]:
+              - link "Turističke nekretnine" [ref=e1273] [cursor=pointer]:
+                - /url: https://spatium.hr/turisticke-nekretnine
+              - list [ref=e1274]:
+                - listitem [ref=e1275]:
+                  - link "Poslovni prostori" [ref=e1276] [cursor=pointer]:
+                    - /url: https://spatium.hr/turisticke-nekretnine/poslovni-prostori
+                - listitem [ref=e1277]:
+                  - link "Kuće" [ref=e1278] [cursor=pointer]:
+                    - /url: https://spatium.hr/turisticke-nekretnine/kuce
+                - listitem [ref=e1279]:
+                  - link "Zemljišta" [ref=e1280] [cursor=pointer]:
+                    - /url: https://spatium.hr/turisticke-nekretnine/zemljista
+                - listitem [ref=e1281]:
+                  - link "Stanovi" [ref=e1282] [cursor=pointer]:
+                    - /url: https://spatium.hr/turisticke-nekretnine/stanovi
+            - listitem [ref=e1283]:
+              - link "O nama" [ref=e1284] [cursor=pointer]:
+                - /url: "#"
+              - list [ref=e1285]:
+                - listitem [ref=e1286]:
+                  - link "O nama" [ref=e1287] [cursor=pointer]:
+                    - /url: https://spatium.hr/o-nama/o-nama
+                - listitem [ref=e1288]:
+                  - link "Naš tim" [ref=e1289] [cursor=pointer]:
+                    - /url: https://spatium.hr/o-nama/nas-tim
+                - listitem [ref=e1290]:
+                  - link "Blog" [ref=e1291] [cursor=pointer]:
+                    - /url: https://spatium.hr/o-nama/blog
+                - listitem [ref=e1292]:
+                  - link "Mediji o nama" [ref=e1293] [cursor=pointer]:
+                    - /url: https://spatium.hr/o-nama/mediji-o-nama
+                - listitem [ref=e1294]:
+                  - link "Opći uvjeti poslovanja" [ref=e1295] [cursor=pointer]:
+                    - /url: https://spatium.hr/o-nama/opci-uvjeti-poslovanja
+                - listitem [ref=e1296]:
+                  - link "Zaštita osobnih podataka" [ref=e1297] [cursor=pointer]:
+                    - /url: https://spatium.hr/o-nama/zastita-osobnih-podataka
+            - listitem [ref=e1298]:
+              - link "Prodajete nekretninu?" [ref=e1299] [cursor=pointer]:
+                - /url: https://spatium.hr/prodajete-nekretninu
+              - list [ref=e1300]:
+                - listitem [ref=e1301]:
+                  - link "Vrijednost vaše nekretnine" [ref=e1302] [cursor=pointer]:
+                    - /url: https://spatium.hr/prodajete-nekretninu/vrijednost-vase-nekretnine
+      - generic [ref=e1306]:
+        - generic [ref=e1307]:
+          - text: Copyright © 2026.
+          - link "Spatium nekretnine" [ref=e1308] [cursor=pointer]:
+            - /url: https://spatium.hr/
+          - text: ", Sva prava pridržana"
+        - generic [ref=e1310]:
+          - link "Nekretnine1" [ref=e1311] [cursor=pointer]:
+            - /url: https://nekretnine1.hr
+          - text: "- Program za agencije, Design by Hexcode"
+  - iframe [ref=e1312]:
+    

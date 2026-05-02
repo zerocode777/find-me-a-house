@@ -1,0 +1,405 @@
+- generic [ref=e1]:
+  - dialog "Dobro došli na Index.hr Upravljanje privolama" [ref=e4]:
+    - document [active] [ref=e5]:
+      - heading "Logo" [level=1] [ref=e7]
+      - generic [ref=e8]:
+        - paragraph [ref=e10]:
+          - text: Više o našim Pravilima privatnosti te Pravilima o korištenju kolačića možete pročitati
+          - link "ovdje" [ref=e11] [cursor=pointer]:
+            - /url: https://www.index.hr/uvjeti-koristenja#pravila-o-zastiti-privatnosti
+          - text: Uz Vaš pristanak, mi i naši partneri koristimo
+          - link "kolačiće" [ref=e12] [cursor=pointer]:
+            - /url: https://www.index.hr/uvjeti-koristenja#cookie-policy-msg
+          - text: ili slične tehnologije za pohranu, pristup i obradu osobnih podataka kao što su Vaša posjeta ovoj web stranici, IP adrese i identifikatori kolačića. Neki partneri ne traže Vaš pristanak za obradu Vaših podataka i oslanjaju se na svoj legitimni poslovni interes. Možete povući svoj pristanak ili se usprotiviti obradi podataka na temelju legitimnog interesa u bilo kojem trenutku klikom na
+          - link "\"Saznajte više\"" [ref=e13] [cursor=pointer]:
+            - /url: javascript:Didomi.preferences.show('purposes')
+          - text: ili u našim
+          - link "Pravilima o privatnosti" [ref=e14] [cursor=pointer]:
+            - /url: https://www.index.hr/uvjeti-koristenja#pravila-o-zastiti-privatnosti
+          - text: .
+        - paragraph [ref=e16]:
+          - heading "Mi i naši partneri obrađujemo podatke kako slijedi:" [level=2] [ref=e17]
+          - generic [ref=e18]: Personalizirano oglašavanje i sadržaj, mjerenje oglašavanja i sadržaja, uvidi u publiku i razvoj usluga, Pohrana i/ili pristup podacima na uređaju, Precizni geolokacijski podaci i identifikacija putem skeniranja uređaja
+        - button "Pogledajte naše 1061 partnerePogledajte listu naših 862 partnera." [ref=e19] [cursor=pointer]
+      - generic [ref=e20]:
+        - 'button "Saznajte više: Konfigurirajte svoje privole" [ref=e21] [cursor=pointer]': Saznajte više →
+        - 'button "Prihvati i zatvori: Prihvatite našu obradu podataka i zatvorite" [ref=e22] [cursor=pointer]': Prihvati i zatvori
+  - generic [ref=e24]:
+    - generic [ref=e26]:
+      - link "Index.hr" [ref=e28] [cursor=pointer]:
+        - /url: https://www.index.hr/
+        - img "Index.hr" [ref=e29]
+      - generic [ref=e30]:
+        - link "Spremljeni oglasiSpremljeni oglasi" [ref=e33] [cursor=pointer]:
+          - /url: /oglasi/spremljeni-oglasi
+          - generic [ref=e34]:
+            - img "Spremljeni oglasi" [ref=e35]
+            - text: Spremljeni oglasi
+        - button "Prijavi sePrijavi se" [ref=e37] [cursor=pointer]:
+          - img "Prijavi se" [ref=e38]
+          - text: Prijavi se
+        - button "Predaj oglas Predaj oglas" [ref=e39] [cursor=pointer]:
+          - img "Predaj oglas" [ref=e40]
+          - generic: Predaj oglas
+    - main [ref=e41]:
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - link "Logo" [ref=e44] [cursor=pointer]:
+            - /url: /oglasi/
+            - img "Logo" [ref=e45]
+          - generic [ref=e46]: Besplatni, sada i zauvijek.
+        - generic [ref=e49]:
+          - textbox "Upišite pojam" [ref=e50]
+          - img "x" [ref=e52]
+          - button "Traži" [ref=e53] [cursor=pointer]:
+            - img "Traži" [ref=e54]
+        - generic [ref=e56]:
+          - link "Automobili Automobili 18.290 oglasa" [ref=e58] [cursor=pointer]:
+            - /url: /oglasi/auto-moto/osobni-automobili
+            - img "Automobili" [ref=e59]
+            - generic [ref=e60]: Automobili
+            - generic [ref=e61]: 18.290 oglasa
+          - link "Prodaja stanova Prodaja stanova 65.880 oglasa" [ref=e63] [cursor=pointer]:
+            - /url: /oglasi/nekretnine/prodaja-stanova?searchQuery=%257B%2522category%2522%253A%2522prodaja-stanova%2522%257D
+            - img "Prodaja stanova" [ref=e64]
+            - generic [ref=e65]: Prodaja stanova
+            - generic [ref=e66]: 65.880 oglasa
+          - link "Prodaja kuća Prodaja kuća 52.065 oglasa" [ref=e68] [cursor=pointer]:
+            - /url: /oglasi/nekretnine/prodaja-kuca?searchQuery=%257B%2522category%2522%253A%2522prodaja-kuca%2522%257D
+            - img "Prodaja kuća" [ref=e69]
+            - generic [ref=e70]: Prodaja kuća
+            - generic [ref=e71]: 52.065 oglasa
+          - link "Strojevi i alati Strojevi i alati 10.184 oglasa" [ref=e73] [cursor=pointer]:
+            - /url: /oglasi/strojevi-alati
+            - img "Strojevi i alati" [ref=e74]
+            - generic [ref=e75]: Strojevi i alati
+            - generic [ref=e76]: 10.184 oglasa
+          - link "Nautika Nautika 1.701 oglas" [ref=e78] [cursor=pointer]:
+            - /url: /oglasi/nautika
+            - img "Nautika" [ref=e79]
+            - generic [ref=e80]: Nautika
+            - generic [ref=e81]: 1.701 oglas
+          - link "Sport i oprema Sport i oprema 34.519 oglasa" [ref=e83] [cursor=pointer]:
+            - /url: /oglasi/sport
+            - img "Sport i oprema" [ref=e84]
+            - generic [ref=e85]: Sport i oprema
+            - generic [ref=e86]: 34.519 oglasa
+        - generic [ref=e88]:
+          - link "Auto-moto Auto-moto30.219" [ref=e90] [cursor=pointer]:
+            - /url: /oglasi/auto-moto
+            - generic [ref=e91]:
+              - img "Auto-moto" [ref=e93]
+              - generic [ref=e95]: Auto-moto30.219
+          - link "Nekretnine Nekretnine194.587" [ref=e97] [cursor=pointer]:
+            - /url: /oglasi/nekretnine/prodaja-kuca?searchQuery=%257B%2522category%2522%253A%2522houses-for-sale%2522%257D
+            - generic [ref=e98]:
+              - img "Nekretnine" [ref=e100]
+              - generic [ref=e102]: Nekretnine194.587
+          - link "Turizam Turizam12.949" [ref=e104] [cursor=pointer]:
+            - /url: /oglasi/turizam/apartmani-sobe-kuce/pretraga$?searchQuery=%257B%2522module%2522%253A%2522turizam%2522%252C%2522category%2522%253A%2522apartmani-sobe-kuce%2522%252C%2522sortOption%2522%253A4%257D
+            - generic [ref=e105]:
+              - img "Turizam" [ref=e107]
+              - generic [ref=e109]: Turizam12.949
+          - link "Poslovi Poslovi90" [ref=e111] [cursor=pointer]:
+            - /url: /oglasi/poslovi
+            - generic [ref=e112]:
+              - img "Poslovi" [ref=e114]
+              - generic [ref=e116]: Poslovi90
+          - link "Strojevi i alati Strojevi i alati10.184" [ref=e118] [cursor=pointer]:
+            - /url: /oglasi/strojevi-alati
+            - generic [ref=e119]:
+              - img "Strojevi i alati" [ref=e121]
+              - generic [ref=e123]: Strojevi i alati10.184
+          - link "Sve za dom Sve za dom6.629" [ref=e125] [cursor=pointer]:
+            - /url: /oglasi/sve-za-dom
+            - generic [ref=e126]:
+              - img "Sve za dom" [ref=e128]
+              - generic [ref=e130]: Sve za dom6.629
+          - link "Životinje Životinje284" [ref=e132] [cursor=pointer]:
+            - /url: /oglasi/zivotinje
+            - generic [ref=e133]:
+              - img "Životinje" [ref=e135]
+              - generic [ref=e137]: Životinje284
+          - link "Nautika Nautika1.701" [ref=e139] [cursor=pointer]:
+            - /url: /oglasi/nautika
+            - generic [ref=e140]:
+              - img "Nautika" [ref=e142]
+              - generic [ref=e144]: Nautika1.701
+          - link "Odjeća i obuća Odjeća i obuća1.418" [ref=e146] [cursor=pointer]:
+            - /url: /oglasi/odjeca-obuca
+            - generic [ref=e147]:
+              - img "Odjeća i obuća" [ref=e149]
+              - generic [ref=e151]: Odjeća i obuća1.418
+          - link "Informatika Informatika549" [ref=e153] [cursor=pointer]:
+            - /url: /oglasi/informatika
+            - generic [ref=e154]:
+              - img "Informatika" [ref=e156]
+              - generic [ref=e158]: Informatika549
+          - link "Stvari Stvari2.775" [ref=e160] [cursor=pointer]:
+            - /url: /oglasi/stvari
+            - generic [ref=e161]:
+              - img "Stvari" [ref=e163]
+              - generic [ref=e165]: Stvari2.775
+          - link "Sport i oprema Sport i oprema34.519" [ref=e167] [cursor=pointer]:
+            - /url: /oglasi/sport
+            - generic [ref=e168]:
+              - img "Sport i oprema" [ref=e170]
+              - generic [ref=e172]: Sport i oprema34.519
+          - link "Usluge Usluge787" [ref=e174] [cursor=pointer]:
+            - /url: /oglasi/usluge
+            - generic [ref=e175]:
+              - img "Usluge" [ref=e177]
+              - generic [ref=e179]: Usluge787
+          - link "Mobiteli Mobiteli493" [ref=e181] [cursor=pointer]:
+            - /url: /oglasi/mobiteli
+            - generic [ref=e182]:
+              - img "Mobiteli" [ref=e184]
+              - generic [ref=e186]: Mobiteli493
+          - link "Audio, video, foto Audio, video, foto502" [ref=e188] [cursor=pointer]:
+            - /url: /oglasi/audio-video-foto
+            - generic [ref=e189]:
+              - img "Audio, video, foto" [ref=e191]
+              - generic [ref=e193]: Audio, video, foto502
+          - link "Ostalo Ostalo848" [ref=e195] [cursor=pointer]:
+            - /url: /oglasi/ostalo
+            - generic [ref=e196]:
+              - img "Ostalo" [ref=e198]
+              - generic [ref=e200]: Ostalo848
+          - link "Dječji svijet Dječji svijet2.302" [ref=e202] [cursor=pointer]:
+            - /url: /oglasi/djecji-svijet
+            - generic [ref=e203]:
+              - img "Dječji svijet" [ref=e205]
+              - generic [ref=e207]: Dječji svijet2.302
+          - link "Domaći proizvodi Domaći proizvodi78" [ref=e209] [cursor=pointer]:
+            - /url: /oglasi/domaci-proizvodi
+            - generic [ref=e210]:
+              - img "Domaći proizvodi" [ref=e212]
+              - generic [ref=e214]: Domaći proizvodi78
+        - generic [ref=e215]:
+          - generic [ref=e216]: Najnoviji oglasi
+          - generic [ref=e217]:
+            - 'link "ikona: left ikona: right -13% 02.05.2026. | Lepoglava Vw Polo 1.4 TDI 2006. GOD 238.000 KM 59 KW 2.350 € 2.700 €" [ref=e219] [cursor=pointer]':
+              - /url: /oglasi/auto-moto/osobni-automobili/oglas/vw-polo-1-4-tdi/7264836
+              - generic [ref=e220]:
+                - generic [ref=e221]:
+                  - generic [ref=e224]:
+                    - 'generic "ikona: left" [ref=e225]':
+                      - img [ref=e226]
+                    - 'generic "ikona: right" [ref=e234]':
+                      - img [ref=e235]
+                  - generic [ref=e237]: "-13%"
+                  - button [ref=e239]
+                - generic [ref=e240]:
+                  - generic [ref=e241]: 02.05.2026. | Lepoglava
+                  - generic [ref=e242]:
+                    - generic "Vw Polo 1.4 TDI" [ref=e244]
+                    - generic [ref=e246]:
+                      - generic "2006. GOD" [ref=e248]
+                      - generic "238.000 KM" [ref=e251]
+                      - generic "59 KW" [ref=e254]
+                  - generic [ref=e255]:
+                    - generic [ref=e256]: 2.350 €
+                    - generic [ref=e257]: 2.700 €
+            - 'link "ikona: left ikona: right 02.05.2026. | Velika Gorica CITROEN C3 1.0, REG. DO 03/2027., KLIMA, TEMPOMAT, **ODLIČAN** 2013. GOD 141.000 KM 50 KW 3.450 €" [ref=e259] [cursor=pointer]':
+              - /url: /oglasi/auto-moto/osobni-automobili/oglas/citroen-c3-1-0-reg-do-03-2027-klima-tempomat-odlican/7356609
+              - generic [ref=e260]:
+                - generic [ref=e261]:
+                  - generic [ref=e264]:
+                    - 'generic "ikona: left" [ref=e265]':
+                      - img [ref=e266]
+                    - 'generic "ikona: right" [ref=e274]':
+                      - img [ref=e275]
+                  - button [ref=e278]
+                - generic [ref=e279]:
+                  - generic [ref=e280]: 02.05.2026. | Velika Gorica
+                  - generic [ref=e281]:
+                    - generic "CITROEN C3 1.0, REG. DO 03/2027., KLIMA, TEMPOMAT, **ODLIČAN**" [ref=e283]
+                    - generic [ref=e285]:
+                      - generic "2013. GOD" [ref=e287]
+                      - generic "141.000 KM" [ref=e290]
+                      - generic "50 KW" [ref=e293]
+                  - generic [ref=e295]: 3.450 €
+            - 'link "ikona: left ikona: right 02.05.2026. | Peščenica - Žitnjak Stan Peščenica - Žitnjak (Ferenščica), 60m2, 2-sobni 60 M2 GOD 1986 2-SOBNI 700 €/mjesec" [ref=e297] [cursor=pointer]':
+              - /url: /oglasi/nekretnine/najam-stanova/oglas/stan-pescenica-zitnjak-ferenscica-60m2-2-sobni/7356608
+              - generic [ref=e298]:
+                - generic [ref=e299]:
+                  - generic [ref=e302]:
+                    - 'generic "ikona: left" [ref=e303]':
+                      - img [ref=e304]
+                    - 'generic "ikona: right" [ref=e312]':
+                      - img [ref=e313]
+                  - button [ref=e316]
+                - generic [ref=e317]:
+                  - generic [ref=e318]: 02.05.2026. | Peščenica - Žitnjak
+                  - generic [ref=e319]:
+                    - generic "Stan Peščenica - Žitnjak (Ferenščica), 60m2, 2-sobni" [ref=e321]
+                    - generic [ref=e323]:
+                      - generic "60 M2" [ref=e325]
+                      - generic "GOD 1986" [ref=e328]
+                      - generic "2-SOBNI" [ref=e331]
+                  - generic [ref=e333]: 700 €/mjesec
+            - 'link "ikona: left ikona: right -7% 02.05.2026. | Našice Kuća - Našice, Markovac Našički, Osječka 53/A -- Prilika 250 M2 GOD 1989 149.000 € 160.000 € YouTube 596 €/m2" [ref=e335] [cursor=pointer]':
+              - /url: /oglasi/nekretnine/prodaja-kuca/oglas/kuca-nasice-markovac-nasicki-osjecka-53-a-prilika/6402664
+              - generic [ref=e336]:
+                - generic [ref=e337]:
+                  - generic [ref=e340]:
+                    - 'generic "ikona: left" [ref=e341]':
+                      - img [ref=e342]
+                    - 'generic "ikona: right" [ref=e350]':
+                      - img [ref=e351]
+                  - generic [ref=e353]: "-7%"
+                  - button [ref=e355]
+                - generic [ref=e356]:
+                  - generic [ref=e357]: 02.05.2026. | Našice
+                  - generic [ref=e358]:
+                    - generic "Kuća - Našice, Markovac Našički, Osječka 53/A -- Prilika" [ref=e360]
+                    - generic [ref=e362]:
+                      - generic "250 M2" [ref=e364]
+                      - generic "GOD 1989" [ref=e367]
+                  - generic [ref=e368]:
+                    - generic [ref=e369]: 149.000 €
+                    - generic [ref=e370]: 160.000 €
+                    - img "YouTube" [ref=e371]
+                  - generic [ref=e372]:
+                    - text: 596 €/m
+                    - superscript [ref=e373]: "2"
+            - 'link "ikona: left ikona: right 02.05.2026. | Podravske Sesvete Audi A4 2,0TDI S–LINE,LED-XENON,NAVI,ALU FELGE,DRIVE ASIST- kao nov 2018. GOD 82.000 KM 1 KW 23.999 €" [ref=e375] [cursor=pointer]':
+              - /url: /oglasi/auto-moto/osobni-automobili/oglas/audi-a4-2-0tdi-sline-led-xenon-navi-alu-felge-drive-asist-kao-nov/7356607
+              - generic [ref=e376]:
+                - generic [ref=e377]:
+                  - generic [ref=e380]:
+                    - 'generic "ikona: left" [ref=e381]':
+                      - img [ref=e382]
+                    - 'generic "ikona: right" [ref=e390]':
+                      - img [ref=e391]
+                  - button [ref=e394]
+                - generic [ref=e395]:
+                  - generic [ref=e396]: 02.05.2026. | Podravske Sesvete
+                  - generic [ref=e397]:
+                    - generic "Audi A4 2,0TDI S–LINE,LED-XENON,NAVI,ALU FELGE,DRIVE ASIST- kao nov" [ref=e399]
+                    - generic [ref=e401]:
+                      - generic "2018. GOD" [ref=e403]
+                      - generic "82.000 KM" [ref=e406]
+                      - generic "1 KW" [ref=e409]
+                  - generic [ref=e411]: 23.999 €
+            - 'link "ikona: left ikona: right 02.05.2026. | Velika Gorica AUDI Q2 1.6 TDI S-tronic SPORT 2018g. Moguća zamjena za skuplje. 2018. GOD 225.000 KM 85 KW 14.900 €" [ref=e413] [cursor=pointer]':
+              - /url: /oglasi/auto-moto/osobni-automobili/oglas/audi-q2-1-6-tdi-s-tronic-sport-2018g-moguca-zamjena-za-skuplje/7356606
+              - generic [ref=e414]:
+                - generic [ref=e415]:
+                  - generic [ref=e418]:
+                    - 'generic "ikona: left" [ref=e419]':
+                      - img [ref=e420]
+                    - 'generic "ikona: right" [ref=e428]':
+                      - img [ref=e429]
+                  - button [ref=e432]
+                - generic [ref=e433]:
+                  - generic [ref=e434]: 02.05.2026. | Velika Gorica
+                  - generic [ref=e435]:
+                    - generic "AUDI Q2 1.6 TDI S-tronic SPORT 2018g. Moguća zamjena za skuplje." [ref=e437]
+                    - generic [ref=e439]:
+                      - generic "2018. GOD" [ref=e441]
+                      - generic "225.000 KM" [ref=e444]
+                      - generic "85 KW" [ref=e447]
+                  - generic [ref=e449]: 14.900 €
+            - 'link "ikona: left ikona: right 17.04.2026. | Perušić Citroen Berlingo XTR 1.6 HDI - Mini kamper + Posao + Reg 1 god 2011. GOD 340.000 KM 66 KW 6.500 €" [ref=e451] [cursor=pointer]':
+              - /url: /oglasi/auto-moto/osobni-automobili/oglas/citroen-berlingo-xtr-1-6-hdi-mini-kamper-posao-reg-1-god/7335522
+              - generic [ref=e452]:
+                - generic [ref=e453]:
+                  - generic [ref=e456]:
+                    - 'generic "ikona: left" [ref=e457]':
+                      - img [ref=e458]
+                    - 'generic "ikona: right" [ref=e466]':
+                      - img [ref=e467]
+                  - button [ref=e470]
+                - generic [ref=e471]:
+                  - generic [ref=e472]: 17.04.2026. | Perušić
+                  - generic [ref=e473]:
+                    - generic "Citroen Berlingo XTR 1.6 HDI - Mini kamper + Posao + Reg 1 god" [ref=e475]
+                    - generic [ref=e477]:
+                      - generic "2011. GOD" [ref=e479]
+                      - generic "340.000 KM" [ref=e482]
+                      - generic "66 KW" [ref=e485]
+                  - generic [ref=e487]: 6.500 €
+            - 'link "ikona: left ikona: right 02.05.2026. | Novi Vinodolski NOVI VINODOLSKI GRAĐEVINSKO ZEMLJIŠTE S PROJEKTOM ZA GRADNJU 539 M2 Stambeno 95.000 € 176 €/m2" [ref=e489] [cursor=pointer]':
+              - /url: /oglasi/nekretnine/prodaja-zemljista/oglas/novi-vinodolski-gradjevinsko-zemljiste-s-projektom-za-gradnju/7113395
+              - generic [ref=e490]:
+                - generic [ref=e491]:
+                  - generic [ref=e494]:
+                    - 'generic "ikona: left" [ref=e495]':
+                      - img [ref=e496]
+                    - 'generic "ikona: right" [ref=e504]':
+                      - img [ref=e505]
+                  - button [ref=e508]
+                - generic [ref=e509]:
+                  - generic [ref=e510]: 02.05.2026. | Novi Vinodolski
+                  - generic [ref=e511]:
+                    - generic "NOVI VINODOLSKI GRAĐEVINSKO ZEMLJIŠTE S PROJEKTOM ZA GRADNJU" [ref=e513]
+                    - generic [ref=e515]:
+                      - generic "539 M2" [ref=e517]
+                      - generic "Stambeno" [ref=e520]
+                  - generic [ref=e522]: 95.000 €
+                  - generic [ref=e523]:
+                    - text: 176 €/m
+                    - superscript [ref=e524]: "2"
+          - button "Vidi više" [ref=e526] [cursor=pointer]:
+            - generic: Vidi više
+      - generic [ref=e527]:
+        - generic [ref=e529]:
+          - img "Ukupno oglasa" [ref=e530]
+          - generic [ref=e531]: "301.257"
+          - generic [ref=e532]: Ukupno oglasa
+        - generic [ref=e534]:
+          - img "Ukupno trgovina" [ref=e535]
+          - generic [ref=e536]: "43.719"
+          - generic [ref=e537]: Ukupno trgovina
+        - generic [ref=e539]:
+          - img "Novih oglasa" [ref=e540]
+          - generic [ref=e541]: "2.246"
+          - generic [ref=e542]: Novih oglasa
+        - generic [ref=e544]:
+          - img "Registriranih korisnika" [ref=e545]
+          - generic [ref=e546]: "695.102"
+          - generic [ref=e547]: Registriranih korisnika
+      - 'button "ikona: message Prijedlog / Problem" [ref=e549] [cursor=pointer]':
+        - 'generic "ikona: message"':
+          - img
+        - generic: Prijedlog / Problem
+    - generic [ref=e551]:
+      - generic [ref=e552]:
+        - link "Logo" [ref=e554] [cursor=pointer]:
+          - /url: /oglasi/
+          - img "Logo" [ref=e555]
+        - generic [ref=e557]:
+          - generic [ref=e559]:
+            - generic [ref=e560]: Radno vrijeme korisničke podrške
+            - generic [ref=e561]:
+              - generic [ref=e562]: "Ponedjeljak – petak:"
+              - generic [ref=e563]: od 8 do 16 h
+              - generic [ref=e564]: "Vikendi, blagdani i praznici:"
+              - generic [ref=e565]: neradno
+          - link "E-mail oglasi@index.hr" [ref=e567] [cursor=pointer]:
+            - /url: mailto:oglasi@index.hr
+            - generic [ref=e568]:
+              - generic [ref=e569]: E-mail
+              - generic [ref=e570]: oglasi@index.hr
+          - button "Nazovi Nazovi podršku" [ref=e573] [cursor=pointer]:
+            - img "Nazovi" [ref=e574]
+            - generic [ref=e575]: Nazovi podršku
+        - generic [ref=e577]:
+          - generic [ref=e578]:
+            - link "Uvjeti korištenja" [ref=e580] [cursor=pointer]:
+              - /url: /oglasi/pomoc/uvjeti-koristenja
+            - link "Banner oglašavanje" [ref=e582] [cursor=pointer]:
+              - /url: /oglasi/pomoc/banner-oglasavanje
+            - link "Načini plaćanja" [ref=e584] [cursor=pointer]:
+              - /url: /oglasi/pomoc/nacini-placanja
+            - link "Pravila za predaju oglasa" [ref=e586] [cursor=pointer]:
+              - /url: /oglasi/pomoc/pravila-za-predaju-oglasa
+            - link "Često postavljana pitanja" [ref=e588] [cursor=pointer]:
+              - /url: /oglasi/pomoc/faq
+          - generic [ref=e589]:
+            - link "Pravila o privatnosti" [ref=e591] [cursor=pointer]:
+              - /url: /oglasi/pomoc/zastita-osobnih-podataka
+            - link "Index.hr" [ref=e592] [cursor=pointer]:
+              - /url: https://www.index.hr
+      - generic [ref=e593]: Index Oglasi Copyright © 2026

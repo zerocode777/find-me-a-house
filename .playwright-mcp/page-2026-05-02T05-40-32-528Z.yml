@@ -1,0 +1,1744 @@
+- generic [ref=e4]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - link "Crozilla Homepage" [ref=e8] [cursor=pointer]:
+          - /url: https://www.crozilla.com
+          - img [ref=e9]
+          - img [ref=e11]
+        - generic [ref=e13]:
+          - generic [ref=e15]:
+            - generic [ref=e16]:
+              - generic [ref=e17]: Rijeka
+              - button "Remove Area" [ref=e18] [cursor=pointer]:
+                - img [ref=e19]
+            - generic [ref=e21]: Traži
+            - textbox "Traži" [ref=e22]:
+              - /placeholder: ""
+          - generic:
+            - img
+      - generic [ref=e24]:
+        - link "Dodaj nekretninu" [ref=e25] [cursor=pointer]:
+          - /url: /page/addListing
+          - img [ref=e26]
+        - navigation "Language Switcher" [ref=e28]:
+          - generic [ref=e29]: Language Switcher
+          - list [ref=e30]:
+            - listitem [ref=e31]:
+              - generic [ref=e32]:
+                - text: HR
+                - img [ref=e33]
+        - navigation "Secondary Menu" [ref=e35]:
+          - generic [ref=e36]: Secondary Menu
+          - button "Secondary Navigation" [ref=e37] [cursor=pointer]:
+            - img [ref=e38]
+        - navigation [ref=e40]:
+          - button "User Profile" [ref=e41] [cursor=pointer]:
+            - img [ref=e42]
+  - main [ref=e44]:
+    - generic [ref=e45]:
+      - generic [ref=e47]:
+        - 'heading "Prodaja Stanova: Rijeka" [level=1] [ref=e48]'
+        - generic [ref=e49]:
+          - heading "3406 rezultata" [level=2] [ref=e51]
+          - button "Zadano sortiranje" [ref=e54] [cursor=pointer]:
+            - link "Zadano sortiranje" [ref=e55]:
+              - /url: "#"
+              - img [ref=e56]
+              - generic [ref=e58]: Zadano sortiranje
+              - img [ref=e59]
+        - article [ref=e61]:
+          - generic [ref=e62]:
+            - figure "Stan, 105m²" [ref=e63]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "25"
+                  - generic:
+                    - img
+              - link "Photo 1,Prodaja,Kuće - Stanovi,Stan, 105m²,Rijeka (Primorsko-goranska),€699.000 Item 1 of 25" [ref=e65] [cursor=pointer]:
+                - /url: /nekretnina/17975030
+                - generic [ref=e68]:
+                  - list [ref=e69]:
+                    - listitem [ref=e70]:
+                      - img "Photo 1,Prodaja,Kuće - Stanovi,Stan, 105m²,Rijeka (Primorsko-goranska),€699.000" [ref=e71]
+                    - listitem [ref=e72]:
+                      - img [ref=e73]
+                    - listitem [ref=e74]:
+                      - img [ref=e75]
+                    - listitem [ref=e76]:
+                      - img [ref=e77]
+                    - listitem [ref=e78]:
+                      - img [ref=e79]
+                    - listitem [ref=e80]:
+                      - img [ref=e81]
+                    - listitem [ref=e82]:
+                      - img [ref=e83]
+                    - listitem [ref=e84]:
+                      - img [ref=e85]
+                    - listitem [ref=e86]:
+                      - img [ref=e87]
+                    - listitem [ref=e88]:
+                      - img [ref=e89]
+                    - listitem [ref=e90]:
+                      - img [ref=e91]
+                    - listitem [ref=e92]:
+                      - img [ref=e93]
+                    - listitem [ref=e94]:
+                      - img [ref=e95]
+                    - listitem [ref=e96]:
+                      - img [ref=e97]
+                    - listitem [ref=e98]:
+                      - img [ref=e99]
+                    - listitem [ref=e100]:
+                      - img [ref=e101]
+                    - listitem [ref=e102]:
+                      - img [ref=e103]
+                    - listitem [ref=e104]:
+                      - img [ref=e105]
+                    - listitem [ref=e106]:
+                      - img [ref=e107]
+                    - listitem [ref=e108]:
+                      - img [ref=e109]
+                    - listitem [ref=e110]:
+                      - img [ref=e111]
+                    - listitem [ref=e112]:
+                      - img [ref=e113]
+                    - listitem [ref=e114]:
+                      - img [ref=e115]
+                    - listitem [ref=e116]:
+                      - img [ref=e117]
+                    - listitem [ref=e118]:
+                      - img [ref=e119]
+                  - generic:
+                    - button [ref=e120]:
+                      - img [ref=e121]
+                    - button [ref=e123]:
+                      - img [ref=e124]
+                  - generic [ref=e126]: Item 1 of 25
+              - generic [ref=e127]: Stan, 105m²
+            - generic [ref=e128]:
+              - generic [ref=e129]:
+                - generic [ref=e130]:
+                  - heading "Stan, 105m²" [level=3] [ref=e131]
+                  - heading "Rijeka (Primorsko-goranska)" [level=3] [ref=e132]
+                  - paragraph [ref=e133]: ODMAH USELJIVO - UPORABNA DOZVOLA Prekrasna luksuzna novogradnja - pametni stanovi na Pećinama, prvi red do mora. Novogradnja sa 3 suterenske etaže (ispod nivoa ceste) i 3 nadzemne etaže (prizemlje i dva kata). Kupac je oslobođen plaćanja poreza na promet nekretninama. Stan 2 = 97,83 m2/ su...
+                  - list [ref=e135]:
+                    - listitem "Kat" [ref=e136]:
+                      - img [ref=e137]
+                      - generic [ref=e140]: "1"
+                    - listitem "Sobe" [ref=e141]:
+                      - img [ref=e142]
+                      - generic [ref=e144]:
+                        - generic [ref=e145]: "2"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e146]:
+                      - img [ref=e147]
+                      - generic [ref=e149]:
+                        - generic [ref=e150]: "2"
+                        - text: kp
+                - generic [ref=e151]:
+                  - paragraph [ref=e153]: €699.000
+                  - list [ref=e155]:
+                    - listitem [ref=e156]:
+                      - button "Sakrij" [ref=e157] [cursor=pointer]:
+                        - img [ref=e158]
+                    - listitem [ref=e160]:
+                      - button "Dodaj u Omiljeno" [ref=e161] [cursor=pointer]:
+                        - img [ref=e162]
+                    - listitem [ref=e164]:
+                      - button "Pošalji poruku" [ref=e165] [cursor=pointer]:
+                        - img [ref=e166]
+              - link "Stan, 105m²" [ref=e168] [cursor=pointer]:
+                - /url: /nekretnina/17975030
+        - article [ref=e169]:
+          - generic [ref=e170]:
+            - figure "Stan, 68m²" [ref=e171]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "21"
+              - link "Photo 1,Prodaja,Kuće - Stanovi,Stan, 68m²,Rijeka (Primorsko-goranska),€260.000 Item 1 of 21" [ref=e173] [cursor=pointer]:
+                - /url: /nekretnina/19660532
+                - generic [ref=e176]:
+                  - list [ref=e177]:
+                    - listitem [ref=e178]:
+                      - img "Photo 1,Prodaja,Kuće - Stanovi,Stan, 68m²,Rijeka (Primorsko-goranska),€260.000" [ref=e179]
+                    - listitem [ref=e180]:
+                      - img [ref=e181]
+                    - listitem [ref=e182]:
+                      - img [ref=e183]
+                    - listitem [ref=e184]:
+                      - img [ref=e185]
+                    - listitem [ref=e186]:
+                      - img [ref=e187]
+                    - listitem [ref=e188]:
+                      - img [ref=e189]
+                    - listitem [ref=e190]:
+                      - img [ref=e191]
+                    - listitem [ref=e192]:
+                      - img [ref=e193]
+                    - listitem [ref=e194]:
+                      - img [ref=e195]
+                    - listitem [ref=e196]:
+                      - img [ref=e197]
+                    - listitem [ref=e198]:
+                      - img [ref=e199]
+                    - listitem [ref=e200]:
+                      - img [ref=e201]
+                    - listitem [ref=e202]:
+                      - img [ref=e203]
+                    - listitem [ref=e204]:
+                      - img [ref=e205]
+                    - listitem [ref=e206]:
+                      - img [ref=e207]
+                    - listitem [ref=e208]:
+                      - img [ref=e209]
+                    - listitem [ref=e210]:
+                      - img [ref=e211]
+                    - listitem [ref=e212]:
+                      - img [ref=e213]
+                    - listitem [ref=e214]:
+                      - img [ref=e215]
+                    - listitem [ref=e216]:
+                      - img [ref=e217]
+                    - listitem [ref=e218]:
+                      - img [ref=e219]
+                  - generic:
+                    - button [ref=e220]:
+                      - img [ref=e221]
+                    - button [ref=e223]:
+                      - img [ref=e224]
+                  - generic [ref=e226]: Item 1 of 21
+              - generic [ref=e227]: Stan, 68m²
+            - generic [ref=e228]:
+              - generic [ref=e229]:
+                - generic [ref=e230]:
+                  - heading "Stan, 68m²" [level=3] [ref=e231]
+                  - heading "Rijeka (Primorsko-goranska)" [level=3] [ref=e232]
+                  - paragraph [ref=e233]: Rijeka, Pećine - prodaja stana u blizini mora, 67,51m2! Prodaje se stan na atraktivnoj lokaciji u Rijeci, u naselju Pećine, ukupne površine 67,51 m. Stan se sastoji od predsoblja, kuhinje, kupaonice, tri sobe, loggie te pripadajuće drvarnice. Raspored prostorija je funkcionalan i pruža brojne mog...
+                  - list [ref=e235]:
+                    - listitem "Kat" [ref=e236]:
+                      - img [ref=e237]
+                      - generic [ref=e240]: "3"
+                    - listitem "Sobe" [ref=e241]:
+                      - img [ref=e242]
+                      - generic [ref=e244]:
+                        - generic [ref=e245]: "5"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e246]:
+                      - img [ref=e247]
+                      - generic [ref=e249]:
+                        - generic [ref=e250]: "1"
+                        - text: kp
+                - generic [ref=e251]:
+                  - paragraph [ref=e253]: €260.000
+                  - list [ref=e255]:
+                    - listitem [ref=e256]:
+                      - button "Sakrij" [ref=e257] [cursor=pointer]:
+                        - img [ref=e258]
+                    - listitem [ref=e260]:
+                      - button "Dodaj u Omiljeno" [ref=e261] [cursor=pointer]:
+                        - img [ref=e262]
+                    - listitem [ref=e264]:
+                      - button "Pošalji poruku" [ref=e265] [cursor=pointer]:
+                        - img [ref=e266]
+              - link "Stan, 68m²" [ref=e268] [cursor=pointer]:
+                - /url: /nekretnina/19660532
+        - article [ref=e269]:
+          - generic [ref=e270]:
+            - figure "Stan, 143m²" [ref=e271]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                  - generic:
+                    - img
+                    - generic: "21"
+              - link "Photo 1,Prodaja,Kuće - Stanovi,Stan, 143m²,Turan - Kantrida - Costabella (Rijeka),€850.000 Item 1 of 21" [ref=e273] [cursor=pointer]:
+                - /url: /nekretnina/19236338
+                - generic [ref=e276]:
+                  - list [ref=e277]:
+                    - listitem [ref=e278]:
+                      - img "Photo 1,Prodaja,Kuće - Stanovi,Stan, 143m²,Turan - Kantrida - Costabella (Rijeka),€850.000" [ref=e279]
+                    - listitem [ref=e280]:
+                      - img [ref=e281]
+                    - listitem [ref=e282]:
+                      - img [ref=e283]
+                    - listitem [ref=e284]:
+                      - img [ref=e285]
+                    - listitem [ref=e286]:
+                      - img [ref=e287]
+                    - listitem [ref=e288]:
+                      - img [ref=e289]
+                    - listitem [ref=e290]:
+                      - img [ref=e291]
+                    - listitem [ref=e292]:
+                      - img [ref=e293]
+                    - listitem [ref=e294]:
+                      - img [ref=e295]
+                    - listitem [ref=e296]:
+                      - img [ref=e297]
+                    - listitem [ref=e298]:
+                      - img [ref=e299]
+                    - listitem [ref=e300]:
+                      - img [ref=e301]
+                    - listitem [ref=e302]:
+                      - img [ref=e303]
+                    - listitem [ref=e304]:
+                      - img [ref=e305]
+                    - listitem [ref=e306]:
+                      - img [ref=e307]
+                    - listitem [ref=e308]:
+                      - img [ref=e309]
+                    - listitem [ref=e310]:
+                      - img [ref=e311]
+                    - listitem [ref=e312]:
+                      - img [ref=e313]
+                    - listitem [ref=e314]:
+                      - img [ref=e315]
+                    - listitem [ref=e316]:
+                      - img [ref=e317]
+                    - listitem [ref=e318]:
+                      - img [ref=e319]
+                  - generic:
+                    - button [ref=e320]:
+                      - img [ref=e321]
+                    - button [ref=e323]:
+                      - img [ref=e324]
+                  - generic [ref=e326]: Item 1 of 21
+              - generic [ref=e327]: Stan, 143m²
+            - generic [ref=e328]:
+              - generic [ref=e329]:
+                - generic [ref=e330]:
+                  - heading "Stan, 143m²" [level=3] [ref=e331]
+                  - heading "Turan - Kantrida - Costabella (Rijeka)" [level=3] [ref=e332]
+                  - paragraph [ref=e333]: Agencija za nekretnine Kaiser Immobilien iz Opatije stavlja na tržište stanove u manjoj dvojnoj višeobiteljskoj zgradi gdje se u fokus stavljaju moderna rješenja i visoka kvaliteta života. Projekt se nalazi na Biviju, zapadnom dijelu grada Rijeke, što je zbog odnosa na Rijeku, Opatiju, blizinu m...
+                  - list [ref=e335]:
+                    - listitem "Kat" [ref=e336]:
+                      - img [ref=e337]
+                      - generic [ref=e340]: "2"
+                    - listitem "Sobe" [ref=e341]:
+                      - img [ref=e342]
+                      - generic [ref=e344]:
+                        - generic [ref=e345]: "4"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e346]:
+                      - img [ref=e347]
+                      - generic [ref=e349]:
+                        - generic [ref=e350]: "2"
+                        - text: kp
+                - generic [ref=e351]:
+                  - paragraph [ref=e353]: €850.000
+                  - list [ref=e355]:
+                    - listitem [ref=e356]:
+                      - button "Sakrij" [ref=e357] [cursor=pointer]:
+                        - img [ref=e358]
+                    - listitem [ref=e360]:
+                      - button "Dodaj u Omiljeno" [ref=e361] [cursor=pointer]:
+                        - img [ref=e362]
+                    - listitem [ref=e364]:
+                      - button "Pošalji poruku" [ref=e365] [cursor=pointer]:
+                        - img [ref=e366]
+              - link "Stan, 143m²" [ref=e368] [cursor=pointer]:
+                - /url: /nekretnina/19236338
+        - article [ref=e369]:
+          - generic [ref=e370]:
+            - figure "Stan, 81m²" [ref=e371]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "25"
+              - link "Photo 1,Prodaja,Kuće - Stanovi,Stan, 81m²,Turan - Kantrida - Costabella (Rijeka),€446.000 Item 1 of 25" [ref=e373] [cursor=pointer]:
+                - /url: /nekretnina/19193606
+                - generic [ref=e376]:
+                  - list [ref=e377]:
+                    - listitem [ref=e378]:
+                      - img "Photo 1,Prodaja,Kuće - Stanovi,Stan, 81m²,Turan - Kantrida - Costabella (Rijeka),€446.000" [ref=e379]
+                    - listitem [ref=e380]:
+                      - img [ref=e381]
+                    - listitem [ref=e382]:
+                      - img [ref=e383]
+                    - listitem [ref=e384]:
+                      - img [ref=e385]
+                    - listitem [ref=e386]:
+                      - img [ref=e387]
+                    - listitem [ref=e388]:
+                      - img [ref=e389]
+                    - listitem [ref=e390]:
+                      - img [ref=e391]
+                    - listitem [ref=e392]:
+                      - img [ref=e393]
+                    - listitem [ref=e394]:
+                      - img [ref=e395]
+                    - listitem [ref=e396]:
+                      - img [ref=e397]
+                    - listitem [ref=e398]:
+                      - img [ref=e399]
+                    - listitem [ref=e400]:
+                      - img [ref=e401]
+                    - listitem [ref=e402]:
+                      - img [ref=e403]
+                    - listitem [ref=e404]:
+                      - img [ref=e405]
+                    - listitem [ref=e406]:
+                      - img [ref=e407]
+                    - listitem [ref=e408]:
+                      - img [ref=e409]
+                    - listitem [ref=e410]:
+                      - img [ref=e411]
+                    - listitem [ref=e412]:
+                      - img [ref=e413]
+                    - listitem [ref=e414]:
+                      - img [ref=e415]
+                    - listitem [ref=e416]:
+                      - img [ref=e417]
+                    - listitem [ref=e418]:
+                      - img [ref=e419]
+                    - listitem [ref=e420]:
+                      - img [ref=e421]
+                    - listitem [ref=e422]:
+                      - img [ref=e423]
+                    - listitem [ref=e424]:
+                      - img [ref=e425]
+                    - listitem [ref=e426]:
+                      - img [ref=e427]
+                  - generic:
+                    - button [ref=e428]:
+                      - img [ref=e429]
+                    - button [ref=e431]:
+                      - img [ref=e432]
+                  - generic [ref=e434]: Item 1 of 25
+              - generic [ref=e435]: Stan, 81m²
+            - generic [ref=e436]:
+              - generic [ref=e437]:
+                - generic [ref=e438]:
+                  - heading "Stan, 81m²" [level=3] [ref=e439]
+                  - heading "Turan - Kantrida - Costabella (Rijeka)" [level=3] [ref=e440]
+                  - paragraph [ref=e441]: U ekskluzivnu ponudu dobili smo stan koji se sastoji od ulaznog hodnika (7,39 m2), kupaonice (4,06 m2), kuhinje, blagovaonice i dnevnog boravka (27,84 m2), dvije spavaće sobe (10,27 m2 i 10,28 m2), dvije terase (6,06 i 10,80 m2), uređene okućnice (67,04 m2), garažnog parkirnog mjesta (15,53 m2) i...
+                  - list [ref=e443]:
+                    - listitem "Kat" [ref=e444]:
+                      - img [ref=e445]
+                      - generic [ref=e448]: VP
+                    - listitem "Sobe" [ref=e449]:
+                      - img [ref=e450]
+                      - generic [ref=e452]:
+                        - generic [ref=e453]: "3"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e454]:
+                      - img [ref=e455]
+                      - generic [ref=e457]:
+                        - generic [ref=e458]: "1"
+                        - text: kp
+                - generic [ref=e459]:
+                  - paragraph [ref=e461]: €446.000
+                  - list [ref=e463]:
+                    - listitem [ref=e464]:
+                      - button "Sakrij" [ref=e465] [cursor=pointer]:
+                        - img [ref=e466]
+                    - listitem [ref=e468]:
+                      - button "Dodaj u Omiljeno" [ref=e469] [cursor=pointer]:
+                        - img [ref=e470]
+                    - listitem [ref=e472]:
+                      - button "Pošalji poruku" [ref=e473] [cursor=pointer]:
+                        - img [ref=e474]
+              - link "Stan, 81m²" [ref=e476] [cursor=pointer]:
+                - /url: /nekretnina/19193606
+        - article [ref=e477]:
+          - generic [ref=e478]:
+            - figure "Stan, 80m²" [ref=e479]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "13"
+              - generic [ref=e481]: Stan, 80m²
+            - generic [ref=e482]:
+              - generic [ref=e483]:
+                - generic [ref=e484]:
+                  - heading "Stan, 80m²" [level=3] [ref=e485]
+                  - heading "Trsat - Krimeja (Rijeka)" [level=3] [ref=e486]
+                  - paragraph [ref=e487]: Kaiser Immobilien agencija u svoju ponudu stavlja elegantan i potpuno adaptiran stan površine 77,04 m², smješten u prizemlju kvalitetne starije zgrade koja odiše šarmom nekadašnjih gradskih vila. Uz stan dolazi i pripadajuća ostava od 3,82 m², što prostoru dodatno povećava funkcionalnost i prakt...
+                  - list [ref=e489]:
+                    - listitem "Sobe" [ref=e490]:
+                      - img [ref=e491]
+                      - generic [ref=e493]:
+                        - generic [ref=e494]: "3"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e495]:
+                      - img [ref=e496]
+                      - generic [ref=e498]:
+                        - generic [ref=e499]: "1"
+                        - text: kp
+                    - listitem "Dnevne sobe" [ref=e500]:
+                      - img [ref=e501]
+                      - generic [ref=e503]:
+                        - generic [ref=e504]: "1"
+                        - text: ds
+                - generic [ref=e505]:
+                  - paragraph [ref=e507]: €290.000
+                  - list [ref=e509]:
+                    - listitem [ref=e510]:
+                      - button "Sakrij" [ref=e511] [cursor=pointer]:
+                        - img [ref=e512]
+                    - listitem [ref=e514]:
+                      - button "Dodaj u Omiljeno" [ref=e515] [cursor=pointer]:
+                        - img [ref=e516]
+                    - listitem [ref=e518]:
+                      - button "Pošalji poruku" [ref=e519] [cursor=pointer]:
+                        - img [ref=e520]
+              - link "Stan, 80m²" [ref=e522] [cursor=pointer]:
+                - /url: /nekretnina/19236782
+        - article [ref=e523]:
+          - generic [ref=e524]:
+            - figure "Stan, 104m²" [ref=e525]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "10"
+              - generic [ref=e527]: Stan, 104m²
+            - generic [ref=e528]:
+              - generic [ref=e529]:
+                - generic [ref=e530]:
+                  - heading "Stan, 104m²" [level=3] [ref=e531]
+                  - heading "Drenova (Rijeka)" [level=3] [ref=e532]
+                  - paragraph [ref=e533]: Kaiser Immobilien u svoju ponudu uvodi moderan stan u novogradnji smješten na uvijek traženoj lokaciji na Drenovi. Stan se nalazi u prizemlju zgrade i ima ukupno 81,45 m² stambene površine. Sastoji se od dvije spavaće sobe, hodnika, dvije kupaonice te prostranog dnevnog boravka s kuhinjom i blag...
+                  - list [ref=e535]:
+                    - listitem "Kat" [ref=e536]:
+                      - img [ref=e537]
+                      - generic [ref=e540]: Pr
+                    - listitem "Sobe" [ref=e541]:
+                      - img [ref=e542]
+                      - generic [ref=e544]:
+                        - generic [ref=e545]: "3"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e546]:
+                      - img [ref=e547]
+                      - generic [ref=e549]:
+                        - generic [ref=e550]: "2"
+                        - text: kp
+                - generic [ref=e551]:
+                  - paragraph [ref=e553]: €405.000
+                  - list [ref=e555]:
+                    - listitem [ref=e556]:
+                      - button "Sakrij" [ref=e557] [cursor=pointer]:
+                        - img [ref=e558]
+                    - listitem [ref=e560]:
+                      - button "Dodaj u Omiljeno" [ref=e561] [cursor=pointer]:
+                        - img [ref=e562]
+                    - listitem [ref=e564]:
+                      - button "Pošalji poruku" [ref=e565] [cursor=pointer]:
+                        - img [ref=e566]
+              - link "Stan, 104m²" [ref=e568] [cursor=pointer]:
+                - /url: /nekretnina/19236774
+        - article [ref=e569]:
+          - generic [ref=e570]:
+            - figure "Stan, 77m²" [ref=e571]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "9"
+              - generic [ref=e573]: Stan, 77m²
+            - generic [ref=e574]:
+              - generic [ref=e575]:
+                - generic [ref=e576]:
+                  - heading "Stan, 77m²" [level=3] [ref=e577]
+                  - heading "Srdoči (Rijeka)" [level=3] [ref=e578]
+                  - paragraph [ref=e579]: Agencija za posredovanje nekretninama Kaiser Immobilien predstavlja novi, kvalitetno uređen stan u modernoj zgradi s liftom – idealan izbor za sve koji žele udoban i moderan životni prostor s prekrasnim pogledom na Učku, Opatiju i Kvarnerski zaljev. Nekretnina se nalazi u Rijeci, jednom od najva...
+                  - list [ref=e581]:
+                    - listitem "Kat" [ref=e582]:
+                      - img [ref=e583]
+                      - generic [ref=e586]: "8"
+                    - listitem "Sobe" [ref=e587]:
+                      - img [ref=e588]
+                      - generic [ref=e590]:
+                        - generic [ref=e591]: "3"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e592]:
+                      - img [ref=e593]
+                      - generic [ref=e595]:
+                        - generic [ref=e596]: "1"
+                        - text: kp
+                - generic [ref=e597]:
+                  - paragraph [ref=e599]: €380.000
+                  - list [ref=e601]:
+                    - listitem [ref=e602]:
+                      - button "Sakrij" [ref=e603] [cursor=pointer]:
+                        - img [ref=e604]
+                    - listitem [ref=e606]:
+                      - button "Dodaj u Omiljeno" [ref=e607] [cursor=pointer]:
+                        - img [ref=e608]
+                    - listitem [ref=e610]:
+                      - button "Pošalji poruku" [ref=e611] [cursor=pointer]:
+                        - img [ref=e612]
+              - link "Stan, 77m²" [ref=e614] [cursor=pointer]:
+                - /url: /nekretnina/19237050
+        - article [ref=e615]:
+          - generic [ref=e616]:
+            - figure "Stan, 50m²" [ref=e617]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "7"
+              - generic [ref=e619]: Stan, 50m²
+            - generic [ref=e620]:
+              - generic [ref=e621]:
+                - generic [ref=e622]:
+                  - heading "Stan, 50m²" [level=3] [ref=e623]
+                  - heading "Belveder - Kozala (Rijeka)" [level=3] [ref=e624]
+                  - paragraph [ref=e625]: Agencija za nekretnine Kaiser Immobilien iz Opatije u ponudi ima dvosoban stan površine 50,54 m², smješten na 1. katu uredne i održavane zgrade s novom fasadom. Stan se sastoji od dvije spavaće sobe, kuhinje s blagovaonicom i dnevnim boravkom, kupaonice, hodnika, ostave (izbe), balkona te pripad...
+                  - list [ref=e627]:
+                    - listitem "Kat" [ref=e628]:
+                      - img [ref=e629]
+                      - generic [ref=e632]: "1"
+                    - listitem "Sobe" [ref=e633]:
+                      - img [ref=e634]
+                      - generic [ref=e636]:
+                        - generic [ref=e637]: "3"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e638]:
+                      - img [ref=e639]
+                      - generic [ref=e641]:
+                        - generic [ref=e642]: "1"
+                        - text: kp
+                - generic [ref=e643]:
+                  - generic [ref=e644]:
+                    - paragraph [ref=e645]: €220.000
+                    - generic [ref=e646]:
+                      - img [ref=e647]
+                      - generic [ref=e649]: €228.000
+                  - list [ref=e651]:
+                    - listitem [ref=e652]:
+                      - button "Sakrij" [ref=e653] [cursor=pointer]:
+                        - img [ref=e654]
+                    - listitem [ref=e656]:
+                      - button "Dodaj u Omiljeno" [ref=e657] [cursor=pointer]:
+                        - img [ref=e658]
+                    - listitem [ref=e660]:
+                      - button "Pošalji poruku" [ref=e661] [cursor=pointer]:
+                        - img [ref=e662]
+              - link "Stan, 50m²" [ref=e664] [cursor=pointer]:
+                - /url: /nekretnina/19695084
+        - article [ref=e665]:
+          - generic [ref=e666]:
+            - figure "Stan, 138m²" [ref=e667]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "4"
+              - generic [ref=e669]: Stan, 138m²
+            - generic [ref=e670]:
+              - generic [ref=e671]:
+                - generic [ref=e672]:
+                  - heading "Stan, 138m²" [level=3] [ref=e673]
+                  - heading "Turan - Kantrida - Costabella (Rijeka)" [level=3] [ref=e674]
+                  - paragraph [ref=e675]: Kaiser Immobilien s ponosom predstavlja moderan stan u novogradnji na atraktivnoj lokaciji Bivio, u neposrednoj blizini mora te svega desetak minuta vožnje od centra Rijeke i Opatije. Stan se nalazi na prvom katu stambene zgrade i nudi izvanredan pogled na more, otok Cres, Opatijsku rivijeru te ...
+                  - list [ref=e677]:
+                    - listitem "Kat" [ref=e678]:
+                      - img [ref=e679]
+                      - generic [ref=e682]: "1"
+                    - listitem "Sobe" [ref=e683]:
+                      - img [ref=e684]
+                      - generic [ref=e686]:
+                        - generic [ref=e687]: "3"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e688]:
+                      - img [ref=e689]
+                      - generic [ref=e691]:
+                        - generic [ref=e692]: "2"
+                        - text: kp
+                - generic [ref=e693]:
+                  - paragraph [ref=e695]: €750.000
+                  - list [ref=e697]:
+                    - listitem [ref=e698]:
+                      - button "Sakrij" [ref=e699] [cursor=pointer]:
+                        - img [ref=e700]
+                    - listitem [ref=e702]:
+                      - button "Dodaj u Omiljeno" [ref=e703] [cursor=pointer]:
+                        - img [ref=e704]
+                    - listitem [ref=e706]:
+                      - button "Pošalji poruku" [ref=e707] [cursor=pointer]:
+                        - img [ref=e708]
+              - link "Stan, 138m²" [ref=e710] [cursor=pointer]:
+                - /url: /nekretnina/19236661
+        - article [ref=e711]:
+          - generic [ref=e712]:
+            - figure "Stan, 48m²" [ref=e713]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "12"
+              - generic [ref=e715]: Stan, 48m²
+            - generic [ref=e716]:
+              - generic [ref=e717]:
+                - generic [ref=e718]:
+                  - heading "Stan, 48m²" [level=3] [ref=e719]
+                  - heading "Drenova (Rijeka)" [level=3] [ref=e720]
+                  - paragraph [ref=e721]: Agencija za nekretnine Kaiser Immobilien iz Opatije iz svoje ponude izdvaja adaptiran dvosoban stan, na uvijek atraktivnoj lokaciji. Stan se nalazi u prizemlju uredne i održavane zgrade, a sastoji se od dvije spavaće sobe, kuhinje sa prostranim dnevnim boravkom, kupaone te drvarnice ukupne stambe...
+                  - list [ref=e723]:
+                    - listitem "Kat" [ref=e724]:
+                      - img [ref=e725]
+                      - generic [ref=e728]: Pr
+                    - listitem "Sobe" [ref=e729]:
+                      - img [ref=e730]
+                      - generic [ref=e732]:
+                        - generic [ref=e733]: "3"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e734]:
+                      - img [ref=e735]
+                      - generic [ref=e737]:
+                        - generic [ref=e738]: "1"
+                        - text: kp
+                - generic [ref=e739]:
+                  - paragraph [ref=e741]: €189.000
+                  - list [ref=e743]:
+                    - listitem [ref=e744]:
+                      - button "Sakrij" [ref=e745] [cursor=pointer]:
+                        - img [ref=e746]
+                    - listitem [ref=e748]:
+                      - button "Dodaj u Omiljeno" [ref=e749] [cursor=pointer]:
+                        - img [ref=e750]
+                    - listitem [ref=e752]:
+                      - button "Pošalji poruku" [ref=e753] [cursor=pointer]:
+                        - img [ref=e754]
+              - link "Stan, 48m²" [ref=e756] [cursor=pointer]:
+                - /url: /nekretnina/19236798
+        - article [ref=e757]:
+          - generic [ref=e758]:
+            - figure "Stan, 106m²" [ref=e759]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "25"
+              - generic [ref=e761]: Stan, 106m²
+            - generic [ref=e762]:
+              - generic [ref=e763]:
+                - generic [ref=e764]:
+                  - heading "Stan, 106m²" [level=3] [ref=e765]
+                  - heading "Rijeka (Primorsko-goranska)" [level=3] [ref=e766]
+                  - paragraph [ref=e767]: RIJEKA Na atraktivnoj lokaciji u Rijeci nudimo vrhunski uređen stan površine 106 m s prekrasnim pogledom na more, smješten na 2. katu moderne novogradnje. Ova prostrana nekretnina 3S+DB sastoji se od ulaznog hodnika, prostranog dnevnog boravka, kuhinje s blagovaonicom, tri spavaće sobe, dvije ...
+                  - list [ref=e769]:
+                    - listitem "Kat" [ref=e770]:
+                      - img [ref=e771]
+                      - generic [ref=e774]: "2"
+                    - listitem "Sobe" [ref=e775]:
+                      - img [ref=e776]
+                      - generic [ref=e778]:
+                        - generic [ref=e779]: "4"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e780]:
+                      - img [ref=e781]
+                      - generic [ref=e783]:
+                        - generic [ref=e784]: "2"
+                        - text: kp
+                - generic [ref=e785]:
+                  - paragraph [ref=e787]: €399.000
+                  - list [ref=e789]:
+                    - listitem [ref=e790]:
+                      - button "Sakrij" [ref=e791] [cursor=pointer]:
+                        - img [ref=e792]
+                    - listitem [ref=e794]:
+                      - button "Dodaj u Omiljeno" [ref=e795] [cursor=pointer]:
+                        - img [ref=e796]
+                    - listitem [ref=e798]:
+                      - button "Pošalji poruku" [ref=e799] [cursor=pointer]:
+                        - img [ref=e800]
+              - link "Stan, 106m²" [ref=e802] [cursor=pointer]:
+                - /url: /nekretnina/18635516
+        - article [ref=e803]:
+          - generic [ref=e804]:
+            - figure "Stan, 37m²" [ref=e805]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "7"
+              - generic [ref=e807]: Stan, 37m²
+            - generic [ref=e808]:
+              - generic [ref=e809]:
+                - generic [ref=e810]:
+                  - heading "Stan, 37m²" [level=3] [ref=e811]
+                  - heading "Vežica - Draga (Rijeka)" [level=3] [ref=e812]
+                  - paragraph [ref=e813]: GORNJA VEŽICA, jednosobni stan od 36,63 m2 Samo kod nas !! Na prodaju je funkcionalan i uredan stan smješten na Gornjoj Vežici, jednoj od traženijih lokacija zbog blizine svih sadržaja potrebnih za ugodan svakodnevni život. Stan se nalazi u prizemlju zgrade (u dokumentaciji se vodi kao suteren),...
+                  - list [ref=e815]:
+                    - listitem "Kat" [ref=e816]:
+                      - img [ref=e817]
+                      - generic [ref=e820]: Pr
+                    - listitem "Sobe" [ref=e821]:
+                      - img [ref=e822]
+                      - generic [ref=e824]:
+                        - generic [ref=e825]: "2"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e826]:
+                      - img [ref=e827]
+                      - generic [ref=e829]:
+                        - generic [ref=e830]: "1"
+                        - text: kp
+                - list [ref=e833]:
+                  - listitem [ref=e834]:
+                    - button "Sakrij" [ref=e835] [cursor=pointer]:
+                      - img [ref=e836]
+                  - listitem [ref=e838]:
+                    - button "Dodaj u Omiljeno" [ref=e839] [cursor=pointer]:
+                      - img [ref=e840]
+                  - listitem [ref=e842]:
+                    - button "Pošalji poruku" [ref=e843] [cursor=pointer]:
+                      - img [ref=e844]
+              - link "Stan, 37m²" [ref=e846] [cursor=pointer]:
+                - /url: /nekretnina/19635929
+        - article [ref=e847]:
+          - generic [ref=e848]:
+            - figure "Stan, 120m²" [ref=e849]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "25"
+              - generic [ref=e851]: Stan, 120m²
+            - generic [ref=e852]:
+              - generic [ref=e853]:
+                - generic [ref=e854]:
+                  - heading "Stan, 120m²" [level=3] [ref=e855]
+                  - heading "Pećine (Rijeka)" [level=3] [ref=e856]
+                  - paragraph [ref=e857]: ODMAH USELJIVO Prekrasna luksuzna novogradnja - pametni stanovi na Pećinama, prvi red do mora. Predviđen završetak gradnje ljeto 2025. Kupac je oslobođen plaćanja poreza na promet nekretninama. Novogradnja sa 3 suterenske etaže (ispod nivoa ceste) i 3 nadzemne etaže (prizemlje i dva kata). Sta...
+                  - list [ref=e859]:
+                    - listitem "Kat" [ref=e860]:
+                      - img [ref=e861]
+                      - generic [ref=e864]: "3"
+                    - listitem "Sobe" [ref=e865]:
+                      - img [ref=e866]
+                      - generic [ref=e868]:
+                        - generic [ref=e869]: "3"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e870]:
+                      - img [ref=e871]
+                      - generic [ref=e873]:
+                        - generic [ref=e874]: "2"
+                        - text: kp
+                - generic [ref=e875]:
+                  - paragraph [ref=e877]: €799.000
+                  - list [ref=e879]:
+                    - listitem [ref=e880]:
+                      - button "Sakrij" [ref=e881] [cursor=pointer]:
+                        - img [ref=e882]
+                    - listitem [ref=e884]:
+                      - button "Dodaj u Omiljeno" [ref=e885] [cursor=pointer]:
+                        - img [ref=e886]
+                    - listitem [ref=e888]:
+                      - button "Pošalji poruku" [ref=e889] [cursor=pointer]:
+                        - img [ref=e890]
+              - link "Stan, 120m²" [ref=e892] [cursor=pointer]:
+                - /url: /nekretnina/17975032
+        - article [ref=e893]:
+          - generic [ref=e894]:
+            - figure "Stan, 49m²" [ref=e895]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "12"
+              - generic [ref=e897]: Stan, 49m²
+            - generic [ref=e898]:
+              - generic [ref=e899]:
+                - generic [ref=e900]:
+                  - heading "Stan, 49m²" [level=3] [ref=e901]
+                  - heading "Zamet (Rijeka)" [level=3] [ref=e902]
+                  - paragraph [ref=e903]: SAMO KOD NAS! Na prodaju je funkcionalan stan površine 49,70 m², smješten u manjoj stambenoj zgradi u visokom prizemlju, na traženoj lokaciji Donji Zamet. Stan je izvorno 2-sobni s kuhinjom (2SKL), ali zahvaljujući odličnom rasporedu funkcionira kao dvosoban s dnevnim boravkom (2S+DB). Južno-zap...
+                  - list [ref=e905]:
+                    - listitem "Kat" [ref=e906]:
+                      - img [ref=e907]
+                      - generic [ref=e910]: VP
+                    - listitem "Sobe" [ref=e911]:
+                      - img [ref=e912]
+                      - generic [ref=e914]:
+                        - generic [ref=e915]: "3"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e916]:
+                      - img [ref=e917]
+                      - generic [ref=e919]:
+                        - generic [ref=e920]: "1"
+                        - text: kp
+                - generic [ref=e921]:
+                  - generic [ref=e922]:
+                    - paragraph [ref=e923]: €195.000
+                    - generic [ref=e924]:
+                      - img [ref=e925]
+                      - generic [ref=e927]: €210.000
+                  - list [ref=e929]:
+                    - listitem [ref=e930]:
+                      - button "Sakrij" [ref=e931] [cursor=pointer]:
+                        - img [ref=e932]
+                    - listitem [ref=e934]:
+                      - button "Dodaj u Omiljeno" [ref=e935] [cursor=pointer]:
+                        - img [ref=e936]
+                    - listitem [ref=e938]:
+                      - button "Pošalji poruku" [ref=e939] [cursor=pointer]:
+                        - img [ref=e940]
+              - link "Stan, 49m²" [ref=e942] [cursor=pointer]:
+                - /url: /nekretnina/19713736
+        - article [ref=e943]:
+          - generic [ref=e944]:
+            - figure "Stan, 117m²" [ref=e945]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "17"
+              - generic [ref=e947]: Stan, 117m²
+            - generic [ref=e948]:
+              - generic [ref=e949]:
+                - generic [ref=e950]:
+                  - heading "Stan, 117m²" [level=3] [ref=e951]
+                  - heading "Sušak (Rijeka)" [level=3] [ref=e952]
+                  - paragraph [ref=e953]: RIJEKA – CENTAR, 3S+DB, 117 M², DVA BALKONA ———————————————————— U samom srcu Rijeke, u Krešimirovoj ulici, smjestio se ovaj prostran i karakteran stan koji spaja šarm starogradnje s funkcionalnošću modernog života. Na svega nekoliko minuta hoda od Korza, ovaj stan pruža rijetku priliku za ugod...
+                  - list [ref=e955]:
+                    - listitem "Kat" [ref=e956]:
+                      - img [ref=e957]
+                      - generic [ref=e960]: "4"
+                    - listitem "Sobe" [ref=e961]:
+                      - img [ref=e962]
+                      - generic [ref=e964]:
+                        - generic [ref=e965]: "3"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e966]:
+                      - img [ref=e967]
+                      - generic [ref=e969]:
+                        - generic [ref=e970]: "1"
+                        - text: kp
+                - generic [ref=e971]:
+                  - paragraph [ref=e973]: €372.000
+                  - list [ref=e975]:
+                    - listitem [ref=e976]:
+                      - button "Sakrij" [ref=e977] [cursor=pointer]:
+                        - img [ref=e978]
+                    - listitem [ref=e980]:
+                      - button "Dodaj u Omiljeno" [ref=e981] [cursor=pointer]:
+                        - img [ref=e982]
+                    - listitem [ref=e984]:
+                      - button "Pošalji poruku" [ref=e985] [cursor=pointer]:
+                        - img [ref=e986]
+              - link "Stan, 117m²" [ref=e988] [cursor=pointer]:
+                - /url: /nekretnina/19607765
+        - article [ref=e989]:
+          - generic [ref=e990]:
+            - figure "Stan, 125m²" [ref=e991]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "17"
+              - generic [ref=e993]: Stan, 125m²
+            - generic [ref=e994]:
+              - generic [ref=e995]:
+                - generic [ref=e996]:
+                  - heading "Stan, 125m²" [level=3] [ref=e997]
+                  - heading "Vežica - Draga (Rijeka)" [level=3] [ref=e998]
+                  - paragraph [ref=e999]: Agencija za posredovanje nekretninama Kaiser Immobilien u svoju ponudu stavlja prostrani stan na traženoj lokaciji u Rijeci, Donja Vežica. Stan se nalazi u kući s ukupno četiri etažirana stana, smješten je u potkrovlju, a cijeli prostor ima hodajuću visinu bez kosina koje ograničavaju prostor, št...
+                  - list [ref=e1001]:
+                    - listitem "Sobe" [ref=e1002]:
+                      - img [ref=e1003]
+                      - generic [ref=e1005]:
+                        - generic [ref=e1006]: "3"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e1007]:
+                      - img [ref=e1008]
+                      - generic [ref=e1010]:
+                        - generic [ref=e1011]: "2"
+                        - text: kp
+                    - listitem "Dnevne sobe" [ref=e1012]:
+                      - img [ref=e1013]
+                      - generic [ref=e1015]:
+                        - generic [ref=e1016]: "1"
+                        - text: ds
+                - generic [ref=e1017]:
+                  - paragraph [ref=e1019]: €333.000
+                  - list [ref=e1021]:
+                    - listitem [ref=e1022]:
+                      - button "Sakrij" [ref=e1023] [cursor=pointer]:
+                        - img [ref=e1024]
+                    - listitem [ref=e1026]:
+                      - button "Dodaj u Omiljeno" [ref=e1027] [cursor=pointer]:
+                        - img [ref=e1028]
+                    - listitem [ref=e1030]:
+                      - button "Pošalji poruku" [ref=e1031] [cursor=pointer]:
+                        - img [ref=e1032]
+              - link "Stan, 125m²" [ref=e1034] [cursor=pointer]:
+                - /url: /nekretnina/19234206
+        - article [ref=e1035]:
+          - generic [ref=e1036]:
+            - figure "Stan, 208m²" [ref=e1037]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "6"
+              - generic [ref=e1039]: Stan, 208m²
+            - generic [ref=e1040]:
+              - generic [ref=e1041]:
+                - generic [ref=e1042]:
+                  - heading "Stan, 208m²" [level=3] [ref=e1043]
+                  - heading "Turan - Kantrida - Costabella (Rijeka)" [level=3] [ref=e1044]
+                  - paragraph [ref=e1045]: Kaiser Immobilien predstavlja novogradnju na miroj lokaciji na Biviu u blizini svih sadržaja. Ukupna površina je 208 m2 od čega je stambeni dio 98 m2, bazen je 12m2 a okućnicu čini ostatak od 82 m2. Ekskluzivan stan u prizemlju novogradnje, idealan za one koji traže spoj modernog dizajna, udo...
+                  - list [ref=e1047]:
+                    - listitem "Kat" [ref=e1048]:
+                      - img [ref=e1049]
+                      - generic [ref=e1052]: Pr
+                    - listitem "Sobe" [ref=e1053]:
+                      - img [ref=e1054]
+                      - generic [ref=e1056]:
+                        - generic [ref=e1057]: "3"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e1058]:
+                      - img [ref=e1059]
+                      - generic [ref=e1061]:
+                        - generic [ref=e1062]: "2"
+                        - text: kp
+                - generic [ref=e1063]:
+                  - paragraph [ref=e1065]: €850.000
+                  - list [ref=e1067]:
+                    - listitem [ref=e1068]:
+                      - button "Sakrij" [ref=e1069] [cursor=pointer]:
+                        - img [ref=e1070]
+                    - listitem [ref=e1072]:
+                      - button "Dodaj u Omiljeno" [ref=e1073] [cursor=pointer]:
+                        - img [ref=e1074]
+                    - listitem [ref=e1076]:
+                      - button "Pošalji poruku" [ref=e1077] [cursor=pointer]:
+                        - img [ref=e1078]
+              - link "Stan, 208m²" [ref=e1080] [cursor=pointer]:
+                - /url: /nekretnina/19236617
+        - article [ref=e1081]:
+          - generic [ref=e1082]:
+            - figure "Stan, 43m²" [ref=e1083]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "13"
+              - generic [ref=e1085]: Stan, 43m²
+            - generic [ref=e1086]:
+              - generic [ref=e1087]:
+                - generic [ref=e1088]:
+                  - heading "Stan, 43m²" [level=3] [ref=e1089]
+                  - heading "Srdoči (Rijeka)" [level=3] [ref=e1090]
+                  - paragraph [ref=e1091]: Predstavljamo Vam naš najnoviji stambeno-poslovni PROJEKT SRDOČI. Višestambena građevina, sukladno detaljnom planu obuhvaća 104 stambene jedinice s garažnim prostorom, spremištima i 7 poslovnih prostora. Sastojati će se od 3 podzemne etaže u kojima su smještena garažna parkirna mjesta i spremi...
+                  - list [ref=e1093]:
+                    - listitem "Kat" [ref=e1094]:
+                      - img [ref=e1095]
+                      - generic [ref=e1098]: "4"
+                    - listitem "Sobe" [ref=e1099]:
+                      - img [ref=e1100]
+                      - generic [ref=e1102]:
+                        - generic [ref=e1103]: "2"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e1104]:
+                      - img [ref=e1105]
+                      - generic [ref=e1107]:
+                        - generic [ref=e1108]: "1"
+                        - text: kp
+                - generic [ref=e1109]:
+                  - paragraph [ref=e1111]: €177.243
+                  - list [ref=e1113]:
+                    - listitem [ref=e1114]:
+                      - button "Sakrij" [ref=e1115] [cursor=pointer]:
+                        - img [ref=e1116]
+                    - listitem [ref=e1118]:
+                      - button "Dodaj u Omiljeno" [ref=e1119] [cursor=pointer]:
+                        - img [ref=e1120]
+                    - listitem [ref=e1122]:
+                      - button "Pošalji poruku" [ref=e1123] [cursor=pointer]:
+                        - img [ref=e1124]
+              - link "Stan, 43m²" [ref=e1126] [cursor=pointer]:
+                - /url: /nekretnina/18669391
+        - article [ref=e1127]:
+          - generic [ref=e1128]:
+            - figure "Stan, 163m²" [ref=e1129]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "25"
+                  - generic:
+                    - img
+              - link "Stan, 163m²" [ref=e1131] [cursor=pointer]:
+                - /url: /nekretnina/18846802
+              - generic [ref=e1132]: Stan, 163m²
+            - generic [ref=e1133]:
+              - generic [ref=e1134]:
+                - generic [ref=e1135]:
+                  - heading "Stan, 163m²" [level=3] [ref=e1136]
+                  - heading "Pećine (Rijeka)" [level=3] [ref=e1137]
+                  - list [ref=e1139]:
+                    - listitem "Kat" [ref=e1140]:
+                      - img [ref=e1141]
+                      - generic [ref=e1144]: "4"
+                    - listitem "Sobe" [ref=e1145]:
+                      - img [ref=e1146]
+                      - generic [ref=e1148]:
+                        - generic [ref=e1149]: "3"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e1150]:
+                      - img [ref=e1151]
+                      - generic [ref=e1153]:
+                        - generic [ref=e1154]: "2"
+                        - text: kp
+                - generic [ref=e1155]:
+                  - paragraph [ref=e1157]: €1.400.000
+                  - list [ref=e1159]:
+                    - listitem [ref=e1160]:
+                      - button "Sakrij" [ref=e1161] [cursor=pointer]:
+                        - img [ref=e1162]
+                    - listitem [ref=e1164]:
+                      - button "Dodaj u Omiljeno" [ref=e1165] [cursor=pointer]:
+                        - img [ref=e1166]
+              - link "Stan, 163m²" [ref=e1168] [cursor=pointer]:
+                - /url: /nekretnina/18846802
+        - article [ref=e1169]:
+          - generic [ref=e1170]:
+            - figure "Stan, 99m²" [ref=e1171]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "20"
+              - link "Stan, 99m²" [ref=e1173] [cursor=pointer]:
+                - /url: /nekretnina/19233793
+              - generic [ref=e1174]: Stan, 99m²
+            - generic [ref=e1175]:
+              - generic [ref=e1176]:
+                - generic [ref=e1177]:
+                  - heading "Stan, 99m²" [level=3] [ref=e1178]
+                  - heading "Srdoči (Rijeka)" [level=3] [ref=e1179]
+                  - list [ref=e1181]:
+                    - listitem "Kat" [ref=e1182]:
+                      - img [ref=e1183]
+                      - generic [ref=e1186]: "3"
+                    - listitem "Sobe" [ref=e1187]:
+                      - img [ref=e1188]
+                      - generic [ref=e1190]:
+                        - generic [ref=e1191]: "4"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e1192]:
+                      - img [ref=e1193]
+                      - generic [ref=e1195]:
+                        - generic [ref=e1196]: "1"
+                        - text: kp
+                - generic [ref=e1197]:
+                  - paragraph [ref=e1199]: €389.000
+                  - list [ref=e1201]:
+                    - listitem [ref=e1202]:
+                      - button "Sakrij" [ref=e1203] [cursor=pointer]:
+                        - img [ref=e1204]
+                    - listitem [ref=e1206]:
+                      - button "Dodaj u Omiljeno" [ref=e1207] [cursor=pointer]:
+                        - img [ref=e1208]
+              - link "Stan, 99m²" [ref=e1210] [cursor=pointer]:
+                - /url: /nekretnina/19233793
+        - article [ref=e1211]:
+          - generic [ref=e1212]:
+            - figure "Stan, 172m²" [ref=e1213]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "19"
+              - link "Stan, 172m²" [ref=e1215] [cursor=pointer]:
+                - /url: /nekretnina/19231952
+              - generic [ref=e1216]: Stan, 172m²
+            - generic [ref=e1217]:
+              - generic [ref=e1218]:
+                - generic [ref=e1219]:
+                  - heading "Stan, 172m²" [level=3] [ref=e1220]
+                  - heading "Trsat - Krimeja (Rijeka)" [level=3] [ref=e1221]
+                  - list [ref=e1223]:
+                    - listitem "Kat" [ref=e1224]:
+                      - img [ref=e1225]
+                      - generic [ref=e1228]: "2"
+                    - listitem "Sobe" [ref=e1229]:
+                      - img [ref=e1230]
+                      - generic [ref=e1232]:
+                        - generic [ref=e1233]: "4"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e1234]:
+                      - img [ref=e1235]
+                      - generic [ref=e1237]:
+                        - generic [ref=e1238]: "1"
+                        - text: kp
+                - generic [ref=e1239]:
+                  - paragraph [ref=e1241]: €450.000
+                  - list [ref=e1243]:
+                    - listitem [ref=e1244]:
+                      - button "Sakrij" [ref=e1245] [cursor=pointer]:
+                        - img [ref=e1246]
+                    - listitem [ref=e1248]:
+                      - button "Dodaj u Omiljeno" [ref=e1249] [cursor=pointer]:
+                        - img [ref=e1250]
+              - link "Stan, 172m²" [ref=e1252] [cursor=pointer]:
+                - /url: /nekretnina/19231952
+        - article [ref=e1253]:
+          - generic [ref=e1254]:
+            - figure "Stan, 132m²" [ref=e1255]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "16"
+              - link "Stan, 132m²" [ref=e1257] [cursor=pointer]:
+                - /url: /nekretnina/19234193
+              - generic [ref=e1258]: Stan, 132m²
+            - generic [ref=e1259]:
+              - generic [ref=e1260]:
+                - generic [ref=e1261]:
+                  - heading "Stan, 132m²" [level=3] [ref=e1262]
+                  - heading "Pećine (Rijeka)" [level=3] [ref=e1263]
+                  - list [ref=e1265]:
+                    - listitem "Kat" [ref=e1266]:
+                      - img [ref=e1267]
+                      - generic [ref=e1270]: "1"
+                    - listitem "Sobe" [ref=e1271]:
+                      - img [ref=e1272]
+                      - generic [ref=e1274]:
+                        - generic [ref=e1275]: "2"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e1276]:
+                      - img [ref=e1277]
+                      - generic [ref=e1279]:
+                        - generic [ref=e1280]: "1"
+                        - text: kp
+                - generic [ref=e1281]:
+                  - paragraph [ref=e1283]: €495.000
+                  - list [ref=e1285]:
+                    - listitem [ref=e1286]:
+                      - button "Sakrij" [ref=e1287] [cursor=pointer]:
+                        - img [ref=e1288]
+                    - listitem [ref=e1290]:
+                      - button "Dodaj u Omiljeno" [ref=e1291] [cursor=pointer]:
+                        - img [ref=e1292]
+              - link "Stan, 132m²" [ref=e1294] [cursor=pointer]:
+                - /url: /nekretnina/19234193
+        - article [ref=e1295]:
+          - generic [ref=e1296]:
+            - figure "Stan, 80m²" [ref=e1297]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "12"
+              - link "Stan, 80m²" [ref=e1299] [cursor=pointer]:
+                - /url: /nekretnina/19286695
+              - generic [ref=e1300]: Stan, 80m²
+            - generic [ref=e1301]:
+              - generic [ref=e1302]:
+                - generic [ref=e1303]:
+                  - heading "Stan, 80m²" [level=3] [ref=e1304]
+                  - heading "Drenova (Rijeka)" [level=3] [ref=e1305]
+                  - list [ref=e1307]:
+                    - listitem "Kat" [ref=e1308]:
+                      - img [ref=e1309]
+                      - generic [ref=e1312]: "1"
+                    - listitem "Sobe" [ref=e1313]:
+                      - img [ref=e1314]
+                      - generic [ref=e1316]:
+                        - generic [ref=e1317]: "4"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e1318]:
+                      - img [ref=e1319]
+                      - generic [ref=e1321]:
+                        - generic [ref=e1322]: "2"
+                        - text: kp
+                - generic [ref=e1323]:
+                  - paragraph [ref=e1325]: €490.000
+                  - list [ref=e1327]:
+                    - listitem [ref=e1328]:
+                      - button "Sakrij" [ref=e1329] [cursor=pointer]:
+                        - img [ref=e1330]
+                    - listitem [ref=e1332]:
+                      - button "Dodaj u Omiljeno" [ref=e1333] [cursor=pointer]:
+                        - img [ref=e1334]
+              - link "Stan, 80m²" [ref=e1336] [cursor=pointer]:
+                - /url: /nekretnina/19286695
+        - article [ref=e1337]:
+          - generic [ref=e1338]:
+            - figure "Stan, 116m²" [ref=e1339]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "13"
+              - link "Stan, 116m²" [ref=e1341] [cursor=pointer]:
+                - /url: /nekretnina/19236575
+              - generic [ref=e1342]: Stan, 116m²
+            - generic [ref=e1343]:
+              - generic [ref=e1344]:
+                - generic [ref=e1345]:
+                  - heading "Stan, 116m²" [level=3] [ref=e1346]
+                  - heading "Sušak (Rijeka)" [level=3] [ref=e1347]
+                  - list [ref=e1349]:
+                    - listitem "Kat" [ref=e1350]:
+                      - img [ref=e1351]
+                      - generic [ref=e1354]: "2"
+                    - listitem "Sobe" [ref=e1355]:
+                      - img [ref=e1356]
+                      - generic [ref=e1358]:
+                        - generic [ref=e1359]: "4"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e1360]:
+                      - img [ref=e1361]
+                      - generic [ref=e1363]:
+                        - generic [ref=e1364]: "1"
+                        - text: kp
+                - generic [ref=e1365]:
+                  - paragraph [ref=e1367]: €310.000
+                  - list [ref=e1369]:
+                    - listitem [ref=e1370]:
+                      - button "Sakrij" [ref=e1371] [cursor=pointer]:
+                        - img [ref=e1372]
+                    - listitem [ref=e1374]:
+                      - button "Dodaj u Omiljeno" [ref=e1375] [cursor=pointer]:
+                        - img [ref=e1376]
+              - link "Stan, 116m²" [ref=e1378] [cursor=pointer]:
+                - /url: /nekretnina/19236575
+        - article [ref=e1379]:
+          - generic [ref=e1380]:
+            - figure "Stan, 125m²" [ref=e1381]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "11"
+              - link "Stan, 125m²" [ref=e1383] [cursor=pointer]:
+                - /url: /nekretnina/19234207
+              - generic [ref=e1384]: Stan, 125m²
+            - generic [ref=e1385]:
+              - generic [ref=e1386]:
+                - generic [ref=e1387]:
+                  - heading "Stan, 125m²" [level=3] [ref=e1388]
+                  - heading "Potok - Brajda (Rijeka)" [level=3] [ref=e1389]
+                  - list [ref=e1391]:
+                    - listitem "Kat" [ref=e1392]:
+                      - img [ref=e1393]
+                      - generic [ref=e1396]: "4"
+                    - listitem "Sobe" [ref=e1397]:
+                      - img [ref=e1398]
+                      - generic [ref=e1400]:
+                        - generic [ref=e1401]: "4"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e1402]:
+                      - img [ref=e1403]
+                      - generic [ref=e1405]:
+                        - generic [ref=e1406]: "2"
+                        - text: kp
+                - generic [ref=e1407]:
+                  - paragraph [ref=e1409]: €390.000
+                  - list [ref=e1411]:
+                    - listitem [ref=e1412]:
+                      - button "Sakrij" [ref=e1413] [cursor=pointer]:
+                        - img [ref=e1414]
+                    - listitem [ref=e1416]:
+                      - button "Dodaj u Omiljeno" [ref=e1417] [cursor=pointer]:
+                        - img [ref=e1418]
+              - link "Stan, 125m²" [ref=e1420] [cursor=pointer]:
+                - /url: /nekretnina/19234207
+        - article [ref=e1421]:
+          - generic [ref=e1422]:
+            - figure "Stan, 50m²" [ref=e1423]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "14"
+              - link "Stan, 50m²" [ref=e1425] [cursor=pointer]:
+                - /url: /nekretnina/19219972
+              - generic [ref=e1426]: Stan, 50m²
+            - generic [ref=e1427]:
+              - generic [ref=e1428]:
+                - generic [ref=e1429]:
+                  - heading "Stan, 50m²" [level=3] [ref=e1430]
+                  - heading "Turan - Kantrida - Costabella (Rijeka)" [level=3] [ref=e1431]
+                  - list [ref=e1433]:
+                    - listitem "Kat" [ref=e1434]:
+                      - img [ref=e1435]
+                      - generic [ref=e1438]: "1"
+                    - listitem "Sobe" [ref=e1439]:
+                      - img [ref=e1440]
+                      - generic [ref=e1442]:
+                        - generic [ref=e1443]: "3"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e1444]:
+                      - img [ref=e1445]
+                      - generic [ref=e1447]:
+                        - generic [ref=e1448]: "1"
+                        - text: kp
+                - generic [ref=e1449]:
+                  - paragraph [ref=e1451]: €229.000
+                  - list [ref=e1453]:
+                    - listitem [ref=e1454]:
+                      - button "Sakrij" [ref=e1455] [cursor=pointer]:
+                        - img [ref=e1456]
+                    - listitem [ref=e1458]:
+                      - button "Dodaj u Omiljeno" [ref=e1459] [cursor=pointer]:
+                        - img [ref=e1460]
+              - link "Stan, 50m²" [ref=e1462] [cursor=pointer]:
+                - /url: /nekretnina/19219972
+        - article [ref=e1463]:
+          - generic [ref=e1464]:
+            - figure "Stan, 53m²" [ref=e1465]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "8"
+              - link "Stan, 53m²" [ref=e1467] [cursor=pointer]:
+                - /url: /nekretnina/19234212
+              - generic [ref=e1468]: Stan, 53m²
+            - generic [ref=e1469]:
+              - generic [ref=e1470]:
+                - generic [ref=e1471]:
+                  - heading "Stan, 53m²" [level=3] [ref=e1472]
+                  - heading "Turnić - Podmurvice (Rijeka)" [level=3] [ref=e1473]
+                  - list [ref=e1475]:
+                    - listitem "Kat" [ref=e1476]:
+                      - img [ref=e1477]
+                      - generic [ref=e1480]: "1"
+                    - listitem "Sobe" [ref=e1481]:
+                      - img [ref=e1482]
+                      - generic [ref=e1484]:
+                        - generic [ref=e1485]: "3"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e1486]:
+                      - img [ref=e1487]
+                      - generic [ref=e1489]:
+                        - generic [ref=e1490]: "1"
+                        - text: kp
+                - generic [ref=e1491]:
+                  - paragraph [ref=e1493]: €197.000
+                  - list [ref=e1495]:
+                    - listitem [ref=e1496]:
+                      - button "Sakrij" [ref=e1497] [cursor=pointer]:
+                        - img [ref=e1498]
+                    - listitem [ref=e1500]:
+                      - button "Dodaj u Omiljeno" [ref=e1501] [cursor=pointer]:
+                        - img [ref=e1502]
+              - link "Stan, 53m²" [ref=e1504] [cursor=pointer]:
+                - /url: /nekretnina/19234212
+        - article [ref=e1505]:
+          - generic [ref=e1506]:
+            - figure "Stan, 102m²" [ref=e1507]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "9"
+              - link "Stan, 102m²" [ref=e1509] [cursor=pointer]:
+                - /url: /nekretnina/19219960
+              - generic [ref=e1510]: Stan, 102m²
+            - generic [ref=e1511]:
+              - generic [ref=e1512]:
+                - generic [ref=e1513]:
+                  - heading "Stan, 102m²" [level=3] [ref=e1514]
+                  - heading "Potok - Brajda (Rijeka)" [level=3] [ref=e1515]
+                  - list [ref=e1517]:
+                    - listitem "Kat" [ref=e1518]:
+                      - img [ref=e1519]
+                      - generic [ref=e1522]: "1"
+                    - listitem "Sobe" [ref=e1523]:
+                      - img [ref=e1524]
+                      - generic [ref=e1526]:
+                        - generic [ref=e1527]: "5"
+                        - text: s
+                    - listitem "Kupaonice" [ref=e1528]:
+                      - img [ref=e1529]
+                      - generic [ref=e1531]:
+                        - generic [ref=e1532]: "1"
+                        - text: kp
+                - generic [ref=e1533]:
+                  - paragraph [ref=e1535]: €270.000
+                  - list [ref=e1537]:
+                    - listitem [ref=e1538]:
+                      - button "Sakrij" [ref=e1539] [cursor=pointer]:
+                        - img [ref=e1540]
+                    - listitem [ref=e1542]:
+                      - button "Dodaj u Omiljeno" [ref=e1543] [cursor=pointer]:
+                        - img [ref=e1544]
+              - link "Stan, 102m²" [ref=e1546] [cursor=pointer]:
+                - /url: /nekretnina/19219960
+        - article [ref=e1547]:
+          - generic [ref=e1548]:
+            - figure "Stan, 83m²" [ref=e1549]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "21"
+              - link "Stan, 83m²" [ref=e1551] [cursor=pointer]:
+                - /url: /nekretnina/18824795
+              - generic [ref=e1552]: Stan, 83m²
+            - generic [ref=e1553]:
+              - generic [ref=e1554]:
+                - generic [ref=e1555]:
+                  - heading "Stan, 83m²" [level=3] [ref=e1556]
+                  - heading "Belveder - Kozala (Rijeka)" [level=3] [ref=e1557]
+                  - list [ref=e1559]:
+                    - listitem "Kat" [ref=e1560]:
+                      - img [ref=e1561]
+                      - generic [ref=e1564]: "3"
+                    - listitem "Sobe" [ref=e1565]:
+                      - img [ref=e1566]
+                      - generic [ref=e1568]:
+                        - generic [ref=e1569]: "4"
+                        - text: s
+                    - listitem "Dnevne sobe" [ref=e1570]:
+                      - img [ref=e1571]
+                      - generic [ref=e1573]:
+                        - generic [ref=e1574]: "1"
+                        - text: ds
+                - generic [ref=e1575]:
+                  - paragraph [ref=e1577]: €249.000
+                  - list [ref=e1579]:
+                    - listitem [ref=e1580]:
+                      - button "Sakrij" [ref=e1581] [cursor=pointer]:
+                        - img [ref=e1582]
+                    - listitem [ref=e1584]:
+                      - button "Dodaj u Omiljeno" [ref=e1585] [cursor=pointer]:
+                        - img [ref=e1586]
+              - link "Stan, 83m²" [ref=e1588] [cursor=pointer]:
+                - /url: /nekretnina/18824795
+        - article [ref=e1589]:
+          - generic [ref=e1590]:
+            - figure "Stan, 85m²" [ref=e1591]:
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - generic: "17"
+              - link "Stan, 85m²" [ref=e1593] [cursor=pointer]:
+                - /url: /nekretnina/19357314
+              - generic [ref=e1594]: Stan, 85m²
+            - generic [ref=e1595]:
+              - generic [ref=e1596]:
+                - generic [ref=e1597]:
+                  - heading "Stan, 85m²" [level=3] [ref=e1598]
+                  - heading "Sušak (Rijeka)" [level=3] [ref=e1599]
+                  - list [ref=e1601]:
+                    - listitem "Sobe" [ref=e1602]:
+                      - img [ref=e1603]
+                      - generic [ref=e1605]:
+                        - generic [ref=e1606]: "3"
+                        - text: s
+                    - listitem "Dnevne sobe" [ref=e1607]:
+                      - img [ref=e1608]
+                      - generic [ref=e1610]:
+                        - generic [ref=e1611]: "1"
+                        - text: ds
+                - generic [ref=e1612]:
+                  - paragraph [ref=e1614]: €295.000
+                  - list [ref=e1616]:
+                    - listitem [ref=e1617]:
+                      - button "Sakrij" [ref=e1618] [cursor=pointer]:
+                        - img [ref=e1619]
+                    - listitem [ref=e1621]:
+                      - button "Dodaj u Omiljeno" [ref=e1622] [cursor=pointer]:
+                        - img [ref=e1623]
+              - link "Stan, 85m²" [ref=e1625] [cursor=pointer]:
+                - /url: /nekretnina/19357314
+        - generic [ref=e1626]:
+          - link "Stanovi na prodaju" [ref=e1629] [cursor=pointer]:
+            - /url: /prodaja/stan
+          - generic [ref=e1630]:
+            - generic [ref=e1631]: ">"
+            - link "Primorsko-goranska" [ref=e1632] [cursor=pointer]:
+              - /url: /na_prodaju-stanovi/primorsko-goranska
+            - generic [ref=e1633]: ">"
+            - button "Rijeka" [ref=e1635] [cursor=pointer]:
+              - link "Rijeka" [ref=e1636]:
+                - /url: javascript:;
+                - generic [ref=e1637]: Rijeka
+                - img [ref=e1638]
+            - generic [ref=e1640]: ">"
+            - button "Odaberite uže područje" [ref=e1642] [cursor=pointer]:
+              - link "Odaberite uže područje" [ref=e1643]:
+                - /url: javascript:;
+                - generic [ref=e1644]: Odaberite uže područje
+                - img [ref=e1645]
+        - generic [ref=e1648]:
+          - link "Kaiser Immobilien d.o.o. - logo" [ref=e1649] [cursor=pointer]:
+            - /url: /profil-agenta/Kaiser-Immobilien-d-o-o/19574
+            - img "Kaiser Immobilien d.o.o. - logo" [ref=e1650]
+          - generic [ref=e1651]:
+            - paragraph [ref=e1652]: TREBATE LI STRUČNJAKA?
+            - paragraph [ref=e1653]: Kaiser Immobilien d.o.o.
+            - button "PORUKA" [ref=e1654] [cursor=pointer]:
+              - img [ref=e1655]
+              - generic [ref=e1657]: PORUKA
+        - generic [ref=e1658]:
+          - navigation "Pagination" [ref=e1659]:
+            - list [ref=e1660]:
+              - listitem [ref=e1661]:
+                - generic [ref=e1662]: ‹
+              - listitem [ref=e1663]:
+                - link "Go to page 1" [ref=e1664] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/rijeka
+                  - text: "1"
+              - listitem [ref=e1665]:
+                - link "Go to page 2" [ref=e1666] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/rijeka/page_2
+                  - text: "2"
+              - listitem [ref=e1667]:
+                - link "Go to page 3" [ref=e1668] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/rijeka/page_3
+                  - text: "3"
+              - listitem [ref=e1669]:
+                - link "Go to page 4" [ref=e1670] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/rijeka/page_4
+                  - text: "4"
+              - separator [ref=e1671]:
+                - generic [ref=e1672]: …
+              - listitem [ref=e1673]:
+                - link "Go to page 114" [ref=e1674] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/rijeka/page_114
+                  - text: "114"
+              - listitem [ref=e1675]:
+                - link "Go to next page" [ref=e1676] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/rijeka/page_2
+                  - text: ›
+          - generic [ref=e1677]: 3406 rezultata (1 - 30)
+        - generic [ref=e1678]:
+          - paragraph [ref=e1679]: "Prodaja Stanova Rijeka: Istražite naše obimne oglase na Crozilli s na prodaju u željenom području (Rijeka). Pojednostavite pretragu za savršenom nekretninom koristeći naše korisnički prijateljske filtere. Pronađite na Crozilli ponudu Stanova na prodaju prilagođenih vašem rasponu cijene i kvadrature. Pregledajte detaljne oglase s pratećim slikama kako biste lako prepoznali tip Stanova koji odgovaraju vašim potrebama. Spremite bazu svojih omiljenih Stanova na prodaju i pregledajte ih kasnije. Za one koji žele brzo rješenje, provjerite nekretnine koje su hitno na prodaju na Crozilli. Danas otkrijte svoju nekretninu iz snova među našim obimnim izborom oglasa!"
+          - generic [ref=e1681]:
+            - heading "Slične pretrage" [level=2] [ref=e1682]
+            - generic [ref=e1683]:
+              - 'link "Prodaja kuća i stanova: Rijeka" [ref=e1684] [cursor=pointer]':
+                - /url: /na_prodaju-kuce/rijeka
+              - 'link "Prodaja kuća i stanova: Primorsko-goranska" [ref=e1685] [cursor=pointer]':
+                - /url: /na_prodaju-kuce/primorsko-goranska
+              - 'link "Prodaja dupleksi: Rijeka" [ref=e1686] [cursor=pointer]':
+                - /url: /na_prodaju-dvoetazne_kuce/rijeka
+              - 'link "Prodaja kuća: Rijeka" [ref=e1687] [cursor=pointer]':
+                - /url: /na_prodaju-kuca/rijeka
+              - 'link "Prodaja vila: Rijeka" [ref=e1688] [cursor=pointer]':
+                - /url: /na_prodaju-vile/rijeka
+              - 'link "Prodaja stanova uz more: Rijeka" [ref=e1689] [cursor=pointer]':
+                - /url: /na_prodaju-stanovi/rijeka/na_moru
+              - link "Agencije za nekretnine Rijeka" [ref=e1690] [cursor=pointer]:
+                - /url: /agenti/rijeka
+      - complementary [ref=e1693]:
+        - generic [ref=e1694]:
+          - button "Prodaja" [ref=e1697] [cursor=pointer]:
+            - img [ref=e1698]
+            - generic [ref=e1700]: Prodaja
+          - button "Stan" [ref=e1703] [cursor=pointer]:
+            - img [ref=e1704]
+            - generic [ref=e1706]: Stan
+          - button "Cijena Cijena" [ref=e1709] [cursor=pointer]:
+            - img [ref=e1710]
+            - generic [ref=e1712]: Cijena
+            - textbox "Cijena" [ref=e1713]
+            - generic [ref=e1714]: Cijena
+          - button "Filteri" [ref=e1716] [cursor=pointer]:
+            - img [ref=e1717]
+            - img [ref=e1719]
+            - generic [ref=e1721]: Filteri
+          - button "Spremi pretragu" [ref=e1722] [cursor=pointer]:
+            - img [ref=e1723]
+            - generic [ref=e1725]: Spremi pretragu
+          - generic [ref=e1726]:
+            - button "Karta" [ref=e1727] [cursor=pointer]:
+              - img [ref=e1728]
+              - generic [ref=e1730]: Karta
+            - button "Galerija" [ref=e1731] [cursor=pointer]:
+              - img [ref=e1732]
+              - generic [ref=e1734]: Galerija
+  - contentinfo [ref=e1735]:
+    - generic [ref=e1739]:
+      - generic [ref=e1740]:
+        - generic [ref=e1741]:
+          - link "Pronađi svoje mjesto pod suncem" [ref=e1742] [cursor=pointer]:
+            - /url: https://www.crozilla.com
+            - img [ref=e1743]
+            - img [ref=e1745]
+            - generic [ref=e1747]: Pronađi svoje mjesto pod suncem
+          - list [ref=e1748]:
+            - listitem [ref=e1749]:
+              - link "facebook" [ref=e1750] [cursor=pointer]:
+                - /url: https://www.facebook.com/Crozilla.nekretnine
+                - img [ref=e1751]
+            - listitem [ref=e1753]:
+              - link "linkedin" [ref=e1754] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/crozilla/
+                - img [ref=e1755]
+            - listitem [ref=e1757]:
+              - link "instagram" [ref=e1758] [cursor=pointer]:
+                - /url: https://www.instagram.com/crozilla_realestate/
+                - img [ref=e1759]
+        - navigation "Upoznajte Crozillu" [ref=e1762]:
+          - paragraph [ref=e1763]:
+            - button "Upoznajte Crozillu"
+          - list [ref=e1765]:
+            - listitem [ref=e1766]:
+              - link "O nama" [ref=e1767] [cursor=pointer]:
+                - /url: /page/o-nama
+            - listitem [ref=e1768]:
+              - link "Kontakt" [ref=e1769] [cursor=pointer]:
+                - /url: /kontakt
+            - listitem [ref=e1770]:
+              - link "Crozilla blog" [ref=e1771] [cursor=pointer]:
+                - /url: /blog
+        - navigation "Za privatnike" [ref=e1773]:
+          - paragraph [ref=e1774]:
+            - button "Za privatnike"
+          - list [ref=e1776]:
+            - listitem [ref=e1777]:
+              - link "Korisnička prijava" [ref=e1778] [cursor=pointer]:
+                - /url: /?login=true
+            - listitem [ref=e1779]:
+              - link "Agenti za nekretnine" [ref=e1780] [cursor=pointer]:
+                - /url: /agenti
+            - listitem [ref=e1781]:
+              - link "Dodaj nekretninu" [ref=e1782] [cursor=pointer]:
+                - /url: /page/addListing
+        - navigation "Za profesionalce" [ref=e1784]:
+          - paragraph [ref=e1785]:
+            - button "Za profesionalce"
+          - list [ref=e1787]:
+            - listitem [ref=e1788]:
+              - link "Oglašavanje" [ref=e1789] [cursor=pointer]:
+                - /url: /page/oglasavanje
+            - listitem [ref=e1790]:
+              - link "Registrirajte se kao profesionalac" [ref=e1791] [cursor=pointer]:
+                - /url: /agentRegister
+            - listitem [ref=e1792]:
+              - link "Prijavite se kao profesionalac" [ref=e1793] [cursor=pointer]:
+                - /url: https://www.crozilla.com/agentLogin
+      - generic [ref=e1794]:
+        - generic [ref=e1796]:
+          - paragraph [ref=e1797]: "Valuta:"
+          - generic [ref=e1798]:
+            - button "EUR" [ref=e1800] [cursor=pointer]:
+              - link "EUR" [ref=e1801]:
+                - /url: javascript:;
+                - generic [ref=e1802]: EUR
+            - img
+        - generic [ref=e1804]:
+          - generic [ref=e1805]: Član
+          - text: Indomio Group
+    - generic [ref=e1808]:
+      - generic [ref=e1810]: Crozilla Copyright ©2026 Sva prava pridržana
+      - navigation [ref=e1812]:
+        - list [ref=e1813]:
+          - listitem [ref=e1814]:
+            - link "Uvjeti korištenja" [ref=e1815] [cursor=pointer]:
+              - /url: /page/uvjeti-koristenja
+          - listitem [ref=e1816]:
+            - link "Pravila o privatnosti" [ref=e1817] [cursor=pointer]:
+              - /url: /page/privatnost
+          - listitem [ref=e1818]:
+            - button "Open Kolačići popup" [ref=e1819] [cursor=pointer]: Kolačići

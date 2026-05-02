@@ -1,0 +1,594 @@
+- generic [ref=e1]:
+  - dialog "Dobro došli na Njuškalo Upravljanje privolama" [ref=e4]:
+    - document [active] [ref=e5]:
+      - heading "Logo" [level=1] [ref=e7]
+      - generic [ref=e8]:
+        - paragraph [ref=e10]:
+          - text: Koristimo kolačiće da Vam omogućimo jednostavno i sigurno korištenje stranice, prikaz prilagođenih oglasa i sadržaja, povezivanje s društvenim mrežama te poboljšanje korisničkog iskustva kroz mjerenje i analizu prometa na stranici. Kolačiće dijelimo s društvenim i oglašivačkim mrežama, te našim
+          - link "partnerima" [ref=e11] [cursor=pointer]:
+            - /url: javascript:Didomi.preferences.show('vendors')
+          - text: ", koji ih mogu kombinirati s drugim podacima koje su prikupili uporabom njihovih usluga na našim ili drugim WEB stranicama. Informacije o nužnim kolačićima pogledajte u"
+          - link "politici kolačića" [ref=e12] [cursor=pointer]:
+            - /url: https://www.njuskalo.hr/index.php?ctl=show_static_page&alias=politika-kolacica
+          - text: .
+          - text: Mi i naši partneri pohranjujemo i pristupamo neosjetljivim informacijama s vašeg uređaja, poput kolačića ili jedinstvenog identifikatora uređaja te obrađujemo osobne podatke poput IP adrese i identifikatore kolačića radi obrade podataka u svrhu prikazivanja personaliziranih oglasa, mjerenja preferencija naših posjetitelja i sl. Svoje postavke u svakom trenutku možete promijeniti klikom na
+          - link "Podešavanje kolačića" [ref=e13] [cursor=pointer]:
+            - /url: javascript:Didomi.preferences.show()
+          - text: .
+          - text: Neki partneri ne traže Vaš pristanak za obradu vaših osobnih podataka već se pozivaju na svoj legitimni poslovni interes. Takvom načinu obrade osobnih podataka možete se usprotiviti u bilo kojem trenutku klikom na „Odaberi“.
+        - paragraph [ref=e15]:
+          - heading "Mi i naši partneri obrađujemo podatke kako slijedi:" [level=2] [ref=e16]
+          - generic [ref=e17]: Analitika, Analitički, Marketinški, Nužni, Oglašivački, Personalizirano oglašavanje i sadržaj, mjerenje oglašavanja i sadržaja, uvidi u publiku i razvoj usluga, Pohrana i/ili pristup podacima na uređaju, Precizni geolokacijski podaci i identifikacija putem skeniranja uređaja
+        - button "Pogledajte naše 1038 partnere" [ref=e18] [cursor=pointer]
+      - generic [ref=e19]:
+        - 'button "Odaberi: Konfigurirajte svoje privole" [ref=e20] [cursor=pointer]': Odaberi
+        - 'button "Prihvati i zatvori: Prihvatite našu obradu podataka i zatvorite" [ref=e21] [cursor=pointer]': Prihvati i zatvori
+  - generic [ref=e22]:
+    - banner [ref=e23]:
+      - navigation [ref=e24]:
+        - generic [ref=e25]:
+          - list [ref=e26]:
+            - listitem [ref=e27]:
+              - link [ref=e28] [cursor=pointer]:
+                - /url: https://www.njuskalo.hr/prijava/
+                - text: Prijava
+            - listitem [ref=e29]:
+              - link [ref=e30] [cursor=pointer]:
+                - /url: https://www.njuskalo.hr/registracija/
+                - text: Registracija
+          - generic [ref=e31]:
+            - generic [ref=e32]: Sve kategorije
+            - list [ref=e33]:
+              - listitem [ref=e34]:
+                - link [ref=e35] [cursor=pointer]:
+                  - /url: /auto-moto
+                  - text: Auto Moto Nautika
+              - listitem [ref=e36]:
+                - link [ref=e37] [cursor=pointer]:
+                  - /url: /nekretnine
+                  - text: Nekretnine
+              - listitem [ref=e38]:
+                - link [ref=e39] [cursor=pointer]:
+                  - /url: https://katalozi.njuskalo.hr
+                  - text: Katalozi
+              - listitem [ref=e40]:
+                - link [ref=e41] [cursor=pointer]:
+                  - /url: /marketplace
+                  - text: Marketplace
+                  - generic: PayProtect
+                - list [ref=e42]:
+                  - listitem [ref=e43]:
+                    - link [ref=e44] [cursor=pointer]:
+                      - /url: /od-glave-do-pete
+                      - text: Od glave do pete
+                  - listitem [ref=e45]:
+                    - link [ref=e46] [cursor=pointer]:
+                      - /url: /sportska-oprema
+                      - text: Sport i oprema
+                  - listitem [ref=e47]:
+                    - link [ref=e48] [cursor=pointer]:
+                      - /url: /sve-za-dom
+                      - text: Sve za dom
+                  - listitem [ref=e49]:
+                    - link [ref=e50] [cursor=pointer]:
+                      - /url: /djecji-svijet
+                      - text: Dječji svijet
+                  - listitem [ref=e51]:
+                    - link [ref=e52] [cursor=pointer]:
+                      - /url: /strojevi-alati
+                      - text: Strojevi i alati
+                  - listitem [ref=e53]:
+                    - link [ref=e54] [cursor=pointer]:
+                      - /url: /usluge
+                      - text: Usluge
+                  - listitem [ref=e55]:
+                    - link [ref=e56] [cursor=pointer]:
+                      - /url: /audio-video-foto
+                      - text: Audio Video Foto
+                  - listitem [ref=e57]:
+                    - link [ref=e58] [cursor=pointer]:
+                      - /url: /mobiteli
+                      - text: Mobiteli
+                  - listitem [ref=e59]:
+                    - link [ref=e60] [cursor=pointer]:
+                      - /url: /glazbala
+                      - text: Glazbala
+                  - listitem [ref=e61]:
+                    - link [ref=e62] [cursor=pointer]:
+                      - /url: /knjige
+                      - text: Literatura
+                  - listitem [ref=e63]:
+                    - link [ref=e64] [cursor=pointer]:
+                      - /url: /informatika
+                      - text: Informatika
+                  - listitem [ref=e65]:
+                    - link [ref=e66] [cursor=pointer]:
+                      - /url: /kucni-ljubimci
+                      - text: Kućni ljubimci
+                  - listitem [ref=e67]:
+                    - link [ref=e68] [cursor=pointer]:
+                      - /url: /blago
+                      - text: Pronađeno blago
+                  - listitem [ref=e69]:
+                    - link [ref=e70] [cursor=pointer]:
+                      - /url: /ostalo
+                      - text: Ostalo
+                  - listitem [ref=e71]:
+                    - link [ref=e72] [cursor=pointer]:
+                      - /url: /poklanjam
+                      - text: Poklanjam
+                  - listitem [ref=e73]:
+                    - link [ref=e74] [cursor=pointer]:
+                      - /url: /hrana-pice
+                      - text: Hrana i piće
+                  - listitem [ref=e75]:
+                    - link [ref=e76] [cursor=pointer]:
+                      - /url: /turisticki-smjestaj
+                      - text: Turistički smještaj
+                  - listitem [ref=e77]:
+                    - link [ref=e78] [cursor=pointer]:
+                      - /url: /posao
+                      - text: Poslovi
+      - generic [ref=e79]:
+        - link "Njuškalo naslovnica" [ref=e80] [cursor=pointer]:
+          - /url: https://www.njuskalo.hr/
+        - search [ref=e81]:
+          - generic [ref=e82]:
+            - group [ref=e83]:
+              - generic [ref=e84]:
+                - generic [ref=e85] [cursor=pointer]: Upiši pojam ili šifru oglasa
+                - searchbox "Upiši pojam ili šifru oglasa" [ref=e86]
+            - button "Pretraži" [ref=e87] [cursor=pointer]
+        - link "Predaj oglas" [ref=e88] [cursor=pointer]:
+          - /url: https://www.njuskalo.hr/predaja-oglasa
+    - generic [ref=e89]: Oglasni prostor
+    - generic [ref=e93]:
+      - navigation [ref=e94]:
+        - list [ref=e95]:
+          - listitem [ref=e96]:
+            - link "Oglasnik" [ref=e97] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e98]:
+            - link "Nekretnine" [ref=e99] [cursor=pointer]:
+              - /url: /nekretnine
+          - listitem [ref=e100]:
+            - link "Prodaja stanova" [ref=e101] [cursor=pointer]:
+              - /url: /prodaja-stanova
+          - listitem [ref=e102]:
+            - link "Primorsko-goranska" [ref=e103] [cursor=pointer]:
+              - /url: /prodaja-stanova/primorsko-goranska
+          - listitem [ref=e104]:
+            - link "Rijeka" [ref=e105] [cursor=pointer]:
+              - /url: /prodaja-stanova/rijeka
+              - strong [ref=e106]: Rijeka
+      - main [ref=e107]:
+        - article [ref=e108]:
+          - generic [ref=e111]:
+            - generic [ref=e112]:
+              - generic [ref=e114]:
+                - generic [ref=e115]:
+                  - list [ref=e117]:
+                    - listitem [ref=e118]:
+                      - figure [ref=e120]
+                    - listitem [ref=e121]:
+                      - figure [ref=e123]
+                    - listitem [ref=e124]:
+                      - figure [ref=e126]
+                    - listitem [ref=e127]:
+                      - figure [ref=e129]
+                  - button "Foto 1 od 4" [ref=e131] [cursor=pointer]: 1/4
+                  - button "Povećaj, otvori galeriju" [ref=e134] [cursor=pointer]: Povećaj
+                  - button "Prethodno" [ref=e136] [cursor=pointer]:
+                    - generic [ref=e139]: Prethodno
+                  - button "Sljedeće" [ref=e140] [cursor=pointer]:
+                    - generic [ref=e143]: Sljedeće
+                - generic [ref=e144]:
+                  - list [ref=e146]:
+                    - listitem [ref=e147]:
+                      - link "Foto 1 od 4" [ref=e148] [cursor=pointer]:
+                        - /url: https://www.njuskalo.hr/nekretnine/rijeka-centar-dvosoban-stan-oglas-46325112
+                    - listitem [ref=e149]:
+                      - link "Foto 2 od 4" [ref=e150] [cursor=pointer]:
+                        - /url: https://www.njuskalo.hr/nekretnine/rijeka-centar-dvosoban-stan-oglas-46325112
+                    - listitem [ref=e151]:
+                      - link "Foto 3 od 4" [ref=e152] [cursor=pointer]:
+                        - /url: https://www.njuskalo.hr/nekretnine/rijeka-centar-dvosoban-stan-oglas-46325112
+                    - listitem [ref=e153]:
+                      - link "Foto 4 od 4" [ref=e154] [cursor=pointer]:
+                        - /url: https://www.njuskalo.hr/nekretnine/rijeka-centar-dvosoban-stan-oglas-46325112
+                  - button "Prethodno"
+                  - button "Sljedeće"
+              - generic [ref=e155]:
+                - heading "CENTAR, NAMJEŠTEN STAN 2S+DB (prodaja)" [level=1] [ref=e157]
+                - generic [ref=e158]:
+                  - generic [ref=e160]:
+                    - term [ref=e161]: Cijena
+                    - definition [ref=e162]: 309.000 €
+                  - generic [ref=e163]:
+                    - button "Nazovi oglašivača" [ref=e165] [cursor=pointer]
+                    - button "Pošalji poruku" [ref=e166] [cursor=pointer]
+                  - list [ref=e168]:
+                    - listitem [ref=e169]:
+                      - generic [ref=e170]:
+                        - generic [ref=e172]:
+                          - text: Oglas
+                          - button "Objasni" [ref=e173] [cursor=pointer]
+                        - generic [ref=e174]:
+                          - link "Trebaš stambeni kredit?" [ref=e175] [cursor=pointer]:
+                            - /url: https://krediti.kompare.hr/krediti/kreditni-upitnik/njuskalo
+                            - generic [ref=e176]: Trebaš stambeni kredit?
+                          - img "Trebaš stambeni kredit?" [ref=e178]
+                - generic [ref=e179]:
+                  - generic [ref=e180]: "Šifra oglasa: 46325112"
+                  - list [ref=e181]:
+                    - listitem [ref=e182]:
+                      - button "Podijeli" [ref=e183] [cursor=pointer]:
+                        - generic [ref=e184]: Podijeli
+                    - listitem [ref=e186]:
+                      - button "Spremi" [ref=e187] [cursor=pointer]:
+                        - generic [ref=e190]: Spremi
+            - list [ref=e192]:
+              - listitem [ref=e193]:
+                - generic [ref=e194]:
+                  - term [ref=e195]: Licencirani posrednik
+                  - definition [ref=e196]:
+                    - generic [ref=e197]: Da
+              - listitem [ref=e198]:
+                - generic [ref=e199]:
+                  - term [ref=e200]: Stambena površina
+                  - definition [ref=e201]: 85,10 m²
+              - listitem [ref=e202]:
+                - generic [ref=e203]:
+                  - term [ref=e204]: Broj soba
+                  - definition [ref=e205]: 3-sobni
+            - generic [ref=e206]:
+              - heading "Osnovne informacije" [level=2] [ref=e207]
+              - generic [ref=e208]:
+                - term [ref=e209]:
+                  - generic [ref=e210]: Lokacija
+                - definition [ref=e211]:
+                  - generic [ref=e212]: Primorsko-goranska, Rijeka, Centar
+                - term [ref=e213]:
+                  - generic [ref=e214]: Tip stana
+                - definition [ref=e215]:
+                  - generic [ref=e216]: U stambenoj zgradi
+                - term [ref=e217]:
+                  - generic [ref=e218]: Broj etaža
+                - definition [ref=e219]:
+                  - generic [ref=e220]: Jednoetažni
+                - term [ref=e221]:
+                  - generic [ref=e222]: Broj soba
+                - definition [ref=e223]:
+                  - generic [ref=e224]: 3-sobni
+                - term [ref=e225]:
+                  - generic [ref=e226]: Kat
+                - definition [ref=e227]:
+                  - generic [ref=e228]: "3."
+                - term [ref=e229]:
+                  - generic [ref=e230]: Ukupni broj katova
+                - definition [ref=e231]:
+                  - generic [ref=e232]: "5"
+                - term [ref=e233]:
+                  - generic [ref=e234]: Stambena površina
+                - definition [ref=e235]:
+                  - generic [ref=e236]: 85,10 m²
+                - term [ref=e237]:
+                  - generic [ref=e238]: Šifra objekta
+                - definition [ref=e239]:
+                  - generic [ref=e240]: "4779"
+            - generic [ref=e241]:
+              - heading "Opis oglasa" [level=2] [ref=e242]
+              - generic [ref=e244]:
+                - text: RIJEKA, CENTAR, u ponudi imamo dvosoban stan s dnevnim boravkom površine 85m2. Nalazi se u blizini svih važnih sadržaja, trgovina, škola, javnog prijevoza i kulturnih znamenitosti što ga čini zanimljivim i kao mjesto za stanovanje ili investicija u turizmu odnosno dugoročni najam.
+                - text: Sastoji se od dvije spavaće sobe, prostranog dnevnog boravaka s kuhinjom i blagovaonicom, hodnika, kupaonice. Pripadaju mu dvije ostave i drvarnica.
+                - text: Rijeka, najveća je hrvatska luka, treći po veličini grad u Republici Hrvatskoj te administrativno središte Primorsko-goranske županije.
+                - text: Rijeku je mađarska vlada još u 18. i 19. stoljeću zbog idealnog zemljopisnog položaja i dubine mora u Kvarnerskom zaljevu razvila u jednu od najvećih europskih luka i moćno industrijsko središte. Na Jadranu je poznata i riječka bura, hladan i suh vjetar sjeveroistočnog smjera koji povoljno djeluje na čistoću riječkog zraka.
+                - text: Za sve ostale informacije obratite se agentu s povjerenjem.
+                - text: Jana Hodak
+                - text: agent s licencom
+                - text: 098/1671-888
+                - text: jana@spatium.hr
+                - text: Spatium nekretnine
+                - text: +385 51 272 903
+                - text: info@spatium.hr
+                - text: "ID KOD AGENCIJE: 4779"
+                - text: Jana Hodak
+                - text: Agent s licencom
+                - text: "Mob: +385 98 167 1888"
+                - text: "Tel: +385 51 272 903"
+                - text: "E-mail: jana@spatium.hr"
+                - text: www.spatium.hr
+            - generic [ref=e245]:
+              - heading "Karta" [level=2] [ref=e246]
+              - button "Objekti u blizini" [ref=e249] [cursor=pointer]
+            - generic [ref=e251]:
+              - heading "Dodatne informacije" [level=2] [ref=e253]
+              - generic [ref=e254]:
+                - heading "Ostali objekti i površine" [level=3] [ref=e255]
+                - list [ref=e257]:
+                  - listitem [ref=e258]: Spremište/šupa
+            - generic [ref=e261]:
+              - generic [ref=e262]:
+                - link "SPATIUM nekretnine" [ref=e263] [cursor=pointer]:
+                  - /url: https://www.njuskalo.hr/agencija/spatium-nekretnine
+                  - img "SPATIUM nekretnine" [ref=e264]
+                - heading "SPATIUM nekretnine" [level=2] [ref=e265]:
+                  - link "SPATIUM nekretnine" [ref=e266] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/agencija/spatium-nekretnine
+                - link "Svi oglasi ove trgovine" [ref=e267] [cursor=pointer]:
+                  - /url: https://www.njuskalo.hr/agencija/spatium-nekretnine
+              - generic [ref=e269]:
+                - generic [ref=e271]: "Korisnik je verificirao broj telefona u državi: Hrvatska"
+                - list [ref=e273]:
+                  - listitem [ref=e274]:
+                    - generic "Adresa" [ref=e275]: "Adresa:"
+                    - text: Šetalište Andrije Kačića Miošića 5, 51000 Rijeka, Primorsko-goranska, Hrvatska
+                  - listitem [ref=e276]:
+                    - generic "Web adresa" [ref=e277]: "Web adresa:"
+                    - link "https://spatium.hr/" [ref=e278] [cursor=pointer]:
+                      - /url: https://spatium.hr/
+                  - listitem [ref=e279]:
+                    - button "Nazovi oglašivača" [ref=e282] [cursor=pointer]
+              - button "Pošalji poruku" [ref=e284] [cursor=pointer]
+            - generic [ref=e285]:
+              - generic [ref=e286]:
+                - term [ref=e287]: Oglas objavljen
+                - definition [ref=e288]: 27.04.2026. u 12:00
+                - term [ref=e289]: Do isteka još
+                - definition [ref=e290]: do prodaje
+                - term [ref=e291]: Oglas prikazan
+                - definition [ref=e292]: 476 puta
+              - link "Prijavi oglas" [ref=e293] [cursor=pointer]:
+                - generic [ref=e294]: Prijavi oglas
+            - complementary [ref=e297]:
+              - heading "Slični oglasi" [level=2] [ref=e298]
+              - link "Vidi sve oglase" [ref=e299] [cursor=pointer]:
+                - /url: https://www.njuskalo.hr/slicni-oglasi/46325112
+                - generic [ref=e300]: Vidi sve oglase
+            - complementary [ref=e303]:
+              - heading "Nekretnine u obližnjim naseljima" [level=2] [ref=e304]
+              - list [ref=e305]:
+                - listitem [ref=e306]:
+                  - link "Prodaja stanova Banderovo" [ref=e307] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-banderovo
+                - listitem [ref=e308]:
+                  - link "Prodaja stanova Belveder" [ref=e309] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-belveder
+                - listitem [ref=e310]:
+                  - link "Prodaja stanova Bivio" [ref=e311] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-bivio
+                - listitem [ref=e312]:
+                  - link "Prodaja stanova Brajda" [ref=e313] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-brajda
+                - listitem [ref=e314]:
+                  - link "Prodaja stanova Brašćine" [ref=e315] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-brascine
+                - listitem [ref=e316]:
+                  - link "Prodaja stanova Bulevard" [ref=e317] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-bulevard
+                - listitem [ref=e318]:
+                  - link "Prodaja stanova Costabella" [ref=e319] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-costabella
+                - listitem [ref=e320]:
+                  - link "Prodaja stanova Donja Vežica" [ref=e321] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-donja-vezica
+                - listitem [ref=e322]:
+                  - link "Prodaja stanova Draga" [ref=e323] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-draga
+                - listitem [ref=e324]:
+                  - link "Prodaja stanova Drenova" [ref=e325] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-drenova
+                - listitem [ref=e326]:
+                  - link "Prodaja stanova Gornja Vežica" [ref=e327] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-gornja-vezica
+                - listitem [ref=e328]:
+                  - link "Prodaja stanova Grbci" [ref=e329] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-grbci
+                - listitem [ref=e330]:
+                  - link "Prodaja stanova Hosti" [ref=e331] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-hosti
+                - listitem [ref=e332]:
+                  - link "Prodaja stanova Kantrida" [ref=e333] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-kantrida
+                - listitem [ref=e334]:
+                  - link "Prodaja stanova Kozala" [ref=e335] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-kozala
+                - listitem [ref=e336]:
+                  - link "Prodaja stanova Krimeja" [ref=e337] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-krimeja
+                - listitem [ref=e338]:
+                  - link "Prodaja stanova Krnjevo" [ref=e339] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-krnjevo
+                - listitem [ref=e340]:
+                  - link "Prodaja stanova Marčeljeva Draga" [ref=e341] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-marceljeva-draga
+                - listitem [ref=e342]:
+                  - link "Prodaja stanova Martinkovac" [ref=e343] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-martinkovac
+                - listitem [ref=e344]:
+                  - link "Prodaja stanova Mlaka" [ref=e345] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-mlaka
+                - listitem [ref=e346]:
+                  - link "Prodaja stanova Orehovica" [ref=e347] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-orehovica
+                - listitem [ref=e348]:
+                  - link "Prodaja stanova Pećine" [ref=e349] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-pecine
+                - listitem [ref=e350]:
+                  - link "Prodaja stanova Pehlin" [ref=e351] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-pehlin
+                - listitem [ref=e352]:
+                  - link "Prodaja stanova Podmurvice" [ref=e353] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-podmurvice
+                - listitem [ref=e354]:
+                  - link "Prodaja stanova Potok" [ref=e355] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-potok
+                - listitem [ref=e356]:
+                  - link "Prodaja stanova Preluk" [ref=e357] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-preluk
+                - listitem [ref=e358]:
+                  - link "Prodaja stanova Pulac" [ref=e359] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-pulac
+                - listitem [ref=e360]:
+                  - link "Prodaja stanova Rastočine" [ref=e361] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-rastocine
+                - listitem [ref=e362]:
+                  - link "Prodaja stanova Rujevica" [ref=e363] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-rujevica
+                - listitem [ref=e364]:
+                  - link "Prodaja stanova Srdoči" [ref=e365] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-srdoci
+                - listitem [ref=e366]:
+                  - link "Prodaja stanova Stari Grad" [ref=e367] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-stari-grad
+                - listitem [ref=e368]:
+                  - link "Prodaja stanova Sušak" [ref=e369] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-susak
+                - listitem [ref=e370]:
+                  - link "Prodaja stanova Sveti Kuzam" [ref=e371] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-sveti-kuzam
+                - listitem [ref=e372]:
+                  - link "Prodaja stanova Svilno" [ref=e373] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-svilno
+                - listitem [ref=e374]:
+                  - link "Prodaja stanova Škurinje" [ref=e375] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-skurinje
+                - listitem [ref=e376]:
+                  - link "Prodaja stanova Školjić" [ref=e377] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-skoljic
+                - listitem [ref=e378]:
+                  - link "Prodaja stanova Škurinjska Draga" [ref=e379] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-skurinjska-draga
+                - listitem [ref=e380]:
+                  - link "Prodaja stanova Trsat" [ref=e381] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-trsat
+                - listitem [ref=e382]:
+                  - link "Prodaja stanova Turnić" [ref=e383] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-turnic
+                - listitem [ref=e384]:
+                  - link "Prodaja stanova Vojak" [ref=e385] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-vojak
+                - listitem [ref=e386]:
+                  - link "Prodaja stanova Zamet" [ref=e387] [cursor=pointer]:
+                    - /url: https://www.njuskalo.hr/prodaja-stanova/rijeka-zamet
+            - complementary [ref=e389]:
+              - heading "Drugi su gledali još" [level=2] [ref=e390]
+            - generic [ref=e392]:
+              - link "« Povratak" [ref=e393] [cursor=pointer]
+              - button "Isprintaj oglas" [ref=e394] [cursor=pointer]:
+                - generic [ref=e395]: Isprintaj oglas
+          - generic [ref=e401]:
+            - generic [ref=e402]:
+              - link "SPATIUM nekretnine" [ref=e403] [cursor=pointer]:
+                - /url: https://www.njuskalo.hr/agencija/spatium-nekretnine
+                - img "SPATIUM nekretnine" [ref=e404]
+              - heading "SPATIUM nekretnine" [level=2] [ref=e405]:
+                - link "SPATIUM nekretnine" [ref=e406] [cursor=pointer]:
+                  - /url: https://www.njuskalo.hr/agencija/spatium-nekretnine
+              - link "Svi oglasi ove trgovine" [ref=e407] [cursor=pointer]:
+                - /url: https://www.njuskalo.hr/agencija/spatium-nekretnine
+            - button "Prati oglašivača" [ref=e412] [cursor=pointer]
+            - generic [ref=e413]:
+              - generic [ref=e415]: "Korisnik je verificirao broj telefona u državi: Hrvatska"
+              - list [ref=e417]:
+                - listitem [ref=e418]:
+                  - generic "Adresa" [ref=e419]: "Adresa:"
+                  - text: Šetalište Andrije Kačića Miošića 5, 51000 Rijeka, Primorsko-goranska, Hrvatska
+                - listitem [ref=e420]:
+                  - generic "Web adresa" [ref=e421]: "Web adresa:"
+                  - link "https://spatium.hr/" [ref=e422] [cursor=pointer]:
+                    - /url: https://spatium.hr/
+                - listitem [ref=e423]:
+                  - button "Nazovi oglašivača" [ref=e426] [cursor=pointer]
+    - contentinfo [ref=e427]:
+      - generic [ref=e428]:
+        - region "Korisni linkovi" [ref=e429]:
+          - text: Korisni linkovi
+          - list [ref=e430]:
+            - listitem [ref=e431]:
+              - link "Kontakt i pomoć" [ref=e432] [cursor=pointer]:
+                - /url: https://www.njuskalo.hr/help/kontakt-i-pomoc-tid1
+            - listitem [ref=e433]:
+              - link "O nama" [ref=e434] [cursor=pointer]:
+                - /url: https://about.njuskalo.hr/
+            - listitem [ref=e435]:
+              - link "Oglašavanje" [ref=e436] [cursor=pointer]:
+                - /url: https://www.njuskalo.hr/help/oglasavanje-tid3
+            - listitem [ref=e437]:
+              - link "Uvjeti i pravila korištenja" [ref=e438] [cursor=pointer]:
+                - /url: https://www.njuskalo.hr/info/disclaimer
+            - listitem [ref=e439]:
+              - link "Politika privatnosti" [ref=e440] [cursor=pointer]:
+                - /url: https://www.njuskalo.hr/help/o-nama/politika-privatnosti/politika-privatnosti-cid359
+            - listitem [ref=e441]:
+              - button "Podešavanje kolačića" [ref=e442] [cursor=pointer]
+            - listitem [ref=e443]:
+              - link "Načini plaćanja" [ref=e444] [cursor=pointer]:
+                - /url: https://www.njuskalo.hr/help/nacini-placanja-tid5
+            - listitem [ref=e445]:
+              - link "Mapa stranica" [ref=e446] [cursor=pointer]:
+                - /url: https://www.njuskalo.hr/sitemap/
+            - listitem [ref=e447]:
+              - link "Blog" [ref=e448] [cursor=pointer]:
+                - /url: https://blog.njuskalo.hr/
+        - region "Partnerski portali" [ref=e449]:
+          - text: Partnerski portali
+          - list [ref=e450]:
+            - listitem [ref=e451]:
+              - link "24sata" [ref=e452] [cursor=pointer]:
+                - /url: https://www.24sata.hr/
+            - listitem [ref=e453]:
+              - link "Poslovni dnevnik" [ref=e454] [cursor=pointer]
+            - listitem [ref=e455]:
+              - link "Večernji list" [ref=e456] [cursor=pointer]:
+                - /url: https://www.vecernji.hr/
+            - listitem [ref=e457]:
+              - link "missMAMA" [ref=e458] [cursor=pointer]
+            - listitem [ref=e459]:
+              - link "missZDRAVA" [ref=e460] [cursor=pointer]
+            - listitem [ref=e461]:
+              - link "Miss7" [ref=e462] [cursor=pointer]
+            - listitem [ref=e463]:
+              - link "Gastro" [ref=e464] [cursor=pointer]
+            - listitem [ref=e465]:
+              - link "Pixsell" [ref=e466] [cursor=pointer]
+            - listitem [ref=e467]:
+              - link "Diva" [ref=e468] [cursor=pointer]
+            - listitem [ref=e469]:
+              - link "Ordinacija.hr" [ref=e470] [cursor=pointer]
+        - region "Preuzmi aplikaciju" [ref=e471]:
+          - text: Preuzmi aplikaciju
+          - list [ref=e472]:
+            - listitem [ref=e473]:
+              - link "iOS aplikacija" [ref=e474] [cursor=pointer]:
+                - /url: https://apps.apple.com/app/apple-store/id492744958?pt=118511210&ct=footerinstallios&mt=8
+            - listitem [ref=e475]:
+              - link "Android aplikacija" [ref=e476] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.undabot.android.njuskalo&referrer=utm_source%%3Dnjuskalo%%26utm_medium%%3Dinstallbutton%%26utm_campaign%%3Dfooterinstallandroid%%26anid%%3Dadmob
+            - listitem [ref=e477]:
+              - link "Huawei aplikacija" [ref=e478] [cursor=pointer]
+        - region "Potraži nas" [ref=e479]:
+          - text: Potraži nas
+          - list [ref=e480]:
+            - listitem [ref=e481]:
+              - link "Facebook" [ref=e482] [cursor=pointer]:
+                - /url: https://www.facebook.com/njuskalo.hr/
+            - listitem [ref=e483]:
+              - link "TikTok" [ref=e484] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@njuskalo_hr
+            - listitem [ref=e485]:
+              - link "Instagram" [ref=e486] [cursor=pointer]:
+                - /url: https://www.instagram.com/njuskalo.hr/
+            - listitem [ref=e487]:
+              - link "YouTube" [ref=e488] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UC-yiF7SMTYFdGOdQ2oDLC8Q
+            - listitem [ref=e489]:
+              - link "LinkedIn" [ref=e490] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/njuskalo-hr
+            - listitem [ref=e491]:
+              - link "Njuškalo blog" [ref=e492] [cursor=pointer]:
+                - /url: https://blog.njuskalo.hr/
+      - paragraph [ref=e494]:
+        - strong [ref=e495]: © Njuškalo d.o.o. 2026.
+        - text: Sva prava pridržana.
+  - button "Live chat" [ref=e497] [cursor=pointer]

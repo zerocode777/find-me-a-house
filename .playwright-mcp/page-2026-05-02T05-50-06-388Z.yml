@@ -1,0 +1,115 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - button "Sve Kategorije" [ref=e8] [cursor=pointer]:
+            - img [ref=e9]
+            - generic [ref=e11]: Sve Kategorije
+          - generic [ref=e12]:
+            - generic [ref=e13]:
+              - link "Pomoć" [ref=e14] [cursor=pointer]:
+                - /url: /info/pomoc
+                - paragraph [ref=e15]: Pomoć
+              - button "Prijavi se" [ref=e17] [cursor=pointer]
+              - link "Registriraj se" [ref=e18] [cursor=pointer]:
+                - /url: /user/signup
+                - paragraph [ref=e19]: Registriraj se
+            - button [ref=e21] [cursor=pointer]:
+              - img [ref=e23]
+        - generic [ref=e25]:
+          - link "Olgasnik Oglasnik" [ref=e27] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e28]: Olgasnik
+            - img "Oglasnik" [ref=e29]
+          - generic [ref=e32]:
+            - textbox "Pretraži oglase" [ref=e33]
+            - generic [ref=e34]:
+              - button "Očisti" [ref=e35]
+              - img [ref=e36]
+          - button "Predaj oglas" [ref=e38] [cursor=pointer]:
+            - img [ref=e39]
+            - text: Predaj oglas
+      - generic [ref=e42]:
+        - img "404 error – Page not found" [ref=e43]
+        - generic [ref=e44]:
+          - heading "Stranica koju tražite ne postoji!" [level=1] [ref=e45]
+          - paragraph [ref=e46]: Izgleda da ste došli na stranicu koja više ne postoji... ili nikada nije ni postojala? Što god to bilo, vratimo se nazad
+        - link "Vrati se na naslovnicu" [ref=e47] [cursor=pointer]:
+          - /url: /
+          - button "Vrati se na naslovnicu" [ref=e48]
+      - generic [ref=e49]:
+        - generic [ref=e50]:
+          - generic [ref=e51]:
+            - img "oglasnik" [ref=e52]
+            - generic [ref=e53]:
+              - link "Registracija" [ref=e54] [cursor=pointer]:
+                - /url: /user/signup
+              - link "Predaja oglasa" [ref=e55] [cursor=pointer]:
+                - /url: /predaja-oglasa
+              - link "Vaš kutak" [ref=e56] [cursor=pointer]:
+                - /url: /moj-kutak
+              - link "Cjenik" [ref=e57] [cursor=pointer]:
+                - /url: /info/cjenik
+              - link "O nama" [ref=e58] [cursor=pointer]:
+                - /url: /info/o-nama
+          - generic [ref=e59]:
+            - paragraph [ref=e60]: Sigurnost
+            - generic [ref=e61]:
+              - link "Sigurnost plaćanja" [ref=e62] [cursor=pointer]:
+                - /url: /info/sigurnost-placanja
+              - link "Uvjeti korištenja" [ref=e63] [cursor=pointer]:
+                - /url: /info/uvjeti-koristenja
+              - link "Privatnost podataka" [ref=e64] [cursor=pointer]:
+                - /url: /info/privatnost-podataka
+              - link "Politika kolačića" [ref=e65] [cursor=pointer]:
+                - /url: /info/pravila-o-postupanju-s-kolacicima
+              - link "Sigurnost" [ref=e66] [cursor=pointer]:
+                - /url: /info/sigurnost
+          - generic [ref=e67]:
+            - paragraph [ref=e68]: Pomoć
+            - generic [ref=e69]:
+              - link "Kontakt i podrška" [ref=e70] [cursor=pointer]:
+                - /url: /info/kontakt-i-podrska
+              - link "Zaboravljena lozinka" [ref=e71] [cursor=pointer]:
+                - /url: /user/pwdforgot
+              - link "Česta pitanja" [ref=e72] [cursor=pointer]:
+                - /url: /info/cesto-postavljana-pitanja
+              - link "Uvjeti kupnje" [ref=e73] [cursor=pointer]:
+                - /url: /info/uvjeti-kupnje
+              - link "Pomoć" [ref=e74] [cursor=pointer]:
+                - /url: /info/pomoc
+          - generic [ref=e75]:
+            - paragraph [ref=e76]: Grupacija
+            - generic [ref=e77]:
+              - generic [ref=e78]:
+                - link "Plavi Oglasnik" [ref=e79] [cursor=pointer]:
+                  - /url: /
+                - link "posao.hr" [ref=e80] [cursor=pointer]:
+                  - /url: https://www.posao.hr/
+                - link "auti.hr" [ref=e81] [cursor=pointer]:
+                  - /url: https://www.auti.hr/
+              - generic [ref=e82]:
+                - link [ref=e83] [cursor=pointer]:
+                  - /url: https://www.facebook.com/plavioglasnik
+                  - img [ref=e84]
+                - link [ref=e86] [cursor=pointer]:
+                  - /url: https://www.instagram.com/plavioglasnik/
+                  - img [ref=e87]
+                - link [ref=e89] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/oglasnik-d.o.o.
+                  - img [ref=e90]
+        - generic [ref=e93]:
+          - generic [ref=e94]:
+            - paragraph [ref=e95]: 1989-2026 © Oglasnik d.o.o. Sva prava pridržana. Sadržaj ove web stranice isključiva je odgovornost tvrtke Oglasnik d.o.o.
+            - paragraph [ref=e96]:
+              - text: Unaprijeđenje internetske stranice sufinancirala je Europska unija iz Kohezijskog fonda.
+              - link "Detalji projekta" [ref=e97] [cursor=pointer]:
+                - /url: /info/eu-projekt
+          - generic [ref=e98]:
+            - img "eu" [ref=e100]
+            - link "strukturni fondovi" [ref=e101] [cursor=pointer]:
+              - /url: https://eufondovi.gov.hr/
+              - img "strukturni fondovi" [ref=e102]
+            - img "esi fondovi 2014-2020 - operativne konkurentnost i kohezije" [ref=e104]
+  - alert [ref=e105]

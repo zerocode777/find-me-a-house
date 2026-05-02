@@ -1,0 +1,263 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - navigation [ref=e4]:
+      - button "Hrvatska | Hrvatski" [ref=e5]:
+        - img [ref=e6]
+        - button "Hrvatska" [ref=e7] [cursor=pointer]
+        - generic [ref=e8]: "|"
+        - button "Hrvatski" [ref=e9] [cursor=pointer]
+      - generic [ref=e10]:
+        - button "objavite" [ref=e11]:
+          - link "objavite" [ref=e12] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/advertise-property/?from=navbar
+            - generic [ref=e13]: objavite
+        - button "Prijavite se" [ref=e14] [cursor=pointer]
+        - generic [ref=e15]:
+          - button "profil":
+            - generic "profil":
+              - img
+  - generic [ref=e16]:
+    - generic [ref=e17]:
+      - link "logo" [ref=e18] [cursor=pointer]:
+        - /url: https://www.nekretnine.hr/
+        - img "logo" [ref=e20]
+      - img [ref=e21]:
+        - generic [ref=e22]: Br. 1 za kupnju i prodaju u Hrvatskoj
+    - generic [ref=e24]:
+      - tablist "search-form" [ref=e25]:
+        - tab "Kupnja" [selected] [ref=e26] [cursor=pointer]
+        - tab "Najam" [ref=e27] [cursor=pointer]
+        - tab "Agencije" [ref=e28] [cursor=pointer]
+        - tab "Cijene" [ref=e29] [cursor=pointer]
+        - tab "AI Pretraga" [ref=e30] [cursor=pointer]:
+          - text: AI Pretraga
+          - status: Beta
+      - tabpanel "Kupnja" [ref=e31]:
+        - generic [ref=e36]:
+          - img [ref=e37]
+          - textbox "Izvršite novu pretragu unoseći županiju, grad ili naselje" [ref=e38]
+        - button "Kuće - Stanovi" [ref=e41] [cursor=pointer]:
+          - img
+          - generic [ref=e42]: Kuće - Stanovi
+          - img
+        - button [ref=e43] [cursor=pointer]:
+          - img [ref=e44]
+        - button "pretraga" [ref=e45] [cursor=pointer]:
+          - img [ref=e46]
+          - text: pretraga
+  - generic [ref=e47]:
+    - button "AI Pretraga" [ref=e48] [cursor=pointer]:
+      - img [ref=e50]
+      - generic [ref=e51]: AI Pretraga
+    - link "Objavite" [ref=e52] [cursor=pointer]:
+      - /url: https://www.nekretnine.hr/advertise-property/?from=homeShortcut
+      - img [ref=e53]
+      - generic [ref=e54]: Objavite
+    - link "Cijene" [ref=e55] [cursor=pointer]:
+      - /url: https://www.nekretnine.hr/cijene-nekretnina/?from=homeShortcut
+      - img [ref=e56]
+      - generic [ref=e57]: Cijene
+    - link "O nama" [ref=e58] [cursor=pointer]:
+      - /url: https://www.nekretnine.hr/info/tko-smo/?from=homeShortcut
+      - img [ref=e59]
+      - generic [ref=e60]: O nama
+    - link "Agencije" [ref=e61] [cursor=pointer]:
+      - /url: https://www.nekretnine.hr/agencije-nekretnina/?from=homeShortcut
+      - img [ref=e62]
+      - generic [ref=e63]: Agencije
+  - generic [ref=e64]:
+    - generic [ref=e65]:
+      - img [ref=e66]
+      - text: Česte pretrage
+    - generic [ref=e68]:
+      - button "Kuće za prodaja u Zagreb" [ref=e70] [cursor=pointer]:
+        - figure [ref=e71]:
+          - img "Kuće za prodaja u Zagreb" [ref=e72]
+        - generic [ref=e73]:
+          - generic [ref=e74]: Kuće za prodaja u Zagreb
+          - generic [ref=e75]:
+            - status [ref=e76]: Zagreb
+            - status [ref=e77]: Stambeno
+      - button "Kuće za prodaja u Zadar" [ref=e79] [cursor=pointer]:
+        - figure [ref=e80]:
+          - img "Kuće za prodaja u Zadar" [ref=e81]
+        - generic [ref=e82]:
+          - generic [ref=e83]: Kuće za prodaja u Zadar
+          - generic [ref=e84]:
+            - status [ref=e85]: Zadar
+            - status [ref=e86]: Stambeno
+      - button "Kuće za prodaja u Osijek" [ref=e88] [cursor=pointer]:
+        - figure [ref=e89]:
+          - img "Kuće za prodaja u Osijek" [ref=e90]
+        - generic [ref=e91]:
+          - generic [ref=e92]: Kuće za prodaja u Osijek
+          - generic [ref=e93]:
+            - status [ref=e94]: Osijek
+            - status [ref=e95]: Stambeno
+      - button "Kuće za prodaja u Rijeka" [ref=e97] [cursor=pointer]:
+        - figure [ref=e98]:
+          - img "Kuće za prodaja u Rijeka" [ref=e99]
+        - generic [ref=e100]:
+          - generic [ref=e101]: Kuće za prodaja u Rijeka
+          - generic [ref=e102]:
+            - status [ref=e103]: Rijeka
+            - status [ref=e104]: Stambeno
+  - generic [ref=e158]:
+    - heading "Kuće za prodaju na Nekretnine.hr" [level=1] [ref=e159]
+    - paragraph [ref=e160]: Tražite kuću ili stan na prodaju u Hrvatskoj? Na Nekretnine.hr pronaći ćete preko 150.000 oglasa privatnih korisnika i agencija za nekretnine s fotografijama, videozapisima, opisima i svim informacijama koje su Vam potrebne za odabir Vašeg budućeg doma!
+    - tablist [ref=e161]:
+      - tab "Prodaja" [ref=e162] [cursor=pointer]
+      - tab "Najam" [ref=e163] [cursor=pointer]
+      - tab "Agencije" [ref=e164] [cursor=pointer]
+    - tablist [ref=e165]:
+      - tab "Stambene nekretnine" [ref=e166] [cursor=pointer]
+      - tab "Novo" [ref=e167] [cursor=pointer]
+      - tab "Garaže" [ref=e168] [cursor=pointer]
+      - tab "Zgrade" [ref=e169] [cursor=pointer]
+      - tab "Uredi" [ref=e170] [cursor=pointer]
+      - tab "Komercijalne nekretnine" [ref=e171] [cursor=pointer]
+      - tab "Skladišta" [ref=e172] [cursor=pointer]
+      - tab "Radionice i Industrijske nekretnine" [ref=e173] [cursor=pointer]
+      - tab "Zemljišta" [ref=e174] [cursor=pointer]
+      - tab "Hoteli" [ref=e175] [cursor=pointer]
+    - tablist [ref=e176]:
+      - tab "Svi" [ref=e177] [cursor=pointer]
+      - tab "Stanovi" [ref=e178] [cursor=pointer]
+      - tab "Samostojeće Kuće" [ref=e179] [cursor=pointer]
+      - tab "Vikendice" [ref=e180] [cursor=pointer]
+      - tab "Kuće U Nizu" [ref=e181] [cursor=pointer]
+    - tabpanel [ref=e182]:
+      - list [ref=e183]:
+        - listitem [ref=e184]:
+          - text: "125"
+          - link "Bjelovarsko-bilogorska" [ref=e185] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/prodaja-stambene-nekretnine/bjelovarsko-bilogorska-zupanija/opcina/
+        - listitem [ref=e186]:
+          - text: "309"
+          - link "Brodsko-posavska" [ref=e187] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/prodaja-stambene-nekretnine/brodsko-posavska-zupanija/opcina/
+        - listitem [ref=e188]:
+          - text: "1.114"
+          - link "Dubrovačko-neretvanska" [ref=e189] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/prodaja-stambene-nekretnine/dubrovacko-neretvanska-zupanija/opcina/
+        - listitem [ref=e190]:
+          - text: "6.013"
+          - link "Zagreb" [ref=e191] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/prodaja-stambene-nekretnine/zagreb/
+        - listitem [ref=e192]:
+          - text: "32.372"
+          - link "Istarska" [ref=e193] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/prodaja-stambene-nekretnine/istarska-zupanija/opcina/
+        - listitem [ref=e194]:
+          - text: "550"
+          - link "Karlovačka" [ref=e195] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/prodaja-stambene-nekretnine/karlovacka-zupanija/opcina/
+        - listitem [ref=e196]:
+          - text: "178"
+          - link "Koprivničko-križevačka" [ref=e197] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/prodaja-stambene-nekretnine/koprivnicko-krizevacka-zupanija/opcina/
+        - listitem [ref=e198]:
+          - text: "642"
+          - link "Krapinsko-zagorska" [ref=e199] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/prodaja-stambene-nekretnine/krapinsko-zagorska-zupanija/opcina/
+        - listitem [ref=e200]:
+          - text: "1.843"
+          - link "Ličko-senjska" [ref=e201] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/prodaja-stambene-nekretnine/licko-senjska-zupanija/opcina/
+        - listitem [ref=e202]:
+          - text: "366"
+          - link "Međimurska" [ref=e203] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/prodaja-stambene-nekretnine/medimurska-zupanija/opcina/
+        - listitem [ref=e204]:
+          - text: "776"
+          - link "Osječko-baranjska" [ref=e205] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/prodaja-stambene-nekretnine/osjecko-baranjska-zupanija/opcina/
+        - listitem [ref=e206]:
+          - text: "65"
+          - link "Požeško-slavonska" [ref=e207] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/prodaja-stambene-nekretnine/pozesko-slavonska-zupanija/opcina/
+        - listitem [ref=e208]:
+          - text: "26.383"
+          - link "Primorsko-goranska" [ref=e209] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/prodaja-stambene-nekretnine/primorsko-goranska-zupanija/opcina/
+        - listitem [ref=e210]:
+          - text: "261"
+          - link "Sisačko-moslavačka" [ref=e211] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/prodaja-stambene-nekretnine/sisacko-moslavacka-zupanija/opcina/
+        - listitem [ref=e212]:
+          - text: "9.770"
+          - link "Splitsko-dalmatinska" [ref=e213] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/prodaja-stambene-nekretnine/splitsko-dalmatinska-zupanija/opcina/
+        - listitem [ref=e214]:
+          - text: "8.271"
+          - link "Šibensko-kninska" [ref=e215] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/prodaja-stambene-nekretnine/sibensko-kninska-zupanija/opcina/
+        - listitem [ref=e216]:
+          - text: "843"
+          - link "Varaždinska" [ref=e217] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/prodaja-stambene-nekretnine/varazdinska-zupanija/opcina/
+        - listitem [ref=e218]:
+          - text: "78"
+          - link "Virovitičko-podravska" [ref=e219] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/prodaja-stambene-nekretnine/viroviticko-podravska-zupanija/opcina/
+        - listitem [ref=e220]:
+          - text: "124"
+          - link "Vukovarsko-srijemska" [ref=e221] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/prodaja-stambene-nekretnine/vukovarsko-srijemska-zupanija/opcina/
+        - listitem [ref=e222]:
+          - text: "13.836"
+          - link "Zadarska" [ref=e223] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/prodaja-stambene-nekretnine/zadarska-zupanija/opcina/
+        - listitem [ref=e224]:
+          - text: "1.916"
+          - link "Zagrebačka" [ref=e225] [cursor=pointer]:
+            - /url: https://www.nekretnine.hr/prodaja-stambene-nekretnine/zagrebacka-zupanija/opcina/
+  - contentinfo [ref=e226]:
+    - generic [ref=e228]:
+      - generic [ref=e230]:
+        - img [ref=e231]
+        - generic [ref=e232]: Nekretnine.hr
+        - list [ref=e233]:
+          - listitem [ref=e234]:
+            - link "O nama" [ref=e235] [cursor=pointer]:
+              - /url: https://www.nekretnine.hr/info/tko-smo/
+          - listitem [ref=e236]:
+            - link "Kontakti" [ref=e237] [cursor=pointer]:
+              - /url: https://www.nekretnine.hr/info/kontaktirajte-nas/
+      - generic [ref=e239]:
+        - img [ref=e240]
+        - generic [ref=e241]: Agencije i građevinske tvrtke
+        - list [ref=e242]:
+          - listitem [ref=e243]:
+            - link "Objavljivanje oglasa" [ref=e244] [cursor=pointer]:
+              - /url: https://www.nekretnine.hr/info/objava-oglasa/
+          - listitem [ref=e245]:
+            - link "Ostali preporučeni softveri" [ref=e246] [cursor=pointer]:
+              - /url: https://www.nekretnine.hr/info/software-za-nekretnine/
+          - listitem [ref=e247]:
+            - link "Međunarodna vidljivost" [ref=e248] [cursor=pointer]:
+              - /url: https://www.nekretnine.hr/info/medunarodna-vidljivost/
+      - generic [ref=e249]:
+        - generic [ref=e250]:
+          - img [ref=e251]
+          - generic [ref=e252]: Podaci i analiza tržišta
+          - list [ref=e253]:
+            - listitem [ref=e254]:
+              - link "Cijene nekretnina" [ref=e255] [cursor=pointer]:
+                - /url: https://www.nekretnine.hr/cijene-nekretnina/
+        - generic [ref=e256]:
+          - img [ref=e257]
+          - button "Hrvatska" [ref=e258] [cursor=pointer]
+          - text: "|"
+          - button "Hrvatski" [ref=e259] [cursor=pointer]
+    - list [ref=e263]:
+      - listitem [ref=e264]: © 2026 Nekretnine.hr |
+      - listitem [ref=e265]:
+        - link "Opći uvjeti" [ref=e266] [cursor=pointer]:
+          - /url: https://www.nekretnine.hr/terms/
+        - text: ","
+        - link "Politika privatnosti" [ref=e267] [cursor=pointer]:
+          - /url: https://www.nekretnine.hr/terms/privacy/
+        - text: i
+        - link "Korištenje kolačića" [ref=e268] [cursor=pointer]:
+          - /url: https://www.nekretnine.hr/terms/cookie/

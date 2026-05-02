@@ -14,7 +14,7 @@ def _read(name: str) -> str:
 def test_crozilla_parse_extracts_core_fields():
     html = _read("listing_page.html")
     adapter = CrozillaAdapter(client=PoliteClient())
-    listing = adapter.parse(html, "https://www.crozilla-nekretnine.com/nekretnina/stan-rijeka-pecine-12345")
+    listing = adapter.parse(html, "https://www.crozilla.com/nekretnina/17975030")
     assert listing.source_site == SourceSite.CROZILLA
     assert listing.title
     assert listing.price_eur is not None and listing.price_eur > 0

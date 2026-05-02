@@ -1,0 +1,13 @@
+[     590ms] [WARNING] {category: residential, listingType: sale, propertyTypes: null, priceLow: null, priceHigh: null} @ https://d2xum1mt2y0nia.cloudfront.net/generated/73d4ba0.js:0
+[     688ms] [WARNING] [GPT] PubAdsService.enableSingleRequest is deprecated, use googletag.setConfig({singleRequest: ...}) instead.
+https://goo.gle/gpt-message#170 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202604220101/pubads_impl.js?cb=31098170:18
+[     691ms] [WARNING] [GPT] Slot.setCollapseEmptyDiv is deprecated, use Slot.setConfig({collapseDiv: ...}) instead.
+https://goo.gle/gpt-message#171 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202604220101/pubads_impl.js?cb=31098170:18
+[     728ms] [WARNING] 3 is not a valid value for publisherSpecialPurposesIds @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.crozilla.com:1
+[     728ms] [WARNING]  is not a valid value for uspDnsText @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.crozilla.com:1
+[     750ms] [LOG] uspData set usp out of jurisiction value @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.crozilla.com:1
+[     752ms] [LOG] Less than 30 minute have passed since the stored timestamp. @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.crozilla.com:1
+[     935ms] [ERROR] Not signed in with the identity provider. @ https://www.crozilla.com/:0
+[     935ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with AbortError: signal is aborted without reason @ https://accounts.google.com/gsi/client:85
+[     935ms] [ERROR] Not signed in with the identity provider. @ https://www.crozilla.com/:0
+[    3810ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with NetworkError: Error retrieving a token. @ https://accounts.google.com/gsi/client:85

@@ -1,0 +1,353 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - button "Sve Kategorije" [ref=e8] [cursor=pointer]:
+            - img [ref=e9]
+            - generic [ref=e11]: Sve Kategorije
+          - generic [ref=e12]:
+            - generic [ref=e13]:
+              - link "Pomoć" [ref=e14] [cursor=pointer]:
+                - /url: /info/pomoc
+                - paragraph [ref=e15]: Pomoć
+              - button "Prijavi se" [ref=e17] [cursor=pointer]
+              - link "Registriraj se" [ref=e18] [cursor=pointer]:
+                - /url: /user/signup
+                - paragraph [ref=e19]: Registriraj se
+            - button [ref=e21] [cursor=pointer]:
+              - img [ref=e23]
+        - generic [ref=e25]:
+          - link "Olgasnik Oglasnik" [ref=e27] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e28]: Olgasnik
+            - img "Oglasnik" [ref=e29]
+          - generic [ref=e32]:
+            - textbox "Pretraži oglase" [ref=e33]
+            - generic [ref=e34]:
+              - button "Očisti" [ref=e35]
+              - img [ref=e36]
+          - button "Predaj oglas" [ref=e38] [cursor=pointer]:
+            - img [ref=e39]
+            - text: Predaj oglas
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - link "Nekretnine" [ref=e44] [cursor=pointer]:
+            - /url: /nekretnine
+            - generic [ref=e46]:
+              - generic [ref=e47]:
+                - img [ref=e48]
+                - img [ref=e55]
+              - paragraph [ref=e60]: Nekretnine
+          - link "Auto moto i nautika" [ref=e61] [cursor=pointer]:
+            - /url: /auto-moto-i-nautika
+            - generic [ref=e63]:
+              - generic [ref=e64]:
+                - img [ref=e65]
+                - img [ref=e71]
+              - paragraph [ref=e76]: Auto moto i nautika
+          - link "Mobiteli i oprema" [ref=e77] [cursor=pointer]:
+            - /url: /mobiteli-i-oprema
+            - generic [ref=e79]:
+              - generic [ref=e80]:
+                - img [ref=e81]
+                - img [ref=e84]
+              - paragraph [ref=e86]: Mobiteli i oprema
+          - link "Usluge" [ref=e87] [cursor=pointer]:
+            - /url: /usluge
+            - generic [ref=e89]:
+              - generic [ref=e90]:
+                - img [ref=e91]
+                - img [ref=e95]
+              - paragraph [ref=e99]: Usluge
+          - link "Turizam" [ref=e100] [cursor=pointer]:
+            - /url: /turizam
+            - generic [ref=e102]:
+              - generic [ref=e103]:
+                - img [ref=e104]
+                - img [ref=e107]
+              - paragraph [ref=e110]: Turizam
+          - link "Sve Kategorije" [ref=e111] [cursor=pointer]:
+            - /url: /sve
+            - generic [ref=e113]:
+              - generic [ref=e114]:
+                - img [ref=e115]
+                - img [ref=e120]
+              - paragraph [ref=e125]: Sve Kategorije
+        - generic [ref=e126]:
+          - generic [ref=e128]: Najnoviji oglasi nekretnine
+          - generic [ref=e129]:
+            - link "Super Top Oglas PROJEKT UMAG - zgrada B stan 4, prizemlje 44 m² Istarska, Umag 162.412 €" [ref=e130] [cursor=pointer]:
+              - /url: /stanovi-prodaja/projekt-umag-zgrada-b-stan-4-prizemlje-oglas-6781582
+              - generic [ref=e132]:
+                - img [ref=e133]
+                - paragraph: Super Top Oglas
+              - generic [ref=e135]:
+                - paragraph [ref=e136]: PROJEKT UMAG - zgrada B stan 4, prizemlje
+                - paragraph [ref=e138]: 44 m²
+                - paragraph [ref=e139]: Istarska, Umag
+                - paragraph [ref=e142]: 162.412 €
+            - link "Super Top Oglas Podaca- građevinska parcela 3244 m2 s pogledom na otoke, 83 €/m2 ! Građevinsko Splitsko-dalmatinska, Podaca 83 €" [ref=e143] [cursor=pointer]:
+              - /url: /zemljista-prodajem/podaca-gradevinska-parcela-3244-m2-s-pogledom-na-otoke-83-m2-oglas-7030167
+              - generic [ref=e145]:
+                - img [ref=e146]
+                - paragraph: Super Top Oglas
+              - generic [ref=e148]:
+                - paragraph [ref=e149]: Podaca- građevinska parcela 3244 m2 s pogledom na otoke, 83 €/m2 !
+                - paragraph [ref=e151]: Građevinsko
+                - paragraph [ref=e152]: Splitsko-dalmatinska, Podaca
+                - paragraph [ref=e155]: 83 €
+            - 'link "Super Top Oglas Poslovna prilika: poslovna zgrada ugostit. namjene-restoran u Tušiloviću, 665 m2 ugostiteljski lokal 665 m² Karlovačka, Tušilović 370.000 €" [ref=e156] [cursor=pointer]':
+              - /url: /poslovni-prostor-prodajem/poslovna-prilika-poslovna-zgrada-ugostit-namjene-restoran-u-tusilovicu-665-m2-oglas-6780560
+              - generic [ref=e158]:
+                - img [ref=e159]
+                - paragraph: Super Top Oglas
+              - generic [ref=e161]:
+                - paragraph [ref=e162]: "Poslovna prilika: poslovna zgrada ugostit. namjene-restoran u Tušiloviću, 665 m2"
+                - generic [ref=e163]:
+                  - paragraph [ref=e164]: ugostiteljski lokal
+                  - paragraph [ref=e166]: 665 m²
+                - paragraph [ref=e167]: Karlovačka, Tušilović
+                - paragraph [ref=e170]: 370.000 €
+            - link "Super Top Oglas Prodaja, Zemljište, Građevinsko, Ličko-senjska županija, Brinje Građevinsko Ličko-senjska, Brinje 33.000 €" [ref=e171] [cursor=pointer]:
+              - /url: /zemljista-prodajem/prodaja-zemljiste-gradevinsko-licko-senjska-zupanija-brinje-oglas-6220591
+              - generic [ref=e173]:
+                - img [ref=e174]
+                - paragraph: Super Top Oglas
+              - generic [ref=e176]:
+                - paragraph [ref=e177]: Prodaja, Zemljište, Građevinsko, Ličko-senjska županija, Brinje
+                - paragraph [ref=e179]: Građevinsko
+                - paragraph [ref=e180]: Ličko-senjska, Brinje
+                - paragraph [ref=e183]: 33.000 €
+            - link "Top Oglas Samobor / Centar - lijepa kuća s unutarnjim bazenom & uređenim vrtom ! samostojeća kuća 275 m² Zagrebačka, Centar 680.000 €" [ref=e184] [cursor=pointer]:
+              - /url: /kuce-prodaja/samobor-centar-lijepa-kuca-s-unutarnjim-bazenom-uredenim-vrtom-oglas-7030169
+              - generic [ref=e186]:
+                - img [ref=e187]
+                - paragraph: Top Oglas
+              - generic [ref=e189]:
+                - paragraph [ref=e190]: Samobor / Centar - lijepa kuća s unutarnjim bazenom & uređenim vrtom !
+                - generic [ref=e191]:
+                  - paragraph [ref=e192]: samostojeća kuća
+                  - paragraph [ref=e194]: 275 m²
+                - paragraph [ref=e195]: Zagrebačka, Centar
+                - paragraph [ref=e198]: 680.000 €
+            - link "Top Oglas Novalja- kuća sa 2 stana, lijepom terasom, dvorištem & garažom ! dvojni objekt 105 m² Ličko-senjska, Novalja 310.000 €" [ref=e199] [cursor=pointer]:
+              - /url: /kuce-prodaja/novalja-kuca-sa-2-stana-lijepom-terasom-dvoristem-garazom-oglas-7030164
+              - generic [ref=e201]:
+                - img [ref=e202]
+                - paragraph: Top Oglas
+              - generic [ref=e204]:
+                - paragraph [ref=e205]: Novalja- kuća sa 2 stana, lijepom terasom, dvorištem & garažom !
+                - generic [ref=e206]:
+                  - paragraph [ref=e207]: dvojni objekt
+                  - paragraph [ref=e209]: 105 m²
+                - paragraph [ref=e210]: Ličko-senjska, Novalja
+                - paragraph [ref=e213]: 310.000 €
+          - link "Pogledaj najnoviju ponudu nekretnina" [ref=e214] [cursor=pointer]:
+            - /url: /nekretnine
+            - generic [ref=e215]: Pogledaj najnoviju ponudu nekretnina
+            - img [ref=e217]
+        - generic [ref=e219]:
+          - generic [ref=e221]: Najnoviji oglasi automobili
+          - generic [ref=e222]:
+            - link "Top Oglas VW Touareg 3.0 V6 TDI, rijetkost na tržištu 63 000 km, top stanje 1 vlasnik 2009 63.200 km Grad Zagreb, Laščina 14.500 €" [ref=e223] [cursor=pointer]:
+              - /url: /prodaja-automobila/vw-touareg-3-0-v6-tdi-rijetkost-na-trzistu-63-000-km-top-stanje-1-vlasnik-oglas-6777512
+              - generic [ref=e225]:
+                - img [ref=e226]
+                - paragraph: Top Oglas
+              - generic [ref=e228]:
+                - paragraph [ref=e229]: VW Touareg 3.0 V6 TDI, rijetkost na tržištu 63 000 km, top stanje 1 vlasnik
+                - generic [ref=e230]:
+                  - paragraph [ref=e231]: "2009"
+                  - paragraph [ref=e233]: 63.200 km
+                - paragraph [ref=e234]: Grad Zagreb, Laščina
+                - paragraph [ref=e237]: 14.500 €
+            - link "Mercedes- Benz 160 A- klasa reg do 9 mj klima 139000 mala potrošnja 1999 139.000 km Splitsko-dalmatinska, Bačvice 1.850 €" [ref=e238] [cursor=pointer]:
+              - /url: /prodaja-automobila/mercedes-benz-160-a-klasa-reg-do-9-mj-klima-139000-mala-potrosnja-oglas-7031020
+              - generic [ref=e240]:
+                - paragraph [ref=e241]: Mercedes- Benz 160 A- klasa reg do 9 mj klima 139000 mala potrošnja
+                - generic [ref=e242]:
+                  - paragraph [ref=e243]: "1999"
+                  - paragraph [ref=e245]: 139.000 km
+                - paragraph [ref=e246]: Splitsko-dalmatinska, Bačvice
+                - paragraph [ref=e249]: 1.850 €
+            - link "RENAULT CLIO EVOLUTION TCE 90-Tvorničko jamstvo, 15.890,00 € - Akcija 2025 19.538 km Splitsko-dalmatinska, Kaštel Sućurac 15.890 €" [ref=e250] [cursor=pointer]:
+              - /url: /prodaja-automobila/renault-clio-evolution-tce-90-tvornicko-jamstvo-15-890-00-akcija-oglas-6607082
+              - generic [ref=e252]:
+                - paragraph [ref=e253]: RENAULT CLIO EVOLUTION TCE 90-Tvorničko jamstvo, 15.890,00 € - Akcija
+                - generic [ref=e254]:
+                  - paragraph [ref=e255]: "2025"
+                  - paragraph [ref=e257]: 19.538 km
+                - paragraph [ref=e258]: Splitsko-dalmatinska, Kaštel Sućurac
+                - paragraph [ref=e261]: 15.890 €
+            - link "PEUGEOT 2008 1.2 PureTech STYLE- Jamstvo 15 mjeseci!, 15.900,00 € 2022 22.196 km Istarska, Buići 15.900 €" [ref=e262] [cursor=pointer]:
+              - /url: /prodaja-automobila/peugeot-2008-1-2-puretech-style-jamstvo-15-mjeseci-15-900-00-oglas-7027754
+              - generic [ref=e264]:
+                - paragraph [ref=e265]: PEUGEOT 2008 1.2 PureTech STYLE- Jamstvo 15 mjeseci!, 15.900,00 €
+                - generic [ref=e266]:
+                  - paragraph [ref=e267]: "2022"
+                  - paragraph [ref=e269]: 22.196 km
+                - paragraph [ref=e270]: Istarska, Buići
+                - paragraph [ref=e273]: 15.900 €
+            - link "Citroën C3 1.6 BlueHDi diesel reg. 06/2026 – ODLIČAN, BEZ ULAGANJA 2017 155.428 km Grad Zagreb, Ravnice 8.400 €" [ref=e274] [cursor=pointer]:
+              - /url: /prodaja-automobila/citro-n-c3-1-6-bluehdi-diesel-reg-06-2026-odlican-bez-ulaganja-oglas-7030938
+              - generic [ref=e276]:
+                - paragraph [ref=e277]: Citroën C3 1.6 BlueHDi diesel reg. 06/2026 – ODLIČAN, BEZ ULAGANJA
+                - generic [ref=e278]:
+                  - paragraph [ref=e279]: "2017"
+                  - paragraph [ref=e281]: 155.428 km
+                - paragraph [ref=e282]: Grad Zagreb, Ravnice
+                - paragraph [ref=e285]: 8.400 €
+            - link "Nissan Note 1.5 dci tekna, 2x komplet kotača 2014 203.000 km Varaždinska, Varaždin 5.300 €" [ref=e286] [cursor=pointer]:
+              - /url: /prodaja-automobila/nissan-note-1-5-dci-tekna-2x-komplet-kotaca-oglas-6770012
+              - generic [ref=e288]:
+                - paragraph [ref=e289]: Nissan Note 1.5 dci tekna, 2x komplet kotača
+                - generic [ref=e290]:
+                  - paragraph [ref=e291]: "2014"
+                  - paragraph [ref=e293]: 203.000 km
+                - paragraph [ref=e294]: Varaždinska, Varaždin
+                - paragraph [ref=e297]: 5.300 €
+          - link "Pogledaj najnoviju ponudu automobila" [ref=e298] [cursor=pointer]:
+            - /url: /automobili
+            - generic [ref=e299]: Pogledaj najnoviju ponudu automobila
+            - img [ref=e301]
+        - generic [ref=e303]:
+          - generic [ref=e305]: Povjeri proljetne radove profesionalcima
+          - generic [ref=e306]:
+            - link "Top Oglas Rušenje stabala, popravak fasada, popravak krovova, rušenje dimnjaka Rušenje i skraćivanje stabala, popravak, pranje i bojanje fasada, popravak krovova, rušenje dimnjaka i visinski radovi Krapinsko-zagorska Više informacija" [ref=e307] [cursor=pointer]:
+              - /url: /ponuda-ciscenje-odrzavanje-osiguranje/rusenje-stabala-popravak-fasada-popravak-krovova-rusenje-dimnjaka-oglas-7023865
+              - generic [ref=e309]:
+                - img [ref=e310]
+                - paragraph: Top Oglas
+              - generic [ref=e312]:
+                - paragraph [ref=e313]: Rušenje stabala, popravak fasada, popravak krovova, rušenje dimnjaka
+                - generic [ref=e314]: Rušenje i skraćivanje stabala, popravak, pranje i bojanje fasada, popravak krovova, rušenje dimnjaka i visinski radovi
+                - paragraph [ref=e315]: Krapinsko-zagorska
+                - button "Više informacija" [ref=e318]:
+                  - text: Više informacija
+                  - img [ref=e319]
+            - link "Top Oglas Košnja trave, šišanje živice i šikare, cijela Hrvatska i inozemstvo KOŠNJA TRAVE Košnja trave rotacijskim kosilicama- Površina -do 3500m² -3500-7000m² -iznad 7000m² *prema potrebi možemo ponuditi i uslugu odvoza zelene mase Krčenje zaraslih površina(šikara) ŠIŠANJE ŽIVICE Šišanje žive ograde(male živice) Šišanje žive ograde(do 130cm visine) Šišanje žive ograde(visoka živica) Mogućnost usluge na području grada Zagreba, Zagrebačke županije, cijele Hrvatske i inozemstva. Grad Zagreb 20 €" [ref=e321] [cursor=pointer]:
+              - /url: /ponuda-ciscenje-odrzavanje-osiguranje/kosnja-trave-sisanje-zivice-i-sikare-cijela-hrvatska-i-inozemstvo-oglas-6446346
+              - generic [ref=e323]:
+                - img [ref=e324]
+                - paragraph: Top Oglas
+              - generic [ref=e326]:
+                - paragraph [ref=e327]: Košnja trave, šišanje živice i šikare, cijela Hrvatska i inozemstvo
+                - generic [ref=e328]: KOŠNJA TRAVE Košnja trave rotacijskim kosilicama- Površina -do 3500m² -3500-7000m² -iznad 7000m² *prema potrebi možemo ponuditi i uslugu odvoza zelene mase Krčenje zaraslih površina(šikara) ŠIŠANJE ŽIVICE Šišanje žive ograde(male živice) Šišanje žive ograde(do 130cm visine) Šišanje žive ograde(visoka živica) Mogućnost usluge na području grada Zagreba, Zagrebačke županije, cijele Hrvatske i inozemstva.
+                - paragraph [ref=e329]: Grad Zagreb
+                - paragraph [ref=e332]: 20 €
+            - link "Kompletno uređenje okućnica - rušenje drveća-šišanje žive ograde - košnja Rezervirajte sada i dočekajte spremni sa savršeno uređenim okolišem! 🌱 Košnja-malih i velikih površina 🌱 Krčenje 🌱 Šišanje žive ograde - Obrezivanje voćaka i sve ostalo 🌱 Rušenje drveća-orezivanje drveća 🌱 Čišćenje,velikih i malih površina! 🌱 Sve radimo sa profesionalnim alatom,uz prethodnu rezervaciju! -Radimo cjelu Zagrebačku županiju kao i sve ostale županije uz prethodni dogovor i rezervaciju posla! - MOGUĆA SURADNJA SA DRUGIM FIRMAMA UZ PRETHODNI DOGOVOR! -Dugogodišnje iskustvo! -ZA SVE DODATNE INFORMACIJE NAZOVITE 097/7070555 ili WATS app🍀 Zagrebačka, Dubrava 1 €" [ref=e333] [cursor=pointer]:
+              - /url: /ponuda-ciscenje-odrzavanje-osiguranje/kompletno-uredenje-okucnica-rusenje-drveca-sisanje-zive-ograde-kosnja-oglas-6209317
+              - generic [ref=e335]:
+                - paragraph [ref=e336]: Kompletno uređenje okućnica - rušenje drveća-šišanje žive ograde - košnja
+                - generic [ref=e337]: Rezervirajte sada i dočekajte spremni sa savršeno uređenim okolišem! 🌱 Košnja-malih i velikih površina 🌱 Krčenje 🌱 Šišanje žive ograde - Obrezivanje voćaka i sve ostalo 🌱 Rušenje drveća-orezivanje drveća 🌱 Čišćenje,velikih i malih površina! 🌱 Sve radimo sa profesionalnim alatom,uz prethodnu rezervaciju! -Radimo cjelu Zagrebačku županiju kao i sve ostale županije uz prethodni dogovor i rezervaciju posla! - MOGUĆA SURADNJA SA DRUGIM FIRMAMA UZ PRETHODNI DOGOVOR! -Dugogodišnje iskustvo! -ZA SVE DODATNE INFORMACIJE NAZOVITE 097/7070555 ili WATS app🍀
+                - paragraph [ref=e338]: Zagrebačka, Dubrava
+                - paragraph [ref=e341]: 1 €
+            - link "Košnja visoke trave i malčiranje Malčiranje i košnja visoke trave Košnja vinograda Košnja voćnjaka Uređenje zapuštenih površina. Zagrebačka 1 €" [ref=e342] [cursor=pointer]:
+              - /url: /ponuda-ciscenje-odrzavanje-osiguranje/kosnja-visoke-trave-i-malciranje-oglas-6754376
+              - generic [ref=e344]:
+                - paragraph [ref=e345]: Košnja visoke trave i malčiranje
+                - generic [ref=e346]: Malčiranje i košnja visoke trave Košnja vinograda Košnja voćnjaka Uređenje zapuštenih površina.
+                - paragraph [ref=e347]: Zagrebačka
+                - paragraph [ref=e350]: 1 €
+            - link "Istaknuti Oglas Košnja trave, uređivanje i održavanje vrtova i okućnica Usluge uređivanja okućnica, vrtova, dvorišta Srednjoškolac održava dvorišta i vrtove samohodnom rotacijskom kosilicom ili većih površina traktorom sa rotacijskom kosilicom sa niskom razinom buke i ravnim otkosom te po potrebi trimerom. Šišam živice i sl. Povoljno i pouzdano, dolazim u nakraćem mogućem roku. Dolazak i cijene po dogovoru. Grad Zagreb 1 €" [ref=e351] [cursor=pointer]:
+              - /url: /ponuda-ciscenje-odrzavanje-osiguranje/kosnja-trave-uredivanje-i-odrzavanje-vrtova-i-okucnica-oglas-7026298
+              - generic [ref=e353]:
+                - img [ref=e354]
+                - paragraph: Istaknuti Oglas
+              - generic [ref=e356]:
+                - paragraph [ref=e357]: Košnja trave, uređivanje i održavanje vrtova i okućnica
+                - generic [ref=e358]: Usluge uređivanja okućnica, vrtova, dvorišta Srednjoškolac održava dvorišta i vrtove samohodnom rotacijskom kosilicom ili većih površina traktorom sa rotacijskom kosilicom sa niskom razinom buke i ravnim otkosom te po potrebi trimerom. Šišam živice i sl. Povoljno i pouzdano, dolazim u nakraćem mogućem roku. Dolazak i cijene po dogovoru.
+                - paragraph [ref=e359]: Grad Zagreb
+                - paragraph [ref=e362]: 1 €
+            - link "Istaknuti Oglas Čistimo podrume, tavane, šupe, stanove, kuće AKCIJA - Čistimo podrume, tavane, šupe, stanove, kuće. Rušimo pregradne zidove, keramika, parketi, iskopi, ruš. stare voćnjake, drveća, odvoz Grad Zagreb Više informacija" [ref=e363] [cursor=pointer]:
+              - /url: /ponuda-ciscenje-odrzavanje-osiguranje/cistimo-podrume-tavane-supe-stanove-kuce-oglas-7025513
+              - generic [ref=e365]:
+                - img [ref=e366]
+                - paragraph: Istaknuti Oglas
+              - generic [ref=e368]:
+                - paragraph [ref=e369]: Čistimo podrume, tavane, šupe, stanove, kuće
+                - generic [ref=e370]: AKCIJA - Čistimo podrume, tavane, šupe, stanove, kuće. Rušimo pregradne zidove, keramika, parketi, iskopi, ruš. stare voćnjake, drveća, odvoz
+                - paragraph [ref=e371]: Grad Zagreb
+                - button "Više informacija" [ref=e374]:
+                  - text: Više informacija
+                  - img [ref=e375]
+          - link "Pogledaj najnovije oglase" [ref=e377] [cursor=pointer]:
+            - /url: /ponuda-ciscenje-odrzavanje-osiguranje
+            - generic [ref=e378]: Pogledaj najnovije oglase
+            - img [ref=e380]
+      - generic [ref=e382]:
+        - generic [ref=e383]:
+          - generic [ref=e384]:
+            - img "oglasnik" [ref=e385]
+            - generic [ref=e386]:
+              - link "Registracija" [ref=e387] [cursor=pointer]:
+                - /url: /user/signup
+              - link "Predaja oglasa" [ref=e388] [cursor=pointer]:
+                - /url: /predaja-oglasa
+              - link "Vaš kutak" [ref=e389] [cursor=pointer]:
+                - /url: /moj-kutak
+              - link "Cjenik" [ref=e390] [cursor=pointer]:
+                - /url: /info/cjenik
+              - link "O nama" [ref=e391] [cursor=pointer]:
+                - /url: /info/o-nama
+          - generic [ref=e392]:
+            - paragraph [ref=e393]: Sigurnost
+            - generic [ref=e394]:
+              - link "Sigurnost plaćanja" [ref=e395] [cursor=pointer]:
+                - /url: /info/sigurnost-placanja
+              - link "Uvjeti korištenja" [ref=e396] [cursor=pointer]:
+                - /url: /info/uvjeti-koristenja
+              - link "Privatnost podataka" [ref=e397] [cursor=pointer]:
+                - /url: /info/privatnost-podataka
+              - link "Politika kolačića" [ref=e398] [cursor=pointer]:
+                - /url: /info/pravila-o-postupanju-s-kolacicima
+              - link "Sigurnost" [ref=e399] [cursor=pointer]:
+                - /url: /info/sigurnost
+          - generic [ref=e400]:
+            - paragraph [ref=e401]: Pomoć
+            - generic [ref=e402]:
+              - link "Kontakt i podrška" [ref=e403] [cursor=pointer]:
+                - /url: /info/kontakt-i-podrska
+              - link "Zaboravljena lozinka" [ref=e404] [cursor=pointer]:
+                - /url: /user/pwdforgot
+              - link "Česta pitanja" [ref=e405] [cursor=pointer]:
+                - /url: /info/cesto-postavljana-pitanja
+              - link "Uvjeti kupnje" [ref=e406] [cursor=pointer]:
+                - /url: /info/uvjeti-kupnje
+              - link "Pomoć" [ref=e407] [cursor=pointer]:
+                - /url: /info/pomoc
+          - generic [ref=e408]:
+            - paragraph [ref=e409]: Grupacija
+            - generic [ref=e410]:
+              - generic [ref=e411]:
+                - link "Plavi Oglasnik" [ref=e412] [cursor=pointer]:
+                  - /url: /
+                - link "posao.hr" [ref=e413] [cursor=pointer]:
+                  - /url: https://www.posao.hr/
+                - link "auti.hr" [ref=e414] [cursor=pointer]:
+                  - /url: https://www.auti.hr/
+              - generic [ref=e415]:
+                - link [ref=e416] [cursor=pointer]:
+                  - /url: https://www.facebook.com/plavioglasnik
+                  - img [ref=e417]
+                - link [ref=e419] [cursor=pointer]:
+                  - /url: https://www.instagram.com/plavioglasnik/
+                  - img [ref=e420]
+                - link [ref=e422] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/oglasnik-d.o.o.
+                  - img [ref=e423]
+        - generic [ref=e426]:
+          - generic [ref=e427]:
+            - paragraph [ref=e428]: 1989-2026 © Oglasnik d.o.o. Sva prava pridržana. Sadržaj ove web stranice isključiva je odgovornost tvrtke Oglasnik d.o.o.
+            - paragraph [ref=e429]:
+              - text: Unaprijeđenje internetske stranice sufinancirala je Europska unija iz Kohezijskog fonda.
+              - link "Detalji projekta" [ref=e430] [cursor=pointer]:
+                - /url: /info/eu-projekt
+          - generic [ref=e431]:
+            - img "eu" [ref=e433]
+            - link "strukturni fondovi" [ref=e434] [cursor=pointer]:
+              - /url: https://eufondovi.gov.hr/
+              - img "strukturni fondovi" [ref=e435]
+            - img "esi fondovi 2014-2020 - operativne konkurentnost i kohezije" [ref=e437]
+  - alert [ref=e438]

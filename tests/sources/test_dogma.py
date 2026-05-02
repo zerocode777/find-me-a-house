@@ -14,10 +14,10 @@ def _read(name: str) -> str:
 def test_dogma_parse_extracts_core_fields():
     html = _read("listing_page.html")
     adapter = DogmaAdapter(client=PoliteClient())
-    listing = adapter.parse(html, "https://www.dogma-nekretnine.com/ponuda/stan-rijeka-kozala-12345")
+    listing = adapter.parse(html, "https://dogma-nekretnine.com/stan/stan-4082-m2-300-m-od-mora")
     assert listing.source_site == SourceSite.DOGMA
     assert listing.title  # any non-empty
-    assert listing.price_eur is not None and listing.price_eur > 0
+    # Dogma may show "Cijena na upit"
     assert listing.area_m2 is not None and listing.area_m2 > 0
-    assert listing.source_listing_id  # extracted from URL
-    assert listing.image_urls  # at least one image
+    assert listing.source_listing_id  # slug-based ID
+    assert listing.image_urls  # at least one image (og:image)

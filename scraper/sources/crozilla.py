@@ -1,4 +1,4 @@
-"""Crozilla Nekretnine adapter (crozilla-nekretnine.com)."""
+"""Crozilla adapter (crozilla.com)."""
 from __future__ import annotations
 
 import re
@@ -9,16 +9,17 @@ from bs4 import BeautifulSoup
 from scraper.sources.base import SourceAdapter
 from shared.schema import RawListing, SourceSite
 
-BASE = "https://www.crozilla-nekretnine.com"
+BASE = "https://www.crozilla.com"
 SEARCH_PATHS = [
-    "/prodaja-stanova/rijeka/",
-    "/prodaja-kuca/rijeka/",
-    "/prodaja-stanova/primorsko-goranska/",
-    "/prodaja-kuca/primorsko-goranska/",
+    "/na_prodaju-stanovi/rijeka",
+    "/na_prodaju-kuce/rijeka",
+    "/na_prodaju-stanovi/primorsko-goranska",
+    "/na_prodaju-kuce/primorsko-goranska",
 ]
-LISTING_ID_RE = re.compile(r"-(\d+)/?$")
-PRICE_RE = re.compile(r"([\d.,]+)\s*€")
+LISTING_ID_RE = re.compile(r"/(\d{5,})/?$")
+PRICE_RE = re.compile(r"€\s*([\d.,]+)|([\d.,]+)\s*€")
 AREA_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*m²")
+IMAGE_HOST_RE = re.compile(r"https?://m\d+\.spitogatos\.gr/.+\.jpg", re.IGNORECASE)
 
 
 class CrozillaAdapter(SourceAdapter):
@@ -36,11 +37,11 @@ class CrozillaAdapter(SourceAdapter):
             if resp.status_code != 200:
                 break
             soup = BeautifulSoup(resp.text, "lxml")
-            page_urls = [
-                urljoin(BASE, str(a["href"]))
-                for a in soup.select("a[href*='/nekretnina/']")
-                if a.get("href")
-            ]
+            page_urls: list[str] = []
+            for a in soup.select("a[href*='/nekretnina/']"):
+                href = a.get("href")
+                if href:
+                    page_urls.append(urljoin(BASE, str(href)))
             page_urls = list(dict.fromkeys(page_urls))
             if not page_urls:
                 break
@@ -61,26 +62,38 @@ class CrozillaAdapter(SourceAdapter):
         title = title_el.get_text(strip=True) if title_el else "Untitled"
         text = soup.get_text(" ", strip=True)
         price_m = PRICE_RE.search(text)
-        price_eur = int(price_m.group(1).replace(".", "").replace(",", "")) if price_m else None
+        price_eur: int | None = None
+        if price_m:
+            num = (price_m.group(1) or price_m.group(2) or "").replace(".", "").replace(",", "")
+            if num.isdigit():
+                price_eur = int(num)
         area_m = AREA_RE.search(text)
         area_m2 = float(area_m.group(1).replace(",", ".")) if area_m else None
         listing_id_m = LISTING_ID_RE.search(url.rstrip("/"))
         listing_id = listing_id_m.group(1) if listing_id_m else url
-        # description
-        desc_el = soup.select_one(".OglasDescription, .description, [data-testid='ad-description']")
+
+        desc_el = soup.select_one(".description, [itemprop='description'], .property-description")
         description = desc_el.get_text("\n", strip=True) if desc_el else None
-        # image URLs — filter to crozilla-nekretnine.com image paths
+
+        # image URLs — Crozilla uses spitogatos.gr CDN
         image_urls: list[str] = []
+        seen: set[str] = set()
         for img in soup.select("img"):
-            src = img.get("src") or img.get("data-src")
-            if src and isinstance(src, str) and src.startswith("http") and "/img/" in src:
-                image_urls.append(src)
-        # detail dl/dt mapping
+            for attr in ("src", "data-src", "data-original"):
+                raw = img.get(attr)
+                if not raw:
+                    continue
+                src = str(raw)
+                if IMAGE_HOST_RE.match(src) and src not in seen:
+                    seen.add(src)
+                    image_urls.append(src)
+                    break
+
         details: dict[str, str] = {}
         for dt in soup.select("dt"):
             dd = dt.find_next_sibling("dd")
             if dd:
-                details[dt.get_text(strip=True).lower()] = dd.get_text(strip=True)
+                details[dt.get_text(strip=True).lower()] = dd.get_text(" ", strip=True)
 
         year_built_str = details.get("godina izgradnje", "")
         year_built = int(year_built_str) if year_built_str.isdigit() else None
@@ -93,9 +106,9 @@ class CrozillaAdapter(SourceAdapter):
             description=description,
             price_eur=price_eur,
             area_m2=area_m2,
-            rooms_text=details.get("broj soba"),
-            property_type_text=details.get("vrsta nekretnine"),
-            municipality_text=details.get("lokacija") or details.get("grad"),
+            rooms_text=details.get("broj soba") or details.get("sobe"),
+            property_type_text=details.get("tip nekretnine") or details.get("vrsta nekretnine"),
+            municipality_text=details.get("grad") or details.get("lokacija") or details.get("regija"),
             neighborhood_text=details.get("kvart") or details.get("naselje"),
             year_built=year_built,
             condition_text=details.get("stanje"),
@@ -103,7 +116,7 @@ class CrozillaAdapter(SourceAdapter):
             energy_class_text=details.get("energetski razred"),
             heating_text=details.get("grijanje"),
             listed_by_text=details.get("vrsta oglasa") or details.get("oglasivač"),
-            agency_name=details.get("agencija"),
+            agency_name=details.get("agencija") or details.get("ime agencije"),
             image_urls=image_urls[:5],
             raw_data={"details": details, "title": title},
         )

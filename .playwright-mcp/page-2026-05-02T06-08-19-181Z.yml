@@ -1,0 +1,209 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - main [ref=e4]:
+        - link "Burza Nekretnina" [ref=e5] [cursor=pointer]:
+          - /url: /
+          - img "Burza Nekretnina" [ref=e6]
+        - generic [ref=e7]:
+          - link "Kupnja" [ref=e8] [cursor=pointer]:
+            - /url: /search?type=kupnja
+          - link "Najam" [ref=e9] [cursor=pointer]:
+            - /url: /search?type=najam
+          - link "Cijene" [ref=e10] [cursor=pointer]:
+            - /url: /prices
+          - link "Krediti" [ref=e11] [cursor=pointer]:
+            - /url: /credit-calculator
+          - link "Agencije" [ref=e12] [cursor=pointer]:
+            - /url: /agencies
+          - link "Vodič za nekretnine" [ref=e13] [cursor=pointer]:
+            - /url: /articles
+          - generic [ref=e14]:
+            - button "HR" [ref=e16] [cursor=pointer]:
+              - generic [ref=e17]: HR
+              - img [ref=e18]
+            - link "Besplatna procjena" [ref=e20] [cursor=pointer]:
+              - /url: /calculator
+              - button "Besplatna procjena" [ref=e21]
+    - main [ref=e22]:
+      - button "Natrag na rezultate pretraživanja" [ref=e23] [cursor=pointer]:
+        - img [ref=e24]
+        - generic [ref=e26]: Natrag na rezultate pretraživanja
+      - generic [ref=e27]:
+        - generic [ref=e28]:
+          - img "Property main image" [ref=e29] [cursor=pointer]
+          - generic [ref=e30]: Novo
+          - button "Sve fotografije (11)" [ref=e32] [cursor=pointer]:
+            - img [ref=e33]
+            - generic [ref=e35]: Sve fotografije (11)
+        - generic [ref=e36]:
+          - img "Property thumbnail 2" [ref=e38] [cursor=pointer]
+          - img "Property thumbnail 3" [ref=e40] [cursor=pointer]
+          - img "Property thumbnail 4" [ref=e42] [cursor=pointer]
+          - generic [ref=e43] [cursor=pointer]:
+            - img "More photos" [ref=e44]
+            - generic [ref=e46]: "+7"
+    - main [ref=e47]:
+      - generic [ref=e48]:
+        - generic [ref=e49]:
+          - generic [ref=e50]:
+            - generic [ref=e51]:
+              - generic [ref=e52]:
+                - generic [ref=e53]:
+                  - paragraph [ref=e56]: Prodaja
+                  - button "Podijeli" [ref=e58] [cursor=pointer]:
+                    - img [ref=e59]
+                    - generic [ref=e65]: Podijeli
+                - generic [ref=e66]:
+                  - heading "Kuća Samobor, 550 m2, Anindol, prodaja" [level=1] [ref=e67]
+                  - generic [ref=e68]:
+                    - generic [ref=e69]: 3.000.000 EUR
+                    - generic [ref=e70]: ( 5.454,55 EUR/m² )
+                - generic [ref=e71]:
+                  - img [ref=e72]
+                  - generic [ref=e75]: Samobor, Samobor, Zagrebačka
+              - generic [ref=e76]:
+                - generic [ref=e77]:
+                  - paragraph [ref=e78]: Površina
+                  - generic [ref=e79]:
+                    - img [ref=e80]
+                    - generic [ref=e85]: 550 m²
+                - generic [ref=e86]:
+                  - paragraph [ref=e87]: Tip nekretnine
+                  - generic [ref=e88]:
+                    - img [ref=e89]
+                    - generic [ref=e93]: Kuća
+                - generic [ref=e94]:
+                  - paragraph [ref=e95]: Kat
+                  - img [ref=e97]
+                - generic [ref=e101]:
+                  - paragraph [ref=e102]: Sobe
+                  - generic [ref=e103]:
+                    - img [ref=e104]
+                    - generic [ref=e106]: "7"
+                - generic [ref=e107]:
+                  - paragraph [ref=e108]: kupaonice
+                  - generic [ref=e109]:
+                    - img [ref=e110]
+                    - generic [ref=e113]: "0"
+                - generic [ref=e114]:
+                  - paragraph [ref=e115]: Grijanje
+                  - generic [ref=e116]:
+                    - img [ref=e117]
+                    - generic [ref=e123]: Centralno etažno plinsko
+            - generic [ref=e124]:
+              - generic [ref=e125]:
+                - heading "Opis" [level=2] [ref=e126]
+                - paragraph [ref=e128]: Kuća se nalazi na najboljoj lokaciji u Samoboru sa predivnim pogledom. U podrumu je stambeni dio za poslugu, u prizemlju kuće su dvije prostorije, tuš kabina i sauna. Na prvom katu je veliki dnevni boravak sa kuhinjom i terasom, dok se u potkrovlju nalaze 3 spavaće sobe sa kupaonama. Kuća ima garažu sa dva parkirna mjesta. Kuća je vrlo kvalitetno građena i održavana.
+              - button "Vidi više" [ref=e129] [cursor=pointer]
+            - generic [ref=e130]:
+              - heading "Ostalo" [level=2] [ref=e131]
+              - generic [ref=e132]:
+                - generic [ref=e133]:
+                  - img [ref=e134]
+                  - generic [ref=e136]: Autobus
+                - generic [ref=e137]:
+                  - img [ref=e138]
+                  - generic [ref=e140]: Centralno etažno plinsko
+          - generic [ref=e141]:
+            - generic [ref=e142]:
+              - heading "Mapa" [level=2] [ref=e143]
+              - generic [ref=e144]:
+                - img [ref=e145]
+                - generic [ref=e148]: Samobor, Samobor, Zagrebačka
+            - generic [ref=e149]:
+              - img [ref=e150]
+              - paragraph [ref=e152]: Prikazana lokacija je približna. Točna adresa bit će dostupna nakon kontakta s agentom.
+        - generic [ref=e156]:
+          - generic [ref=e157]:
+            - img "Kastel" [ref=e159]
+            - generic [ref=e160]:
+              - heading "Kastel" [level=3] [ref=e161]
+              - paragraph
+          - generic [ref=e162]:
+            - generic [ref=e163]:
+              - paragraph [ref=e164]: Ime agenta
+              - paragraph [ref=e165]: Zorka Kalogjera
+            - generic [ref=e166]:
+              - paragraph [ref=e167]: Kontakt telefon
+              - link "+385 95 9102 356" [ref=e168] [cursor=pointer]:
+                - /url: tel:+385 95 9102 356
+                - img [ref=e169]
+                - generic [ref=e171]: +385 95 9102 356
+            - generic [ref=e172]:
+              - paragraph [ref=e173]: Email
+              - link "zorka.kalogjera@kastel.hr" [ref=e174] [cursor=pointer]:
+                - /url: mailto:zorka.kalogjera@kastel.hr
+                - img [ref=e175]
+                - generic [ref=e178]: zorka.kalogjera@kastel.hr
+            - generic [ref=e179]:
+              - paragraph [ref=e180]: ID nekretnine
+              - paragraph [ref=e181]: "90"
+            - generic [ref=e182]:
+              - paragraph [ref=e183]: BN kod
+              - paragraph [ref=e184]: "7945"
+            - generic [ref=e185]:
+              - paragraph [ref=e186]: Objavljeno
+              - generic [ref=e187]:
+                - img [ref=e188]
+                - generic [ref=e190]: 25. veljače 2026.
+          - button "Kontaktiraj agenciju" [ref=e191] [cursor=pointer]
+    - contentinfo [ref=e192]:
+      - main [ref=e193]:
+        - generic [ref=e194]:
+          - generic [ref=e196]:
+            - link "Burza Nekretnina" [ref=e197] [cursor=pointer]:
+              - /url: /
+              - img "Burza Nekretnina" [ref=e198]
+            - generic [ref=e199]:
+              - paragraph [ref=e200]: Burza nekretnina djeluje na hrvatskom tržištu od 1996.g. i prva je internetska baza ponuda nekretnina u ovom dijelu Europe. Burza nekretnina okupila je vodeće, ali prije svega legalne i profesionalne agencije za nekretnine koje posluju na teritoriju Republike Hrvatske.
+              - paragraph [ref=e201]: Sve agencije članice Burze nekretnina su obvezne potpisnice Kodeksa etike u poslovanju posrednika u posredovanju nekretninama. Članice Burze nekretnina podržavaju legalno poslovanje, transparentne i profesionalne odnose prema klijentima, te kolegijalnost i suradnju s drugim agencijama za nekretnine.
+          - generic [ref=e202]:
+            - generic [ref=e203]:
+              - heading "Poveznice" [level=3] [ref=e204]
+              - list [ref=e205]:
+                - listitem [ref=e206]:
+                  - link "Kupnja" [ref=e207] [cursor=pointer]:
+                    - /url: /search?type=sale
+                - listitem [ref=e208]:
+                  - link "Najam" [ref=e209] [cursor=pointer]:
+                    - /url: /search?type=rent
+                - listitem [ref=e210]:
+                  - link "Cijene" [ref=e211] [cursor=pointer]:
+                    - /url: /prices
+                - listitem [ref=e212]:
+                  - link "Agencije" [ref=e213] [cursor=pointer]:
+                    - /url: /agencies
+                - listitem [ref=e214]:
+                  - link "Vodič za nekretnine" [ref=e215] [cursor=pointer]:
+                    - /url: /articles
+                - listitem [ref=e216]:
+                  - link "Kontaktiraj nas" [ref=e217] [cursor=pointer]:
+                    - /url: /contact
+                - listitem [ref=e218]:
+                  - link "Prijava admin" [ref=e219] [cursor=pointer]:
+                    - /url: /login
+            - generic [ref=e220]:
+              - heading "Pravno" [level=3] [ref=e221]
+              - list [ref=e222]:
+                - listitem [ref=e223]:
+                  - link "Politika privatnosti" [ref=e224] [cursor=pointer]:
+                    - /url: /privacy-policy
+                - listitem [ref=e225]:
+                  - link "Politika kolačića" [ref=e226] [cursor=pointer]:
+                    - /url: /cookie-policy
+      - main [ref=e228]:
+        - paragraph [ref=e229]: Burza nekretnina © 2026 Sva prava pridržana
+  - alert [ref=e230]
+  - dialog "Koristimo kolačiće" [ref=e231]:
+    - generic [ref=e232]:
+      - generic [ref=e233]:
+        - img [ref=e235]
+        - paragraph [ref=e237]: Koristimo kolačiće
+      - paragraph [ref=e239]:
+        - text: Koristimo analitičke kolačiće (Google Analytics) kako bismo razumjeli kako koristite našu stranicu i poboljšali vaše iskustvo. Vaši podaci neće biti dijeljeni s trećim stranama u komercijalne svrhe.
+        - link "Politika privatnosti" [ref=e240] [cursor=pointer]:
+          - /url: /privacy-policy
+      - generic [ref=e241]:
+        - button "Prihvati sve" [ref=e242] [cursor=pointer]
+        - button "Odbij" [ref=e243] [cursor=pointer]

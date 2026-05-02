@@ -1,4 +1,4 @@
-"""Plavi Oglasnik adapter (plavioglasnik.hr)."""
+"""Plavi Oglasnik adapter — now hosted at oglasnik.hr."""
 from __future__ import annotations
 
 import re
@@ -9,16 +9,17 @@ from bs4 import BeautifulSoup
 from scraper.sources.base import SourceAdapter
 from shared.schema import RawListing, SourceSite
 
-BASE = "https://www.plavioglasnik.hr"
+BASE = "https://oglasnik.hr"
 SEARCH_PATHS = [
-    "/nekretnine/prodaja/stan/rijeka",
-    "/nekretnine/prodaja/kuca/rijeka",
-    "/nekretnine/prodaja/stan/primorsko-goranska-zupanija",
-    "/nekretnine/prodaja/kuca/primorsko-goranska-zupanija",
+    "/stanovi-prodaja/rijeka",
+    "/kuce-prodaja/rijeka",
+    "/stanovi-prodaja/primorsko-goranska",
+    "/kuce-prodaja/primorsko-goranska",
 ]
-LISTING_ID_RE = re.compile(r"-(\d+)/?$")
+LISTING_ID_RE = re.compile(r"-oglas-(\d+)/?$")
 PRICE_RE = re.compile(r"([\d.,]+)\s*€")
 AREA_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*m²")
+IMAGE_HOST_RE = re.compile(r"https?://media\.oglasnik\.hr/ads/.+\.jpg", re.IGNORECASE)
 
 
 class PlaviOglasnikAdapter(SourceAdapter):
@@ -38,7 +39,7 @@ class PlaviOglasnikAdapter(SourceAdapter):
             soup = BeautifulSoup(resp.text, "lxml")
             page_urls = [
                 urljoin(BASE, str(a["href"]))
-                for a in soup.select("a[href*='/nekretnine/']")
+                for a in soup.select("a[href*='-oglas-']")
                 if a.get("href")
             ]
             page_urls = list(dict.fromkeys(page_urls))
@@ -69,12 +70,19 @@ class PlaviOglasnikAdapter(SourceAdapter):
         # description
         desc_el = soup.select_one(".OglasDescription, .description, [data-testid='ad-description']")
         description = desc_el.get_text("\n", strip=True) if desc_el else None
-        # image URLs
+        # image URLs — oglasnik.hr stores ad images at media.oglasnik.hr/ads/<id>/...
         image_urls: list[str] = []
+        seen: set[str] = set()
         for img in soup.select("img"):
-            src = img.get("src") or img.get("data-src")
-            if src and isinstance(src, str) and src.startswith("http") and "/photos/" in src:
-                image_urls.append(src)
+            for attr in ("src", "data-src"):
+                raw = img.get(attr)
+                if not raw:
+                    continue
+                src = str(raw)
+                if IMAGE_HOST_RE.match(src) and src not in seen:
+                    seen.add(src)
+                    image_urls.append(src)
+                    break
         # detail dl/dt mapping
         details: dict[str, str] = {}
         for dt in soup.select("dt"):

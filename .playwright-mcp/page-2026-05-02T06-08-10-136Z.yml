@@ -1,0 +1,149 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - main [ref=e4]:
+      - link "Burza Nekretnina" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img "Burza Nekretnina" [ref=e6]
+      - generic [ref=e7]:
+        - link "Kupnja" [ref=e8] [cursor=pointer]:
+          - /url: /search?type=kupnja
+        - link "Najam" [ref=e9] [cursor=pointer]:
+          - /url: /search?type=najam
+        - link "Cijene" [ref=e10] [cursor=pointer]:
+          - /url: /prices
+        - link "Krediti" [ref=e11] [cursor=pointer]:
+          - /url: /credit-calculator
+        - link "Agencije" [ref=e12] [cursor=pointer]:
+          - /url: /agencies
+        - link "Vodič za nekretnine" [ref=e13] [cursor=pointer]:
+          - /url: /articles
+        - generic [ref=e14]:
+          - button "HR" [ref=e16] [cursor=pointer]:
+            - generic [ref=e17]: HR
+            - img [ref=e18]
+          - link "Besplatna procjena" [ref=e20] [cursor=pointer]:
+            - /url: /calculator
+            - button "Besplatna procjena" [ref=e21]
+  - generic [ref=e32]:
+    - generic [ref=e33]:
+      - heading "BURZA NEKRETNINA" [level=1] [ref=e34]
+      - paragraph [ref=e35]: Samo provjerene nekretnine. Samo legalne agencije.
+    - generic [ref=e36]:
+      - generic [ref=e37]:
+        - button "Kupnja" [ref=e38] [cursor=pointer]
+        - button "Najam" [ref=e39] [cursor=pointer]
+      - generic [ref=e41]:
+        - textbox "Pretraži po gradu..." [ref=e42]
+        - button "Search" [ref=e43] [cursor=pointer]:
+          - img [ref=e44]
+  - main [ref=e48]:
+    - heading "NAJTRAŽENIJE LOKACIJE" [level=2] [ref=e50]
+  - main [ref=e65]:
+    - heading "IZDVOJENO ZA VAS" [level=2] [ref=e67]
+  - main [ref=e75]:
+    - heading "VODIČ ZA NEKRETNINE" [level=2] [ref=e77]
+    - paragraph [ref=e84]:
+      - link "Pogledajte više" [ref=e85] [cursor=pointer]:
+        - /url: /articles
+  - main [ref=e87]:
+    - generic [ref=e89]:
+      - paragraph [ref=e91]: Sve za vaš
+      - paragraph [ref=e93]: put kroz tržište nekretnina
+    - generic [ref=e94]:
+      - link "Izračun vrijednosti nekretnine Saznajte realnu tržišnu vrijednost svog svog stana, kuće, poslovnog prostora, garaže ili zemljišta u samo par klikova" [ref=e95] [cursor=pointer]:
+        - /url: /calculator
+        - generic [ref=e96]:
+          - paragraph [ref=e97]: Izračun vrijednosti nekretnine
+          - paragraph [ref=e98]: Saznajte realnu tržišnu vrijednost svog svog stana, kuće, poslovnog prostora, garaže ili zemljišta u samo par klikova
+        - img [ref=e100]
+      - link "Vodič za nekretnine Korisne informacije o tržištu, trendovima, zakonima, propisima i cijenama" [ref=e103] [cursor=pointer]:
+        - /url: /articles
+        - generic [ref=e104]:
+          - paragraph [ref=e105]: Vodič za nekretnine
+          - paragraph [ref=e106]: Korisne informacije o tržištu, trendovima, zakonima, propisima i cijenama
+        - img [ref=e108]
+      - link "Krediti Izračunajte okvirnu mjesečnu ratu kredita i provjerite kako se uklapa u vaš budžet" [ref=e111] [cursor=pointer]:
+        - /url: /credit-calculator
+        - generic [ref=e112]:
+          - paragraph [ref=e113]: Krediti
+          - paragraph [ref=e114]: Izračunajte okvirnu mjesečnu ratu kredita i provjerite kako se uklapa u vaš budžet
+        - img [ref=e116]
+      - generic [ref=e119]:
+        - link "Agencije" [ref=e120] [cursor=pointer]:
+          - /url: /agencies
+          - paragraph [ref=e121]: Agencije
+        - paragraph [ref=e122]:
+          - text: Članice Burze nekretnina isključivo su legalne i kvalitetne agencije za nekretnine upisane u
+          - link "Registar posrednika u prometu nekretnina" [ref=e123] [cursor=pointer]:
+            - /url: https://digitalnakomora.hr/e-javne-ovlasti/promet-nekretnina/registar-posrednika-u-prometu-nekretnina
+          - text: .
+        - link [ref=e124] [cursor=pointer]:
+          - /url: /agencies
+          - img [ref=e126]
+  - main [ref=e130]:
+    - generic [ref=e131]:
+      - generic [ref=e132]:
+        - heading "Tri desetljeća povjerenja" [level=2] [ref=e133]
+        - paragraph [ref=e134]: Burza nekretnina djeluje na hrvatskom tržištu od 1996. godine, pokrenuta je na inicijativu prvih legalnih agencija za nekretnine u Hrvatskoj i prva je internetska baza ponude nekretnina u ovom dijelu Europe. Nastala je kako bi se razvila suradnja između agencija za nekretnine, ali prije svega kako bi se korisnicima usluga pružila kvalitena i profesionalna usluga posredovanja u prometu nekretninama.
+      - generic [ref=e135]:
+        - generic [ref=e136]:
+          - img [ref=e138]
+          - generic [ref=e141]:
+            - paragraph [ref=e142]: Legalne agencije
+            - paragraph [ref=e143]: Sve Članice Burze nekretnina su legalne agencije kojima klijenti mogu vjerovati
+        - generic [ref=e144]:
+          - img [ref=e146]
+          - generic [ref=e149]:
+            - paragraph [ref=e150]: 30 godina iskustva
+            - paragraph [ref=e151]: Najdugovječniji portal za nekretnine u Hrvatskoj
+        - generic [ref=e152]:
+          - img [ref=e154]
+          - generic [ref=e157]:
+            - paragraph [ref=e158]: Jedinstveni oglasi provjerenih nekretnina
+            - paragraph [ref=e159]: Ušteda vremena i sigurnost u svakom koraku
+  - contentinfo [ref=e160]:
+    - main [ref=e161]:
+      - generic [ref=e162]:
+        - generic [ref=e164]:
+          - link "Burza Nekretnina" [ref=e165] [cursor=pointer]:
+            - /url: /
+            - img "Burza Nekretnina" [ref=e166]
+          - generic [ref=e167]:
+            - paragraph [ref=e168]: Burza nekretnina djeluje na hrvatskom tržištu od 1996.g. i prva je internetska baza ponuda nekretnina u ovom dijelu Europe. Burza nekretnina okupila je vodeće, ali prije svega legalne i profesionalne agencije za nekretnine koje posluju na teritoriju Republike Hrvatske.
+            - paragraph [ref=e169]: Sve agencije članice Burze nekretnina su obvezne potpisnice Kodeksa etike u poslovanju posrednika u posredovanju nekretninama. Članice Burze nekretnina podržavaju legalno poslovanje, transparentne i profesionalne odnose prema klijentima, te kolegijalnost i suradnju s drugim agencijama za nekretnine.
+        - generic [ref=e170]:
+          - generic [ref=e171]:
+            - heading "Poveznice" [level=3] [ref=e172]
+            - list [ref=e173]:
+              - listitem [ref=e174]:
+                - link "Kupnja" [ref=e175] [cursor=pointer]:
+                  - /url: /search?type=sale
+              - listitem [ref=e176]:
+                - link "Najam" [ref=e177] [cursor=pointer]:
+                  - /url: /search?type=rent
+              - listitem [ref=e178]:
+                - link "Cijene" [ref=e179] [cursor=pointer]:
+                  - /url: /prices
+              - listitem [ref=e180]:
+                - link "Agencije" [ref=e181] [cursor=pointer]:
+                  - /url: /agencies
+              - listitem [ref=e182]:
+                - link "Vodič za nekretnine" [ref=e183] [cursor=pointer]:
+                  - /url: /articles
+              - listitem [ref=e184]:
+                - link "Kontaktiraj nas" [ref=e185] [cursor=pointer]:
+                  - /url: /contact
+              - listitem [ref=e186]:
+                - link "Prijava admin" [ref=e187] [cursor=pointer]:
+                  - /url: /login
+          - generic [ref=e188]:
+            - heading "Pravno" [level=3] [ref=e189]
+            - list [ref=e190]:
+              - listitem [ref=e191]:
+                - link "Politika privatnosti" [ref=e192] [cursor=pointer]:
+                  - /url: /privacy-policy
+              - listitem [ref=e193]:
+                - link "Politika kolačića" [ref=e194] [cursor=pointer]:
+                  - /url: /cookie-policy
+    - main [ref=e196]:
+      - paragraph [ref=e197]: Burza nekretnina © 2026 Sva prava pridržana

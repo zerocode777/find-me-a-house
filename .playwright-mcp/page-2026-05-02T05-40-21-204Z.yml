@@ -1,0 +1,411 @@
+- generic [ref=e4]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - link "Crozilla Homepage" [ref=e8] [cursor=pointer]:
+        - /url: https://www.crozilla.com
+        - img [ref=e9]
+        - img [ref=e11]
+      - generic [ref=e15]:
+        - link "Dodaj nekretninu" [ref=e16] [cursor=pointer]:
+          - /url: /page/addListing
+          - img [ref=e17]
+        - navigation "Language Switcher" [ref=e19]:
+          - generic [ref=e20]: Language Switcher
+          - list [ref=e21]:
+            - listitem [ref=e22]:
+              - generic [ref=e23]:
+                - text: HR
+                - img [ref=e24]
+        - navigation "Secondary Menu" [ref=e26]:
+          - generic [ref=e27]: Secondary Menu
+          - button "Secondary Navigation" [ref=e28] [cursor=pointer]:
+            - img [ref=e29]
+        - navigation [ref=e31]:
+          - button "User Profile" [ref=e32] [cursor=pointer]:
+            - img [ref=e33]
+  - main [ref=e35]:
+    - generic [ref=e36]:
+      - generic [ref=e37]:
+        - img "Hero Banner" [ref=e38]
+        - generic [ref=e39]:
+          - heading "Pronađi svoje mjesto pod suncem" [level=1] [ref=e40]
+          - generic [ref=e41]:
+            - generic [ref=e42]:
+              - generic [ref=e43]:
+                - radio "Prodaja" [checked] [ref=e44]
+                - generic [ref=e45] [cursor=pointer]: Prodaja
+              - generic [ref=e46]:
+                - radio "Najam" [ref=e47]
+                - generic [ref=e48] [cursor=pointer]: Najam
+            - generic [ref=e49]:
+              - generic [ref=e52]:
+                - generic [ref=e53]:
+                  - img [ref=e54]
+                  - text: Lokacija
+                - textbox "Lokacija" [ref=e57]:
+                  - /placeholder: npr. Zagreb, Pula, Istarska županija
+              - button "Tip nekretnine Kuće - Stanovi" [ref=e61] [cursor=pointer]:
+                - generic [ref=e62]:
+                  - img [ref=e63]
+                  - text: Tip nekretnine
+                - textbox "Tip nekretnine" [ref=e65]: Kuće - Stanovi
+              - button "Cijena" [ref=e69] [cursor=pointer]:
+                - generic [ref=e70]:
+                  - img [ref=e71]
+                  - text: Cijena
+                - textbox "Cijena" [ref=e73]:
+                  - /placeholder: € Od - Do
+              - button "Površina" [ref=e77] [cursor=pointer]:
+                - generic [ref=e78]:
+                  - img [ref=e79]
+                  - text: Površina
+                - textbox "Površina" [ref=e81]:
+                  - /placeholder: m² Od - Do
+              - link "Pretraži" [ref=e83] [cursor=pointer]:
+                - /url: javascript:;
+                - generic [ref=e84]: Pretraži
+                - img [ref=e85]
+      - generic [ref=e88]:
+        - heading "Otkrijte više na Crozilli" [level=2] [ref=e90]
+        - generic [ref=e92]:
+          - article [ref=e94]:
+            - generic [ref=e95]:
+              - heading "Razvijte svoje poslovanje uz Crozillu" [level=3] [ref=e96]
+              - generic [ref=e97]: Registrirajte se na Crozilli i doprite do tisuća potencijalnih kupaca.
+              - paragraph [ref=e98]: REGISTRIRAJTE SE KAO AGENT
+            - figure "Razvijte svoje poslovanje uz Crozillu" [ref=e99]:
+              - img "Razvijte svoje poslovanje uz Crozillu" [ref=e100]
+              - generic [ref=e101]: Razvijte svoje poslovanje uz Crozillu
+            - link "Razvijte svoje poslovanje uz Crozillu" [ref=e102] [cursor=pointer]:
+              - /url: https://www.crozilla.com/agentRegister
+          - article [ref=e104]:
+            - generic [ref=e105]:
+              - heading "Personalizirajte svoje iskustvo" [level=3] [ref=e106]
+              - generic [ref=e107]: Izradite svoj račun kako biste svoje iskustvo učinili personaliziranijim, a pretraživanja bržim i učinkovitijim.
+              - paragraph [ref=e108]: PRIJAVA/REGISTRACIJA
+            - figure "Personalizirajte svoje iskustvo" [ref=e109]:
+              - img "Personalizirajte svoje iskustvo" [ref=e110]
+              - generic [ref=e111]: Personalizirajte svoje iskustvo
+            - link "Personalizirajte svoje iskustvo" [ref=e112] [cursor=pointer]:
+              - /url: /?login=true
+          - article [ref=e114]:
+            - generic [ref=e115]:
+              - heading "Oglasite svoju nekretninu" [level=3] [ref=e116]
+              - generic [ref=e117]: Registrirajte se i objavite svoj oglas na Crozilli kako biste privukli potencijalne kupce/stanare za svoju nekretninu.
+              - paragraph [ref=e118]: OGLASITE SVOJU NEKRETNINU
+            - figure "Oglasite svoju nekretninu" [ref=e119]:
+              - img "Oglasite svoju nekretninu" [ref=e120]
+              - generic [ref=e121]: Oglasite svoju nekretninu
+            - link "Oglasite svoju nekretninu" [ref=e122] [cursor=pointer]:
+              - /url: /page/addListing
+      - generic [ref=e125]:
+        - generic [ref=e126]:
+          - heading "Kuće na prodaju" [level=2] [ref=e127]:
+            - strong [ref=e128]: Kuće
+            - text: na prodaju
+          - navigation [ref=e129]:
+            - list [ref=e130]:
+              - listitem [ref=e131]:
+                - link "Kuće na prodaju Istarska" [ref=e132] [cursor=pointer]:
+                  - /url: /na_prodaju-kuca/istarska
+              - listitem [ref=e133]:
+                - link "Kuće na prodaju Primorsko-goranska" [ref=e134] [cursor=pointer]:
+                  - /url: /na_prodaju-kuca/primorsko-goranska
+              - listitem [ref=e135]:
+                - link "Kuće na prodaju Zadarska" [ref=e136] [cursor=pointer]:
+                  - /url: /na_prodaju-kuca/zadarska
+              - listitem [ref=e137]:
+                - link "Kuće na prodaju Grad Zagreb" [ref=e138] [cursor=pointer]:
+                  - /url: /na_prodaju-kuca/grad-zagreb
+              - listitem [ref=e139]:
+                - link "Kuće na prodaju Centar" [ref=e140] [cursor=pointer]:
+                  - /url: /na_prodaju-kuca/centar-crikvenica
+              - listitem [ref=e141]:
+                - link "Kuće na prodaju Dramalj, Klanfari" [ref=e142] [cursor=pointer]:
+                  - /url: /na_prodaju-kuca/dramalj-klanfari-crikvenica
+              - listitem [ref=e143]:
+                - link "Kuće na prodaju Selce" [ref=e144] [cursor=pointer]:
+                  - /url: /na_prodaju-kuca/selce-crikvenica
+              - listitem [ref=e145]:
+                - link "Kuće na prodaju Opatija" [ref=e146] [cursor=pointer]:
+                  - /url: /na_prodaju-kuca/opatija
+              - listitem [ref=e147]:
+                - link "Kuće na prodaju Rijeka" [ref=e148] [cursor=pointer]:
+                  - /url: /na_prodaju-kuca/rijeka
+              - listitem [ref=e149]:
+                - link "Vile na prodaju Istarska" [ref=e150] [cursor=pointer]:
+                  - /url: /na_prodaju-vile/istarska
+        - generic [ref=e151]:
+          - heading "Stanovi na prodaju" [level=2] [ref=e152]:
+            - strong [ref=e153]: Stanovi
+            - text: na prodaju
+          - navigation [ref=e154]:
+            - list [ref=e155]:
+              - listitem [ref=e156]:
+                - link "Stanovi na prodaju Istarska" [ref=e157] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/istarska
+              - listitem [ref=e158]:
+                - link "Stanovi na prodaju Primorsko-goranska" [ref=e159] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/primorsko-goranska
+              - listitem [ref=e160]:
+                - link "Stanovi na prodaju Zadarska" [ref=e161] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/zadarska
+              - listitem [ref=e162]:
+                - link "Stanovi na prodaju Grad Zagreb" [ref=e163] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/grad-zagreb
+              - listitem [ref=e164]:
+                - link "Stanovi na prodaju Centar" [ref=e165] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/centar-crikvenica
+              - listitem [ref=e166]:
+                - link "Stanovi na prodaju Dramalj, Klanfari" [ref=e167] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/dramalj-klanfari-crikvenica
+              - listitem [ref=e168]:
+                - link "Stanovi na prodaju Zadar" [ref=e169] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/zadar
+              - listitem [ref=e170]:
+                - link "Stanovi na prodaju Petrčane - Kožino" [ref=e171] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/petrcane-kozino-zadar
+              - listitem [ref=e172]:
+                - link "Stanovi na prodaju Diklo - Puntamika" [ref=e173] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/diklo-puntamika-zadar
+              - listitem [ref=e174]:
+                - link "Stanovi na prodaju Selce" [ref=e175] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/selce-crikvenica
+              - listitem [ref=e176]:
+                - link "Stanovi na prodaju Rijeka" [ref=e177] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/rijeka
+              - listitem [ref=e178]:
+                - link "Stanovi na prodaju Opatija" [ref=e179] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/opatija
+              - listitem [ref=e180]:
+                - link "Stanovi na prodaju Donji grad" [ref=e181] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/donji-grad
+              - listitem [ref=e182]:
+                - link "Stanovi na prodaju Pula" [ref=e183] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/pula
+              - listitem [ref=e184]:
+                - link "Stanovi na prodaju Stara Trešnjevka" [ref=e185] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/stara-tresnjevka-tresnjevka-sjever
+              - listitem [ref=e186]:
+                - link "Stanovi na prodaju Seget" [ref=e187] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/seget
+              - listitem [ref=e188]:
+                - link "Stanovi na prodaju Splitsko-dalmatinska" [ref=e189] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/splitsko-dalmatinska
+              - listitem [ref=e190]:
+                - link "Stanovi na prodaju Split" [ref=e191] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/split
+              - listitem [ref=e192]:
+                - link "Stanovi na prodaju Osječko-baranjska" [ref=e193] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/osjecko-baranjska
+              - listitem [ref=e194]:
+                - link "Stanovi na prodaju Osijek" [ref=e195] [cursor=pointer]:
+                  - /url: /na_prodaju-stanovi/osijek
+        - generic [ref=e196]:
+          - heading "Zemljišta na prodaju" [level=2] [ref=e197]:
+            - strong [ref=e198]: Zemljišta
+            - text: na prodaju
+          - navigation [ref=e199]:
+            - list [ref=e200]:
+              - listitem [ref=e201]:
+                - link "Građevinskih zemljišta na prodaju Istarska" [ref=e202] [cursor=pointer]:
+                  - /url: /na_prodaju-gradjevinska_zemljista/istarska
+              - listitem [ref=e203]:
+                - link "Građevinskih zemljišta na prodaju Primorsko-goranska" [ref=e204] [cursor=pointer]:
+                  - /url: /na_prodaju-gradjevinska_zemljista/primorsko-goranska
+              - listitem [ref=e205]:
+                - link "Građevinskih zemljišta na prodaju Zadarska" [ref=e206] [cursor=pointer]:
+                  - /url: /na_prodaju-gradjevinska_zemljista/zadarska
+              - listitem [ref=e207]:
+                - link "Građevinskih zemljišta na prodaju Grad Zagreb" [ref=e208] [cursor=pointer]:
+                  - /url: /na_prodaju-gradjevinska_zemljista/grad-zagreb
+              - listitem [ref=e209]:
+                - link "Građevinskih zemljišta na prodaju Pula" [ref=e210] [cursor=pointer]:
+                  - /url: /na_prodaju-gradjevinska_zemljista/pula
+              - listitem [ref=e211]:
+                - link "Poljoprivredna zemljišta na prodaju Istarska" [ref=e212] [cursor=pointer]:
+                  - /url: /na_prodaju-poljoprivredna_zemljista/istarska
+        - generic [ref=e213]:
+          - heading "Stanovi na najam" [level=2] [ref=e214]:
+            - strong [ref=e215]: Stanovi
+            - text: na najam
+          - navigation [ref=e216]:
+            - list [ref=e217]:
+              - listitem [ref=e218]:
+                - link "Stanovi na najam Primorsko-goranska" [ref=e219] [cursor=pointer]:
+                  - /url: /na_najam-stanovi/primorsko-goranska
+              - listitem [ref=e220]:
+                - link "Stanovi na najam Grad Zagreb" [ref=e221] [cursor=pointer]:
+                  - /url: /na_najam-stanovi/grad-zagreb
+              - listitem [ref=e222]:
+                - link "Stanovi na najam Donji grad" [ref=e223] [cursor=pointer]:
+                  - /url: /na_najam-stanovi/donji-grad
+              - listitem [ref=e224]:
+                - link "Stanovi na najam Rijeka" [ref=e225] [cursor=pointer]:
+                  - /url: /na_najam-stanovi/rijeka
+              - listitem [ref=e226]:
+                - link "Stanovi na najam Splitsko-dalmatinska" [ref=e227] [cursor=pointer]:
+                  - /url: /na_najam-stanovi/splitsko-dalmatinska
+              - listitem [ref=e228]:
+                - link "Stanovi na najam Split" [ref=e229] [cursor=pointer]:
+                  - /url: /na_najam-stanovi/split
+      - generic [ref=e232]:
+        - heading "Nekretnine na prodaju ili iznajmljivanje u cijeloj zemlji" [level=2] [ref=e233]
+        - paragraph [ref=e234]:
+          - text: Tražite nekretnine u Hrvatskoj? Crozilla nudi širok izbor opcija za
+          - link "kupnju" [ref=e235] [cursor=pointer]:
+            - /url: prodaja
+          - text: ili
+          - link "najam" [ref=e236] [cursor=pointer]:
+            - /url: najamnine
+          - text: vaše nekretnine iz snova. S bogatom ponudom nekretnina na prodaju ili za iznajmljivanje, bilo u gradu ili na selu, sigurno ćete pronaći savršenu priliku sukladno vašim potrebama. Bilo da želite kupiti ili iznajmiti, Crozilla osigurava jednostavno korisničko iskustvo s filterima posebno dizajniranim za lako i učinkovito pretraživanje domova, poslovnih prostora ili zemljišta. Istražite naše oglase danas i ostvarite svoj san o kupnji ili najmu nekretnine u Hrvatskoj.
+      - generic [ref=e237]:
+        - heading "Crozilla Blog" [level=2] [ref=e238]
+        - generic [ref=e239]:
+          - generic [ref=e241]:
+            - list [ref=e242]:
+              - listitem [ref=e243]:
+                - article [ref=e244]:
+                  - heading "Kako stvoriti višenamjenske interijere s kliznim vratima i paravanima" [level=3] [ref=e246]
+                  - paragraph [ref=e247]
+                  - figure "Kako stvoriti višenamjenske interijere s kliznim vratima i paravanima" [ref=e248]:
+                    - img "Kako stvoriti višenamjenske interijere s kliznim vratima i paravanima" [ref=e249]
+                    - generic [ref=e250]: Kako stvoriti višenamjenske interijere s kliznim vratima i paravanima
+                  - link "Kako stvoriti višenamjenske interijere s kliznim vratima i paravanima" [ref=e251] [cursor=pointer]:
+                    - /url: https://www.crozilla.com/blog/kako-stvoriti-visenamjenske-interijere-klizna-vrata-paravani
+              - listitem [ref=e252]:
+                - article [ref=e253]:
+                  - 'heading "Zakup državnih poslovnih prostora na 10 godina: 25 lokacija u Zagrebu i drugim gradovima." [level=3] [ref=e255]'
+                  - paragraph [ref=e256]: Tržište Nekretnina
+                  - 'figure "Zakup državnih poslovnih prostora na 10 godina: 25 lokacija u Zagrebu i drugim gradovima." [ref=e257]':
+                    - 'img "Zakup državnih poslovnih prostora na 10 godina: 25 lokacija u Zagrebu i drugim gradovima." [ref=e258]'
+                    - generic [ref=e259]: "Zakup državnih poslovnih prostora na 10 godina: 25 lokacija u Zagrebu i drugim gradovima."
+                  - 'link "Zakup državnih poslovnih prostora na 10 godina: 25 lokacija u Zagrebu i drugim gradovima." [ref=e260] [cursor=pointer]':
+                    - /url: https://www.crozilla.com/blog/zakup-drzavnih-poslovnih-prostora-10-godina-lokacije
+              - listitem [ref=e261]:
+                - article [ref=e262]:
+                  - heading "Koliko vrsta balkona postoji?" [level=3] [ref=e264]
+                  - paragraph [ref=e265]: Dizajn i Trendovi
+                  - figure "Koliko vrsta balkona postoji?" [ref=e266]:
+                    - img "Koliko vrsta balkona postoji?" [ref=e267]
+                    - generic [ref=e268]: Koliko vrsta balkona postoji?
+                  - link "Koliko vrsta balkona postoji?" [ref=e269] [cursor=pointer]:
+                    - /url: https://www.crozilla.com/blog/koliko-vrsta-balkona-postoji
+              - listitem [ref=e270]:
+                - article [ref=e271]:
+                  - heading [level=3] [ref=e273]: "Perimetarski ili volumetrijski alarm: razlike"
+                  - paragraph [ref=e274]: Lifestyle
+                  - figure [ref=e275]:
+                    - img [ref=e276]
+                    - generic [ref=e277]: "Perimetarski ili volumetrijski alarm: razlike"
+                  - link [ref=e278] [cursor=pointer]:
+                    - /url: https://www.crozilla.com/blog/perimetarski-vs-volumetrijski-alarm-razlike
+              - listitem [ref=e279]:
+                - article [ref=e280]:
+                  - heading [level=3] [ref=e282]: Najtraženije destinacije za kupnju apartmana uoči ljeta 2026.
+                  - paragraph [ref=e283]
+                  - figure [ref=e284]:
+                    - img [ref=e285]
+                    - generic [ref=e286]: Najtraženije destinacije za kupnju apartmana uoči ljeta 2026.
+                  - link [ref=e287] [cursor=pointer]:
+                    - /url: https://www.crozilla.com/blog/najtrazenije-destinacije-za-kupnju-apartmana-2026
+              - listitem [ref=e288]:
+                - article [ref=e289]:
+                  - heading [level=3] [ref=e291]: Kako uzgajati limete u zatvorenom prostoru?
+                  - paragraph [ref=e292]: Lifestyle
+                  - figure [ref=e293]:
+                    - img [ref=e294]
+                    - generic [ref=e295]: Kako uzgajati limete u zatvorenom prostoru?
+                  - link [ref=e296] [cursor=pointer]:
+                    - /url: https://www.crozilla.com/blog/kako-uzgajati-limete-u-zatvorenom-prostoru
+            - button [ref=e297] [cursor=pointer]:
+              - img [ref=e299]
+            - generic [ref=e301]: Item 1 of 6
+          - link "Više članaka" [ref=e303] [cursor=pointer]:
+            - /url: https://www.crozilla.com/blog
+        - img "Crozilla Blog" [ref=e305]
+  - contentinfo [ref=e306]:
+    - generic [ref=e310]:
+      - generic [ref=e311]:
+        - generic [ref=e312]:
+          - link "Pronađi svoje mjesto pod suncem" [ref=e313] [cursor=pointer]:
+            - /url: https://www.crozilla.com
+            - img [ref=e314]
+            - img [ref=e316]
+            - generic [ref=e318]: Pronađi svoje mjesto pod suncem
+          - list [ref=e319]:
+            - listitem [ref=e320]:
+              - link "facebook" [ref=e321] [cursor=pointer]:
+                - /url: https://www.facebook.com/Crozilla.nekretnine
+                - img [ref=e322]
+            - listitem [ref=e324]:
+              - link "linkedin" [ref=e325] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/crozilla/
+                - img [ref=e326]
+            - listitem [ref=e328]:
+              - link "instagram" [ref=e329] [cursor=pointer]:
+                - /url: https://www.instagram.com/crozilla_realestate/
+                - img [ref=e330]
+        - navigation "Upoznajte Crozillu" [ref=e333]:
+          - paragraph [ref=e334]:
+            - button "Upoznajte Crozillu"
+          - list [ref=e336]:
+            - listitem [ref=e337]:
+              - link "O nama" [ref=e338] [cursor=pointer]:
+                - /url: /page/o-nama
+            - listitem [ref=e339]:
+              - link "Kontakt" [ref=e340] [cursor=pointer]:
+                - /url: /kontakt
+            - listitem [ref=e341]:
+              - link "Crozilla blog" [ref=e342] [cursor=pointer]:
+                - /url: /blog
+        - navigation "Za privatnike" [ref=e344]:
+          - paragraph [ref=e345]:
+            - button "Za privatnike"
+          - list [ref=e347]:
+            - listitem [ref=e348]:
+              - link "Korisnička prijava" [ref=e349] [cursor=pointer]:
+                - /url: /?login=true
+            - listitem [ref=e350]:
+              - link "Agenti za nekretnine" [ref=e351] [cursor=pointer]:
+                - /url: /agenti
+            - listitem [ref=e352]:
+              - link "Dodaj nekretninu" [ref=e353] [cursor=pointer]:
+                - /url: /page/addListing
+        - navigation "Za profesionalce" [ref=e355]:
+          - paragraph [ref=e356]:
+            - button "Za profesionalce"
+          - list [ref=e358]:
+            - listitem [ref=e359]:
+              - link "Oglašavanje" [ref=e360] [cursor=pointer]:
+                - /url: /page/oglasavanje
+            - listitem [ref=e361]:
+              - link "Registrirajte se kao profesionalac" [ref=e362] [cursor=pointer]:
+                - /url: /agentRegister
+            - listitem [ref=e363]:
+              - link "Prijavite se kao profesionalac" [ref=e364] [cursor=pointer]:
+                - /url: https://www.crozilla.com/agentLogin
+      - generic [ref=e365]:
+        - generic [ref=e367]:
+          - paragraph [ref=e368]: "Valuta:"
+          - generic [ref=e369]:
+            - button "EUR" [ref=e371] [cursor=pointer]:
+              - link "EUR" [ref=e372]:
+                - /url: javascript:;
+                - generic [ref=e373]: EUR
+            - img
+        - generic [ref=e375]:
+          - generic [ref=e376]: Član
+          - text: Indomio Group
+    - generic [ref=e379]:
+      - generic [ref=e381]: Crozilla Copyright ©2026 Sva prava pridržana
+      - navigation [ref=e383]:
+        - list [ref=e384]:
+          - listitem [ref=e385]:
+            - link "Uvjeti korištenja" [ref=e386] [cursor=pointer]:
+              - /url: /page/uvjeti-koristenja
+          - listitem [ref=e387]:
+            - link "Pravila o privatnosti" [ref=e388] [cursor=pointer]:
+              - /url: /page/privatnost
+          - listitem [ref=e389]:
+            - button "Open Kolačići popup" [ref=e390] [cursor=pointer]: Kolačići

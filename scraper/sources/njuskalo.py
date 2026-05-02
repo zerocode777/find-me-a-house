@@ -69,11 +69,17 @@ class NjuskaloAdapter(SourceAdapter):
         # description
         desc_el = soup.select_one(".OglasDescription, .description, [data-testid='ad-description']")
         description = desc_el.get_text("\n", strip=True) if desc_el else None
-        # image URLs
+        # image URLs — gallery slides use class ClassifiedDetailGallery-slideImage
+        # with src or data-src pointing at /image-w920x690/.../slika-NNNN.jpg
         image_urls: list[str] = []
-        for img in soup.select("img"):
-            src = img.get("src") or img.get("data-src")
-            if src and isinstance(src, str) and src.startswith("http") and "/slika" in src:
+        seen: set[str] = set()
+        for img in soup.select("img.ClassifiedDetailGallery-slideImage, img[src*='slika-'], img[data-src*='slika-']"):
+            raw_src = img.get("src") or img.get("data-src")
+            if not raw_src:
+                continue
+            src = str(raw_src)
+            if src.startswith("http") and "slika-" in src and src not in seen:
+                seen.add(src)
                 image_urls.append(src)
         # detail dl/dt mapping
         details: dict[str, str] = {}

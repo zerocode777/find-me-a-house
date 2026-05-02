@@ -1,0 +1,1649 @@
+- generic [ref=e1]:
+  - dialog "Dobro došli na Njuškalo Upravljanje privolama" [ref=e4]:
+    - document [active] [ref=e5]:
+      - heading "Logo" [level=1] [ref=e7]
+      - generic [ref=e8]:
+        - paragraph [ref=e10]:
+          - text: Koristimo kolačiće da Vam omogućimo jednostavno i sigurno korištenje stranice, prikaz prilagođenih oglasa i sadržaja, povezivanje s društvenim mrežama te poboljšanje korisničkog iskustva kroz mjerenje i analizu prometa na stranici. Kolačiće dijelimo s društvenim i oglašivačkim mrežama, te našim
+          - link "partnerima" [ref=e11] [cursor=pointer]:
+            - /url: javascript:Didomi.preferences.show('vendors')
+          - text: ", koji ih mogu kombinirati s drugim podacima koje su prikupili uporabom njihovih usluga na našim ili drugim WEB stranicama. Informacije o nužnim kolačićima pogledajte u"
+          - link "politici kolačića" [ref=e12] [cursor=pointer]:
+            - /url: https://www.njuskalo.hr/index.php?ctl=show_static_page&alias=politika-kolacica
+          - text: .
+          - text: Mi i naši partneri pohranjujemo i pristupamo neosjetljivim informacijama s vašeg uređaja, poput kolačića ili jedinstvenog identifikatora uređaja te obrađujemo osobne podatke poput IP adrese i identifikatore kolačića radi obrade podataka u svrhu prikazivanja personaliziranih oglasa, mjerenja preferencija naših posjetitelja i sl. Svoje postavke u svakom trenutku možete promijeniti klikom na
+          - link "Podešavanje kolačića" [ref=e13] [cursor=pointer]:
+            - /url: javascript:Didomi.preferences.show()
+          - text: .
+          - text: Neki partneri ne traže Vaš pristanak za obradu vaših osobnih podataka već se pozivaju na svoj legitimni poslovni interes. Takvom načinu obrade osobnih podataka možete se usprotiviti u bilo kojem trenutku klikom na „Odaberi“.
+        - paragraph [ref=e15]:
+          - heading "Mi i naši partneri obrađujemo podatke kako slijedi:" [level=2] [ref=e16]
+          - generic [ref=e17]: Analitika, Analitički, Marketinški, Nužni, Oglašivački, Personalizirano oglašavanje i sadržaj, mjerenje oglašavanja i sadržaja, uvidi u publiku i razvoj usluga, Pohrana i/ili pristup podacima na uređaju, Precizni geolokacijski podaci i identifikacija putem skeniranja uređaja
+        - button "Pogledajte naše 1038 partnere" [ref=e18] [cursor=pointer]
+      - generic [ref=e19]:
+        - 'button "Odaberi: Konfigurirajte svoje privole" [ref=e20] [cursor=pointer]': Odaberi
+        - 'button "Prihvati i zatvori: Prihvatite našu obradu podataka i zatvorite" [ref=e21] [cursor=pointer]': Prihvati i zatvori
+  - generic [ref=e24]:
+    - banner [ref=e25]:
+      - navigation [ref=e26]:
+        - generic [ref=e27]:
+          - list [ref=e28]:
+            - listitem [ref=e29]:
+              - link [ref=e30] [cursor=pointer]:
+                - /url: /prijava/
+                - text: Prijava
+            - listitem [ref=e31]:
+              - link [ref=e32] [cursor=pointer]:
+                - /url: /registracija/?context=
+                - text: Registracija
+          - generic [ref=e33]:
+            - generic [ref=e34]: Sve kategorije
+            - list [ref=e35]:
+              - listitem [ref=e36]:
+                - link [ref=e37] [cursor=pointer]:
+                  - /url: /auto-moto
+                  - text: Auto Moto Nautika
+              - listitem [ref=e38]:
+                - link [ref=e39] [cursor=pointer]:
+                  - /url: /nekretnine
+                  - text: Nekretnine
+              - listitem [ref=e40]:
+                - link [ref=e41] [cursor=pointer]:
+                  - /url: https://katalozi.njuskalo.hr
+                  - text: Katalozi
+              - listitem [ref=e42]:
+                - link [ref=e43] [cursor=pointer]:
+                  - /url: /marketplace
+                  - text: Marketplace
+                  - generic: PayProtect
+                - list [ref=e44]:
+                  - listitem [ref=e45]:
+                    - link [ref=e46] [cursor=pointer]:
+                      - /url: /od-glave-do-pete
+                      - text: Od glave do pete
+                  - listitem [ref=e47]:
+                    - link [ref=e48] [cursor=pointer]:
+                      - /url: /sportska-oprema
+                      - text: Sport i oprema
+                  - listitem [ref=e49]:
+                    - link [ref=e50] [cursor=pointer]:
+                      - /url: /sve-za-dom
+                      - text: Sve za dom
+                  - listitem [ref=e51]:
+                    - link [ref=e52] [cursor=pointer]:
+                      - /url: /djecji-svijet
+                      - text: Dječji svijet
+                  - listitem [ref=e53]:
+                    - link [ref=e54] [cursor=pointer]:
+                      - /url: /strojevi-alati
+                      - text: Strojevi i alati
+                  - listitem [ref=e55]:
+                    - link [ref=e56] [cursor=pointer]:
+                      - /url: /usluge
+                      - text: Usluge
+                  - listitem [ref=e57]:
+                    - link [ref=e58] [cursor=pointer]:
+                      - /url: /audio-video-foto
+                      - text: Audio Video Foto
+                  - listitem [ref=e59]:
+                    - link [ref=e60] [cursor=pointer]:
+                      - /url: /mobiteli
+                      - text: Mobiteli
+                  - listitem [ref=e61]:
+                    - link [ref=e62] [cursor=pointer]:
+                      - /url: /glazbala
+                      - text: Glazbala
+                  - listitem [ref=e63]:
+                    - link [ref=e64] [cursor=pointer]:
+                      - /url: /knjige
+                      - text: Literatura
+                  - listitem [ref=e65]:
+                    - link [ref=e66] [cursor=pointer]:
+                      - /url: /informatika
+                      - text: Informatika
+                  - listitem [ref=e67]:
+                    - link [ref=e68] [cursor=pointer]:
+                      - /url: /kucni-ljubimci
+                      - text: Kućni ljubimci
+                  - listitem [ref=e69]:
+                    - link [ref=e70] [cursor=pointer]:
+                      - /url: /blago
+                      - text: Pronađeno blago
+                  - listitem [ref=e71]:
+                    - link [ref=e72] [cursor=pointer]:
+                      - /url: /ostalo
+                      - text: Ostalo
+                  - listitem [ref=e73]:
+                    - link [ref=e74] [cursor=pointer]:
+                      - /url: /poklanjam
+                      - text: Poklanjam
+                  - listitem [ref=e75]:
+                    - link [ref=e76] [cursor=pointer]:
+                      - /url: /hrana-pice
+                      - text: Hrana i piće
+                  - listitem [ref=e77]:
+                    - link [ref=e78] [cursor=pointer]:
+                      - /url: /turisticki-smjestaj
+                      - text: Turistički smještaj
+                  - listitem [ref=e79]:
+                    - link [ref=e80] [cursor=pointer]:
+                      - /url: /posao
+                      - text: Poslovi
+      - generic [ref=e81]:
+        - link "Njuškalo naslovnica" [ref=e82] [cursor=pointer]:
+          - /url: /
+        - search [ref=e83]:
+          - generic [ref=e84]:
+            - generic [ref=e85] [cursor=pointer]: Upiši pojam ili šifru oglasa
+            - combobox "Upiši pojam ili šifru oglasa" [ref=e89]
+            - button "Pretraži" [ref=e90] [cursor=pointer]
+        - link "Predaj oglas" [ref=e91] [cursor=pointer]:
+          - /url: /predaja-oglasa
+    - generic [ref=e94]:
+      - generic [ref=e95]:
+        - navigation [ref=e96]:
+          - list [ref=e97]:
+            - listitem [ref=e98]:
+              - link "Oglasnik" [ref=e99] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e100]:
+              - link "Nekretnine" [ref=e101] [cursor=pointer]:
+                - /url: /nekretnine
+            - listitem [ref=e102]:
+              - link "Prodaja stanova" [ref=e103] [cursor=pointer]:
+                - /url: /prodaja-stanova
+            - listitem [ref=e104]:
+              - link "Primorsko-goranska" [ref=e105] [cursor=pointer]:
+                - /url: /prodaja-stanova/primorsko-goranska
+            - listitem [ref=e106]:
+              - link "Rijeka" [ref=e107] [cursor=pointer]:
+                - /url: /prodaja-stanova/rijeka
+                - strong [ref=e108]: Rijeka
+        - main [ref=e109]:
+          - generic [ref=e110]:
+            - generic [ref=e111]:
+              - generic [ref=e113]:
+                - heading "Prodaja stanova Rijeka" [level=1] [ref=e114]:
+                  - strong [ref=e115]: Prodaja stanova Rijeka
+                - generic [ref=e117]:
+                  - link "Njuškalo nekretnine" [ref=e118] [cursor=pointer]:
+                    - /url: /nekretnine
+                  - text: ": prodaja stanova Rijeka."
+              - generic [ref=e120]:
+                - heading "Kategorije" [level=2] [ref=e121]
+                - generic [ref=e122]:
+                  - list [ref=e123]:
+                    - listitem [ref=e124]:
+                      - link "Banderovo" [ref=e125] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-banderovo
+                      - text: "80"
+                    - listitem [ref=e126]:
+                      - link "Belveder" [ref=e127] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-belveder
+                      - text: "246"
+                    - listitem [ref=e128]:
+                      - link "Bivio" [ref=e129] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-bivio
+                      - text: "73"
+                    - listitem [ref=e130]:
+                      - link "Brajda" [ref=e131] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-brajda
+                      - text: "102"
+                    - listitem [ref=e132]:
+                      - link "Brašćine" [ref=e133] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-brascine
+                      - text: "4"
+                    - listitem [ref=e134]:
+                      - link "Bulevard" [ref=e135] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-bulevard
+                      - text: "72"
+                    - listitem [ref=e136]:
+                      - link "Centar" [ref=e137] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-centar
+                      - text: "806"
+                    - listitem [ref=e138]:
+                      - link "Costabella" [ref=e139] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-costabella
+                      - text: "8"
+                    - listitem [ref=e140]:
+                      - link "Donja Vežica" [ref=e141] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-donja-vezica
+                      - text: "93"
+                    - listitem [ref=e142]:
+                      - link "Draga" [ref=e143] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-draga
+                      - text: "30"
+                    - listitem [ref=e144]:
+                      - link "Drenova" [ref=e145] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-drenova
+                      - text: "125"
+                    - listitem [ref=e146]:
+                      - link "Gornja Vežica" [ref=e147] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-gornja-vezica
+                      - text: "88"
+                    - listitem [ref=e148]:
+                      - link "Grbci" [ref=e149] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-grbci
+                      - text: "10"
+                    - listitem [ref=e150]:
+                      - link "Hosti" [ref=e151] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-hosti
+                      - text: "43"
+                  - list [ref=e152]:
+                    - listitem [ref=e153]:
+                      - link "Kantrida" [ref=e154] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-kantrida
+                      - text: "192"
+                    - listitem [ref=e155]:
+                      - link "Kozala" [ref=e156] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-kozala
+                      - text: "105"
+                    - listitem [ref=e157]:
+                      - link "Krimeja" [ref=e158] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-krimeja
+                      - text: "67"
+                    - listitem [ref=e159]:
+                      - link "Krnjevo" [ref=e160] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-krnjevo
+                      - text: "71"
+                    - listitem [ref=e161]:
+                      - link "Marčeljeva Draga" [ref=e162] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-marceljeva-draga
+                      - text: "56"
+                    - listitem [ref=e163]:
+                      - link "Martinkovac" [ref=e164] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-martinkovac
+                      - text: "36"
+                    - listitem [ref=e165]:
+                      - link "Mlaka" [ref=e166] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-mlaka
+                      - text: "76"
+                    - listitem [ref=e167]:
+                      - link "Orehovica" [ref=e168] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-orehovica
+                      - text: "15"
+                    - listitem [ref=e169]:
+                      - link "Pećine" [ref=e170] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-pecine
+                      - text: "112"
+                    - listitem [ref=e171]:
+                      - link "Pehlin" [ref=e172] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-pehlin
+                      - text: "36"
+                    - listitem [ref=e173]:
+                      - link "Podmurvice" [ref=e174] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-podmurvice
+                      - text: "230"
+                    - listitem [ref=e175]:
+                      - link "Potok" [ref=e176] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-potok
+                      - text: "154"
+                    - listitem [ref=e177]:
+                      - link "Preluk" [ref=e178] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-preluk
+                      - text: "3"
+                    - listitem [ref=e179]:
+                      - link "Pulac" [ref=e180] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-pulac
+                      - text: "10"
+                  - list [ref=e181]:
+                    - listitem [ref=e182]:
+                      - link "Rastočine" [ref=e183] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-rastocine
+                      - text: "45"
+                    - listitem [ref=e184]:
+                      - link "Rujevica" [ref=e185] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-rujevica
+                      - text: "5"
+                    - listitem [ref=e186]:
+                      - link "Srdoči" [ref=e187] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-srdoci
+                      - text: "420"
+                    - listitem [ref=e188]:
+                      - link "Stari Grad" [ref=e189] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-stari-grad
+                      - text: "15"
+                    - listitem [ref=e190]:
+                      - link "Sušak" [ref=e191] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-susak
+                      - text: "55"
+                    - listitem [ref=e192]:
+                      - link "Sveti Kuzam" [ref=e193] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-sveti-kuzam
+                      - text: "2"
+                    - listitem [ref=e194]:
+                      - link "Svilno" [ref=e195] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-svilno
+                      - text: "2"
+                    - listitem [ref=e196]:
+                      - link "Škurinje" [ref=e197] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-skurinje
+                      - text: "116"
+                    - listitem [ref=e198]:
+                      - link "Školjić" [ref=e199] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-skoljic
+                      - text: "21"
+                    - listitem [ref=e200]:
+                      - link "Škurinjska Draga" [ref=e201] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-skurinjska-draga
+                      - text: "3"
+                    - listitem [ref=e202]:
+                      - link "Trsat" [ref=e203] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-trsat
+                      - text: "124"
+                    - listitem [ref=e204]:
+                      - link "Turnić" [ref=e205] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-turnic
+                      - text: "76"
+                    - listitem [ref=e206]:
+                      - link "Vojak" [ref=e207] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-vojak
+                      - text: "63"
+                    - listitem [ref=e208]:
+                      - link "Zamet" [ref=e209] [cursor=pointer]:
+                        - /url: /prodaja-stanova/rijeka-zamet
+                      - text: "256"
+              - generic [ref=e213]:
+                - text: Pozicioniranje na listi može biti određeno različitim parametrima.
+                - link "Saznaj više" [ref=e214] [cursor=pointer]:
+                  - /url: https://www.njuskalo.hr/help/kontakt-i-pomoc/njuskalo-osnove/pozicioniranje-oglasa-cid375
+              - generic [ref=e215]:
+                - navigation [ref=e217]:
+                  - list [ref=e218]:
+                    - listitem [ref=e219]:
+                      - link "Stranica 1" [ref=e220] [cursor=pointer]:
+                        - strong [ref=e221]:
+                          - generic [ref=e222]: Stranica
+                          - text: "1"
+                    - listitem [ref=e223]:
+                      - link "2" [ref=e224] [cursor=pointer]
+                    - listitem [ref=e225]:
+                      - link "3" [ref=e226] [cursor=pointer]
+                    - listitem [ref=e227]:
+                      - link "4" [ref=e228] [cursor=pointer]
+                    - listitem [ref=e229]:
+                      - link "5" [ref=e230] [cursor=pointer]
+                    - listitem [ref=e231]:
+                      - link "6" [ref=e232] [cursor=pointer]
+                    - listitem [ref=e233]:
+                      - link "7-12" [ref=e234] [cursor=pointer]
+                    - listitem [ref=e235]:
+                      - link "Sljedeća" [ref=e236] [cursor=pointer]: Sljedeća »
+                - generic [ref=e237]:
+                  - generic [ref=e238]:
+                    - strong [ref=e239]: "4146"
+                    - text: oglasa
+                  - group [ref=e243]:
+                    - generic [ref=e248]:
+                      - generic [ref=e249] [cursor=pointer]: Sortiraj
+                      - combobox "Sortiraj" [ref=e251] [cursor=pointer]:
+                        - option "Najstariji"
+                        - option "Najnoviji" [selected]
+                        - option "S višom cijenom"
+                        - option "S nižom cijenom"
+                - generic [ref=e252]:
+                  - strong [ref=e253]: Od sada oglase možeš pretraživati i putem karte!
+                  - link "Otvori kartu" [ref=e254] [cursor=pointer]:
+                    - /url: /map-view/prodaja-stanova/rijeka
+                - generic [ref=e255]:
+                  - heading "Istaknute Njuškalo trgovine" [level=2] [ref=e256]
+                  - list [ref=e257]:
+                    - listitem [ref=e258]:
+                      - article [ref=e259]:
+                        - link [ref=e261] [cursor=pointer]:
+                          - /url: /agencija/spatium-nekretnine
+                        - list [ref=e263]:
+                          - listitem [ref=e264]:
+                            - heading "SRDOČI, JEDNOSOBAN STAN U NOVOGRADNJI" [level=3] [ref=e265]:
+                              - link "SRDOČI, JEDNOSOBAN STAN U NOVOGRADNJI" [ref=e266] [cursor=pointer]:
+                                - /url: /nekretnine/srdoci-jednosoban-stan-novogradnji-oglas-50288355
+                            - list [ref=e268]:
+                              - listitem [ref=e269]:
+                                - link "Prikaži na mapi" [ref=e270] [cursor=pointer]:
+                                  - generic [ref=e271]: Prikaži na mapi
+                          - listitem [ref=e272]:
+                            - heading "CENTAR, NAMJEŠTEN STAN 2S+DB" [level=3] [ref=e273]:
+                              - link "CENTAR, NAMJEŠTEN STAN 2S+DB" [ref=e274] [cursor=pointer]:
+                                - /url: /nekretnine/rijeka-centar-dvosoban-stan-oglas-46325112
+                            - list [ref=e276]:
+                              - listitem [ref=e277]:
+                                - link "Prikaži na mapi" [ref=e278] [cursor=pointer]:
+                                  - generic [ref=e279]: Prikaži na mapi
+                          - listitem [ref=e280]:
+                            - heading "TRSAT, VOJAK, DVOSOBNI STAN ZA ADAPTACIJU" [level=3] [ref=e281]:
+                              - link "TRSAT, VOJAK, DVOSOBNI STAN ZA ADAPTACIJU" [ref=e282] [cursor=pointer]:
+                                - /url: /nekretnine/trsat-vojak-dvosobni-stan-adaptaciju-oglas-46333968
+                            - list [ref=e284]:
+                              - listitem [ref=e285]:
+                                - link "Prikaži na mapi" [ref=e286] [cursor=pointer]:
+                                  - generic [ref=e287]: Prikaži na mapi
+                    - listitem [ref=e288]:
+                      - article [ref=e289]:
+                        - link [ref=e291] [cursor=pointer]:
+                          - /url: /agencija/remax-centarnekretnina
+                        - list [ref=e293]:
+                          - listitem [ref=e294]:
+                            - heading "Rijeka, Centar, Stan na prestižnoj lokaciji, 82m2" [level=3] [ref=e295]:
+                              - link "Rijeka, Centar, Stan na prestižnoj lokaciji, 82m2" [ref=e296] [cursor=pointer]:
+                                - /url: /nekretnine/rijeka-centar-stan-pogledom-guvernerovu-palacu-82m2-oglas-49466087
+                            - list [ref=e298]:
+                              - listitem [ref=e299]:
+                                - link "Prikaži na mapi" [ref=e300] [cursor=pointer]:
+                                  - generic [ref=e301]: Prikaži na mapi
+                          - listitem [ref=e302]:
+                            - heading "Rijeka, Belveder - etaža kuće" [level=3] [ref=e303]:
+                              - link "Rijeka, Belveder - etaža kuće" [ref=e304] [cursor=pointer]:
+                                - /url: /nekretnine/rijeka-belveder-etaza-kuce-oglas-43505365
+                            - list [ref=e306]:
+                              - listitem [ref=e307]:
+                                - link "Prikaži na mapi" [ref=e308] [cursor=pointer]:
+                                  - generic [ref=e309]: Prikaži na mapi
+                          - listitem [ref=e310]:
+                            - heading "Rijeka, Podmurvice- novogradnja, prvi kat, pogled na more" [level=3] [ref=e311]:
+                              - link "Rijeka, Podmurvice- novogradnja, prvi kat, pogled na more" [ref=e312] [cursor=pointer]:
+                                - /url: /nekretnine/rijeka-podmurvice-novogradnja-prvi-kat-pogled-more-oglas-50110680
+                            - list [ref=e314]:
+                              - listitem [ref=e315]:
+                                - link "Prikaži na mapi" [ref=e316] [cursor=pointer]:
+                                  - generic [ref=e317]: Prikaži na mapi
+                              - listitem [ref=e318]:
+                                - link "Tlocrt" [ref=e319] [cursor=pointer]:
+                                  - generic [ref=e320]: Tlocrt
+                    - listitem [ref=e321]:
+                      - article [ref=e322]:
+                        - link [ref=e324] [cursor=pointer]:
+                          - /url: /agencija/casabella
+                        - list [ref=e326]:
+                          - listitem [ref=e327]:
+                            - heading "Rijeka, Vojak, 54m2, 2S+DB!" [level=3] [ref=e328]:
+                              - link "Rijeka, Vojak, 54m2, 2S+DB!" [ref=e329] [cursor=pointer]:
+                                - /url: /nekretnine/rijeka-vojak-54m2-2s-db-oglas-50375354
+                            - list [ref=e331]:
+                              - listitem [ref=e332]:
+                                - link "Prikaži na mapi" [ref=e333] [cursor=pointer]:
+                                  - generic [ref=e334]: Prikaži na mapi
+                          - listitem [ref=e335]:
+                            - heading "Turnić, Rijeka, 2SB+DB, balkon, 70m2 pripadajuća okućnica s voćkama 15" [level=3] [ref=e336]:
+                              - link "Turnić, Rijeka, 2SB+DB, balkon, 70m2 pripadajuća okućnica s voćkama 15" [ref=e337] [cursor=pointer]:
+                                - /url: /nekretnine/turnic-rijeka-2sb-db-balkon-70m2-pripadajuca-okucnica-vockama-15-oglas-48179765
+                            - list [ref=e339]:
+                              - listitem [ref=e340]:
+                                - link "Prikaži na mapi" [ref=e341] [cursor=pointer]:
+                                  - generic [ref=e342]: Prikaži na mapi
+                          - listitem [ref=e343]:
+                            - heading "Rijeka – Brajda vrhunska lokacija u blizini fakulteta prostran 2SB+DB" [level=3] [ref=e344]:
+                              - link "Rijeka – Brajda vrhunska lokacija u blizini fakulteta prostran 2SB+DB" [ref=e345] [cursor=pointer]:
+                                - /url: /nekretnine/rijeka-brajda-2s-db-84.44m2-oglas-49728958
+                            - list [ref=e347]:
+                              - listitem [ref=e348]:
+                                - link "Prikaži na mapi" [ref=e349] [cursor=pointer]:
+                                  - generic [ref=e350]: Prikaži na mapi
+                              - listitem [ref=e351]:
+                                - link "Video" [ref=e352] [cursor=pointer]:
+                                  - generic [ref=e353]: Video
+                - generic [ref=e354]:
+                  - heading "Vau Vau Njuškalo oglasi" [level=2] [ref=e355]
+                  - list [ref=e356]:
+                    - listitem [ref=e357]:
+                      - article [ref=e358]:
+                        - heading "RIJEKA, KRNJEVO - Dvosoban stan s balkonom i pogledom na more" [level=3] [ref=e359]:
+                          - link "RIJEKA, KRNJEVO - Dvosoban stan s balkonom i pogledom na more" [ref=e360] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-krnjevo-dvosoban-stan-lodom-pogledom-more-oglas-50375705
+                        - link [ref=e362] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-krnjevo-dvosoban-stan-lodom-pogledom-more-oglas-50375705
+                        - generic [ref=e363]:
+                          - text: Stan u stambenoj zgradi, visoko prizemlje
+                          - text: "Stambena površina: 62 m2"
+                          - text: "Lokacija: Rijeka, Krnjevo"
+                        - generic [ref=e364]:
+                          - text: "Objavljen:"
+                          - time [ref=e365]: 01.05.2026.
+                        - list [ref=e367]:
+                          - listitem [ref=e368]:
+                            - button "Spremi oglas" [ref=e369] [cursor=pointer]:
+                              - generic [ref=e370]: Spremi oglas
+                        - list [ref=e372]:
+                          - listitem [ref=e373]:
+                            - link "Prikaži na mapi" [ref=e374] [cursor=pointer]:
+                              - generic [ref=e375]: Prikaži na mapi
+                        - list [ref=e377]:
+                          - listitem [ref=e378]:
+                            - strong [ref=e379]: 190.000 €
+                    - listitem [ref=e380]:
+                      - article [ref=e381]:
+                        - heading "Rijeka, Kantrida - dvosoban klasičan, prizemlje" [level=3] [ref=e382]:
+                          - link "Rijeka, Kantrida - dvosoban klasičan, prizemlje" [ref=e383] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-kantrida-dvosoban-klasican-prizemlje-oglas-50288512
+                        - link [ref=e385] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-kantrida-dvosoban-klasican-prizemlje-oglas-50288512
+                        - generic [ref=e386]:
+                          - text: Stan u stambenoj zgradi, prizemlje
+                          - text: "Stambena površina: 57 m2"
+                          - text: "Lokacija: Rijeka, Kantrida"
+                        - generic [ref=e387]:
+                          - text: "Objavljen:"
+                          - time [ref=e388]: 30.04.2026.
+                        - list [ref=e390]:
+                          - listitem [ref=e391]:
+                            - button "Spremi oglas" [ref=e392] [cursor=pointer]:
+                              - generic [ref=e393]: Spremi oglas
+                        - list [ref=e395]:
+                          - listitem [ref=e396]:
+                            - link "Prikaži na mapi" [ref=e397] [cursor=pointer]:
+                              - generic [ref=e398]: Prikaži na mapi
+                        - list [ref=e400]:
+                          - listitem [ref=e401]:
+                            - strong [ref=e402]: 186.000 €
+                    - listitem [ref=e403]:
+                      - article [ref=e404]:
+                        - heading "Rijeka, Škurinje, Trosoban stan s balkonom, 84m2" [level=3] [ref=e405]:
+                          - link "Rijeka, Škurinje, Trosoban stan s balkonom, 84m2" [ref=e406] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-skurinje-trosoban-stan-balkonom-84m2-oglas-49943048
+                        - link [ref=e408] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-skurinje-trosoban-stan-balkonom-84m2-oglas-49943048
+                        - generic [ref=e409]:
+                          - text: Stan u stambenoj zgradi, 2. kat
+                          - text: "Stambena površina: 84.12 m2"
+                          - text: "Lokacija: Rijeka, Škurinje"
+                        - generic [ref=e410]:
+                          - text: "Objavljen:"
+                          - time [ref=e411]: 30.04.2026.
+                        - list [ref=e413]:
+                          - listitem [ref=e414]:
+                            - button "Spremi oglas" [ref=e415] [cursor=pointer]:
+                              - generic [ref=e416]: Spremi oglas
+                        - list [ref=e418]:
+                          - listitem [ref=e419]:
+                            - link "Prikaži na mapi" [ref=e420] [cursor=pointer]:
+                              - generic [ref=e421]: Prikaži na mapi
+                        - list [ref=e423]:
+                          - listitem [ref=e424]:
+                            - strong [ref=e425]: 249.000 €
+                    - listitem [ref=e426]:
+                      - article [ref=e427]:
+                        - heading "NOVO NA TRŽIŠTU-2s+db potpuno adaptiran i namješten!!" [level=3] [ref=e428]:
+                          - link "NOVO NA TRŽIŠTU-2s+db potpuno adaptiran i namješten!!" [ref=e429] [cursor=pointer]:
+                            - /url: /nekretnine/trzistu-2s-db-potpuno-adaptiran-namjesten-oglas-50428720
+                        - link [ref=e431] [cursor=pointer]:
+                          - /url: /nekretnine/trzistu-2s-db-potpuno-adaptiran-namjesten-oglas-50428720
+                        - generic [ref=e432]:
+                          - text: Stan u stambenoj zgradi
+                          - text: "Stambena površina: 57.75 m2"
+                          - text: "Lokacija: Rijeka, Turnić"
+                        - generic [ref=e433]:
+                          - text: "Objavljen:"
+                          - time [ref=e434]: 30.04.2026.
+                        - list [ref=e436]:
+                          - listitem [ref=e437]:
+                            - button "Spremi oglas" [ref=e438] [cursor=pointer]:
+                              - generic [ref=e439]: Spremi oglas
+                        - list [ref=e441]:
+                          - listitem [ref=e442]:
+                            - link "Prikaži na mapi" [ref=e443] [cursor=pointer]:
+                              - generic [ref=e444]: Prikaži na mapi
+                        - list [ref=e446]:
+                          - listitem [ref=e447]:
+                            - strong [ref=e448]: 245.000 €
+                    - listitem [ref=e449]:
+                      - article [ref=e450]:
+                        - heading "PROJEKT RIO KANTRIDA S6-5-B1" [level=3] [ref=e451]:
+                          - link "PROJEKT RIO KANTRIDA S6-5-B1" [ref=e452] [cursor=pointer]:
+                            - /url: /nekretnine/projekt-rio-kantrida-s6-5-b1-oglas-46836607
+                        - link [ref=e454] [cursor=pointer]:
+                          - /url: /nekretnine/projekt-rio-kantrida-s6-5-b1-oglas-46836607
+                        - generic [ref=e455]:
+                          - text: Stan u stambenoj zgradi
+                          - text: "Stambena površina: 84.46 m2"
+                          - text: "Lokacija: Rijeka, Kantrida"
+                        - generic [ref=e456]:
+                          - text: "Objavljen:"
+                          - time [ref=e457]: 29.04.2026.
+                        - list [ref=e459]:
+                          - listitem [ref=e460]:
+                            - button "Spremi oglas" [ref=e461] [cursor=pointer]:
+                              - generic [ref=e462]: Spremi oglas
+                        - list [ref=e464]:
+                          - listitem [ref=e465]:
+                            - link "Prikaži na mapi" [ref=e466] [cursor=pointer]:
+                              - generic [ref=e467]: Prikaži na mapi
+                        - list [ref=e469]:
+                          - listitem [ref=e470]:
+                            - strong [ref=e471]: 353.887 €
+                    - listitem [ref=e472]:
+                      - article [ref=e473]:
+                        - heading "RIJEKA, CENTAR- odlično uređen stan s balkonom!!!" [level=3] [ref=e474]:
+                          - link "RIJEKA, CENTAR- odlično uređen stan s balkonom!!!" [ref=e475] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-centar-odlicno-ureden-stan-balkonom-oglas-48443565
+                        - link [ref=e477] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-centar-odlicno-ureden-stan-balkonom-oglas-48443565
+                        - generic [ref=e478]:
+                          - text: Stan u stambenoj zgradi, 4. kat
+                          - text: "Stambena površina: 105 m2"
+                          - text: "Lokacija: Rijeka, Centar"
+                        - generic [ref=e479]:
+                          - text: "Objavljen:"
+                          - time [ref=e480]: 23.04.2026.
+                        - list [ref=e482]:
+                          - listitem [ref=e483]:
+                            - button "Spremi oglas" [ref=e484] [cursor=pointer]:
+                              - generic [ref=e485]: Spremi oglas
+                        - list [ref=e487]:
+                          - listitem [ref=e488]:
+                            - link "Prikaži na mapi" [ref=e489] [cursor=pointer]:
+                              - generic [ref=e490]: Prikaži na mapi
+                        - list [ref=e492]:
+                          - listitem [ref=e493]:
+                            - strong [ref=e494]: 315.000 €
+                - generic [ref=e496]:
+                  - heading "Njuškalo oglasi" [level=2] [ref=e497]
+                  - list [ref=e498]:
+                    - listitem [ref=e499]:
+                      - article [ref=e500]:
+                        - heading "Rijeka Belveder 3SB+DB stan, 3 balkona,lift,nov,osunčan, BEZ AGENCIJE" [level=3] [ref=e501]:
+                          - link "Rijeka Belveder 3SB+DB stan, 3 balkona,lift,nov,osunčan, BEZ AGENCIJE" [ref=e502] [cursor=pointer]:
+                            - /url: /nekretnine/zagreb-borongaj-1s-24m2-parking-ostava-renoviran-oglas-40661323
+                        - link [ref=e504] [cursor=pointer]:
+                          - /url: /nekretnine/zagreb-borongaj-1s-24m2-parking-ostava-renoviran-oglas-40661323
+                        - generic [ref=e505]:
+                          - text: Stan u stambenoj zgradi, 11. kat
+                          - text: "Stambena površina: 76 m2"
+                          - text: "Lokacija: Rijeka, Belveder"
+                        - generic [ref=e506]:
+                          - text: "Objavljen:"
+                          - time [ref=e507]: 02.05.2026.
+                        - list [ref=e509]:
+                          - listitem [ref=e510]:
+                            - button "Spremi oglas" [ref=e511] [cursor=pointer]:
+                              - generic [ref=e512]: Spremi oglas
+                        - list [ref=e514]:
+                          - listitem [ref=e515]:
+                            - link "Prikaži na mapi" [ref=e516] [cursor=pointer]:
+                              - generic [ref=e517]: Prikaži na mapi
+                          - listitem [ref=e518]:
+                            - link "Tlocrt" [ref=e519] [cursor=pointer]:
+                              - generic [ref=e520]: Tlocrt
+                          - listitem [ref=e521]:
+                            - generic "Korisnik nije trgovac" [ref=e522]:
+                              - generic [ref=e523]: Korisnik nije trgovac
+                        - list [ref=e525]:
+                          - listitem [ref=e526]:
+                            - strong [ref=e527]: 287.000 €
+                    - listitem [ref=e528]:
+                      - article [ref=e529]:
+                        - heading "PRELIJEPI VELIKI STAN U CENTRU RIJEKE!" [level=3] [ref=e530]:
+                          - link "PRELIJEPI VELIKI STAN U CENTRU RIJEKE!" [ref=e531] [cursor=pointer]:
+                            - /url: /nekretnine/prelijepi-veliki-stan-centru-rijeke-oglas-50134785
+                        - link [ref=e533] [cursor=pointer]:
+                          - /url: /nekretnine/prelijepi-veliki-stan-centru-rijeke-oglas-50134785
+                        - generic [ref=e534]:
+                          - text: Stan u stambenoj zgradi
+                          - text: "Stambena površina: 95 m2"
+                          - text: "Lokacija: Rijeka, Sušak"
+                        - generic [ref=e535]:
+                          - text: "Objavljen:"
+                          - time [ref=e536]: 01.05.2026.
+                        - list [ref=e538]:
+                          - listitem [ref=e539]:
+                            - button "Spremi oglas" [ref=e540] [cursor=pointer]:
+                              - generic [ref=e541]: Spremi oglas
+                        - list [ref=e543]:
+                          - listitem [ref=e544]:
+                            - link "Prikaži na mapi" [ref=e545] [cursor=pointer]:
+                              - generic [ref=e546]: Prikaži na mapi
+                        - list [ref=e548]:
+                          - listitem [ref=e549]:
+                            - strong [ref=e550]: 430.000 €
+                    - listitem [ref=e551]:
+                      - article [ref=e552]:
+                        - 'heading "Stan: Rijeka, Donji Zamet, do Kantride,110.00 m2,rl" [level=3] [ref=e553]':
+                          - 'link "Stan: Rijeka, Donji Zamet, do Kantride,110.00 m2,rl" [ref=e554] [cursor=pointer]':
+                            - /url: /nekretnine/stan-rijeka-110.00-m2-novogradnja-oglas-50444276
+                        - link [ref=e556] [cursor=pointer]:
+                          - /url: /nekretnine/stan-rijeka-110.00-m2-novogradnja-oglas-50444276
+                        - generic [ref=e557]:
+                          - text: Stan u stambenoj zgradi, prizemlje
+                          - text: "Stambena površina: 110.4 m2"
+                          - text: "Lokacija: Rijeka, Zamet"
+                        - generic [ref=e558]:
+                          - text: "Objavljen:"
+                          - time [ref=e559]: 01.05.2026.
+                        - list [ref=e561]:
+                          - listitem [ref=e562]:
+                            - button "Spremi oglas" [ref=e563] [cursor=pointer]:
+                              - generic [ref=e564]: Spremi oglas
+                        - list [ref=e566]:
+                          - listitem [ref=e567]:
+                            - link "Prikaži na mapi" [ref=e568] [cursor=pointer]:
+                              - generic [ref=e569]: Prikaži na mapi
+                        - list [ref=e571]:
+                          - listitem [ref=e572]:
+                            - strong [ref=e573]: 350.000 €
+                    - listitem [ref=e574]:
+                      - article [ref=e575]:
+                        - 'heading "Stan: Rijeka, Podpinjol , Prilika" [level=3] [ref=e576]':
+                          - 'link "Stan: Rijeka, Podpinjol , Prilika" [ref=e577] [cursor=pointer]':
+                            - /url: /nekretnine/stan-rijeka-59.00-m2-oglas-49832129
+                        - link [ref=e579] [cursor=pointer]:
+                          - /url: /nekretnine/stan-rijeka-59.00-m2-oglas-49832129
+                        - generic [ref=e580]:
+                          - text: Stan u stambenoj zgradi, 2. kat
+                          - text: "Stambena površina: 59 m2"
+                          - text: "Lokacija: Rijeka, Mlaka"
+                        - generic [ref=e581]:
+                          - text: "Objavljen:"
+                          - time [ref=e582]: 01.05.2026.
+                        - list [ref=e584]:
+                          - listitem [ref=e585]:
+                            - button "Spremi oglas" [ref=e586] [cursor=pointer]:
+                              - generic [ref=e587]: Spremi oglas
+                        - list [ref=e589]:
+                          - listitem [ref=e590]:
+                            - link "Prikaži na mapi" [ref=e591] [cursor=pointer]:
+                              - generic [ref=e592]: Prikaži na mapi
+                        - list [ref=e594]:
+                          - listitem [ref=e595]:
+                            - strong [ref=e596]: 174.500 €
+                    - listitem [ref=e597]:
+                      - article [ref=e598]:
+                        - 'heading "Stan: Rijeka, Belveder , 98.00 m2" [level=3] [ref=e599]':
+                          - 'link "Stan: Rijeka, Belveder , 98.00 m2" [ref=e600] [cursor=pointer]':
+                            - /url: /nekretnine/stan-rijeka-98.00-m2-oglas-50033349
+                        - link [ref=e602] [cursor=pointer]:
+                          - /url: /nekretnine/stan-rijeka-98.00-m2-oglas-50033349
+                        - generic [ref=e603]:
+                          - text: Stan u stambenoj zgradi, 1. kat
+                          - text: "Stambena površina: 98.5 m2"
+                          - text: "Lokacija: Rijeka, Belveder"
+                        - generic [ref=e604]:
+                          - text: "Objavljen:"
+                          - time [ref=e605]: 01.05.2026.
+                        - list [ref=e607]:
+                          - listitem [ref=e608]:
+                            - button "Spremi oglas" [ref=e609] [cursor=pointer]:
+                              - generic [ref=e610]: Spremi oglas
+                        - list [ref=e612]:
+                          - listitem [ref=e613]:
+                            - link "Prikaži na mapi" [ref=e614] [cursor=pointer]:
+                              - generic [ref=e615]: Prikaži na mapi
+                        - list [ref=e617]:
+                          - listitem [ref=e618]:
+                            - strong [ref=e619]: 260.000 €
+                    - listitem
+                    - listitem
+                    - listitem [ref=e620]:
+                      - article [ref=e621]:
+                        - heading "Rijeka, Potok, 51.62m2, namješten stan" [level=3] [ref=e622]:
+                          - link "Rijeka, Potok, 51.62m2, namješten stan" [ref=e623] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-potok-51.62m2-namjesten-stan-oglas-49154496
+                        - link [ref=e625] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-potok-51.62m2-namjesten-stan-oglas-49154496
+                        - generic [ref=e626]:
+                          - text: Stan u stambenoj zgradi
+                          - text: "Stambena površina: 51.62 m2"
+                          - text: "Lokacija: Rijeka, Potok"
+                        - generic [ref=e627]:
+                          - text: "Objavljen:"
+                          - time [ref=e628]: 01.05.2026.
+                        - list [ref=e630]:
+                          - listitem [ref=e631]:
+                            - button "Spremi oglas" [ref=e632] [cursor=pointer]:
+                              - generic [ref=e633]: Spremi oglas
+                        - list [ref=e635]:
+                          - listitem [ref=e636]:
+                            - link "Prikaži na mapi" [ref=e637] [cursor=pointer]:
+                              - generic [ref=e638]: Prikaži na mapi
+                        - list [ref=e640]:
+                          - listitem [ref=e641]:
+                            - strong [ref=e642]: 210.000 €
+                    - listitem [ref=e643]:
+                      - article [ref=e644]:
+                        - heading "Rijeka, Brajda, 84.84m2, u naravi 2 stana (1s+db i stan u roh bau izda" [level=3] [ref=e645]:
+                          - link "Rijeka, Brajda, 84.84m2, u naravi 2 stana (1s+db i stan u roh bau izda" [ref=e646] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-brajda-84.84m2-naravi-2-stana-1s-db-stan-roh-bau-izda-oglas-49520220
+                        - link [ref=e648] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-brajda-84.84m2-naravi-2-stana-1s-db-stan-roh-bau-izda-oglas-49520220
+                        - generic [ref=e649]:
+                          - text: Stan u stambenoj zgradi
+                          - text: "Stambena površina: 84.84 m2"
+                          - text: "Lokacija: Rijeka, Brajda"
+                        - generic [ref=e650]:
+                          - text: "Objavljen:"
+                          - time [ref=e651]: 01.05.2026.
+                        - list [ref=e653]:
+                          - listitem [ref=e654]:
+                            - button "Spremi oglas" [ref=e655] [cursor=pointer]:
+                              - generic [ref=e656]: Spremi oglas
+                        - list [ref=e658]:
+                          - listitem [ref=e659]:
+                            - link "Prikaži na mapi" [ref=e660] [cursor=pointer]:
+                              - generic [ref=e661]: Prikaži na mapi
+                        - list [ref=e663]:
+                          - listitem [ref=e664]:
+                            - strong [ref=e665]: 259.000 €
+                    - listitem [ref=e666]:
+                      - article [ref=e667]:
+                        - heading "Rijeka, Donja Drenova, 61.01m2, 2s+db, terasa, SAMO KOD NAS!" [level=3] [ref=e668]:
+                          - link "Rijeka, Donja Drenova, 61.01m2, 2s+db, terasa, SAMO KOD NAS!" [ref=e669] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-donja-drenova-61.01m2-2s-db-terasa-samo-kod-nas-oglas-50194134
+                        - link [ref=e671] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-donja-drenova-61.01m2-2s-db-terasa-samo-kod-nas-oglas-50194134
+                        - generic [ref=e672]:
+                          - text: Stan u stambenoj zgradi
+                          - text: "Stambena površina: 61.01 m2"
+                          - text: "Lokacija: Rijeka, Drenova"
+                        - generic [ref=e673]:
+                          - text: "Objavljen:"
+                          - time [ref=e674]: 01.05.2026.
+                        - list [ref=e676]:
+                          - listitem [ref=e677]:
+                            - button "Spremi oglas" [ref=e678] [cursor=pointer]:
+                              - generic [ref=e679]: Spremi oglas
+                        - list [ref=e681]:
+                          - listitem [ref=e682]:
+                            - link "Prikaži na mapi" [ref=e683] [cursor=pointer]:
+                              - generic [ref=e684]: Prikaži na mapi
+                        - list [ref=e686]:
+                          - listitem [ref=e687]:
+                            - strong [ref=e688]: 295.000 €
+                    - listitem [ref=e689]:
+                      - article [ref=e690]:
+                        - heading "Rijeka, Potok, 3skl, 81.95m2, balkon, lođa" [level=3] [ref=e691]:
+                          - link "Rijeka, Potok, 3skl, 81.95m2, balkon, lođa" [ref=e692] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-potok-3skl-81.95m2-balkon-loda-oglas-48559005
+                        - link [ref=e694] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-potok-3skl-81.95m2-balkon-loda-oglas-48559005
+                        - generic [ref=e695]:
+                          - text: Stan u stambenoj zgradi
+                          - text: "Stambena površina: 81.95 m2"
+                          - text: "Lokacija: Rijeka, Potok"
+                        - generic [ref=e696]:
+                          - text: "Objavljen:"
+                          - time [ref=e697]: 01.05.2026.
+                        - list [ref=e699]:
+                          - listitem [ref=e700]:
+                            - button "Spremi oglas" [ref=e701] [cursor=pointer]:
+                              - generic [ref=e702]: Spremi oglas
+                        - list [ref=e704]:
+                          - listitem [ref=e705]:
+                            - link "Prikaži na mapi" [ref=e706] [cursor=pointer]:
+                              - generic [ref=e707]: Prikaži na mapi
+                        - list [ref=e709]:
+                          - listitem [ref=e710]:
+                            - strong [ref=e711]: 295.000 €
+                    - listitem [ref=e712]:
+                      - article [ref=e713]:
+                        - heading "Rijeka, Donja Drenova, novogradnja, 2s+db, terasa + krovna terasa" [level=3] [ref=e714]:
+                          - link "Rijeka, Donja Drenova, novogradnja, 2s+db, terasa + krovna terasa" [ref=e715] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-donja-drenova-novogradnja-2s-db-balkon-krovna-terasa-oglas-47120149
+                        - link [ref=e717] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-donja-drenova-novogradnja-2s-db-balkon-krovna-terasa-oglas-47120149
+                        - generic [ref=e718]:
+                          - text: Stan u stambenoj zgradi
+                          - text: "Stambena površina: 71.79 m2"
+                          - text: "Lokacija: Rijeka, Drenova"
+                        - generic [ref=e719]:
+                          - text: "Objavljen:"
+                          - time [ref=e720]: 01.05.2026.
+                        - list [ref=e722]:
+                          - listitem [ref=e723]:
+                            - button "Spremi oglas" [ref=e724] [cursor=pointer]:
+                              - generic [ref=e725]: Spremi oglas
+                        - list [ref=e727]:
+                          - listitem [ref=e728]:
+                            - link "Prikaži na mapi" [ref=e729] [cursor=pointer]:
+                              - generic [ref=e730]: Prikaži na mapi
+                        - list [ref=e732]:
+                          - listitem [ref=e733]:
+                            - strong [ref=e734]: 490.000 €
+                    - listitem
+                    - listitem
+                    - listitem [ref=e735]:
+                      - article [ref=e736]:
+                        - heading "Rijeka, Rastočine, 4skl, 86.14m2, lođa, SAMO KOD NAS !" [level=3] [ref=e737]:
+                          - link "Rijeka, Rastočine, 4skl, 86.14m2, lođa, SAMO KOD NAS !" [ref=e738] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-rastocine-4skl-86.14m2-loda-pogled-more-oglas-47977713
+                        - link [ref=e740] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-rastocine-4skl-86.14m2-loda-pogled-more-oglas-47977713
+                        - generic [ref=e741]:
+                          - text: Stan u stambenoj zgradi
+                          - text: "Stambena površina: 86.14 m2"
+                          - text: "Lokacija: Rijeka, Rastočine"
+                        - generic [ref=e742]:
+                          - text: "Objavljen:"
+                          - time [ref=e743]: 01.05.2026.
+                        - list [ref=e745]:
+                          - listitem [ref=e746]:
+                            - button "Spremi oglas" [ref=e747] [cursor=pointer]:
+                              - generic [ref=e748]: Spremi oglas
+                        - list [ref=e750]:
+                          - listitem [ref=e751]:
+                            - link "Prikaži na mapi" [ref=e752] [cursor=pointer]:
+                              - generic [ref=e753]: Prikaži na mapi
+                        - list [ref=e755]:
+                          - listitem [ref=e756]:
+                            - strong [ref=e757]: 223.000 €
+                    - listitem [ref=e758]:
+                      - article [ref=e759]:
+                        - heading "Rijeka, Belveder, 101.37m2, 3s+db" [level=3] [ref=e760]:
+                          - link "Rijeka, Belveder, 101.37m2, 3s+db" [ref=e761] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-belveder-101.37m2-3s-db-oglas-48918946
+                        - link [ref=e763] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-belveder-101.37m2-3s-db-oglas-48918946
+                        - generic [ref=e764]:
+                          - text: Stan u stambenoj zgradi
+                          - text: "Stambena površina: 101.37 m2"
+                          - text: "Lokacija: Rijeka, Belveder"
+                        - generic [ref=e765]:
+                          - text: "Objavljen:"
+                          - time [ref=e766]: 01.05.2026.
+                        - list [ref=e768]:
+                          - listitem [ref=e769]:
+                            - button "Spremi oglas" [ref=e770] [cursor=pointer]:
+                              - generic [ref=e771]: Spremi oglas
+                        - list [ref=e773]:
+                          - listitem [ref=e774]:
+                            - link "Prikaži na mapi" [ref=e775] [cursor=pointer]:
+                              - generic [ref=e776]: Prikaži na mapi
+                        - list [ref=e778]:
+                          - listitem [ref=e779]:
+                            - strong [ref=e780]: 270.000 €
+                    - listitem [ref=e781]:
+                      - article [ref=e782]:
+                        - heading "Rijeka, Krimeja, 67.85m2, 3skl, lođa, pogled na more" [level=3] [ref=e783]:
+                          - link "Rijeka, Krimeja, 67.85m2, 3skl, lođa, pogled na more" [ref=e784] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-krimeja-67.85m2-3skl-loda-pogled-more-oglas-48898852
+                        - link [ref=e786] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-krimeja-67.85m2-3skl-loda-pogled-more-oglas-48898852
+                        - generic [ref=e787]:
+                          - text: Stan u stambenoj zgradi
+                          - text: "Stambena površina: 67.85 m2"
+                          - text: "Lokacija: Rijeka, Krimeja"
+                        - generic [ref=e788]:
+                          - text: "Objavljen:"
+                          - time [ref=e789]: 01.05.2026.
+                        - list [ref=e791]:
+                          - listitem [ref=e792]:
+                            - button "Spremi oglas" [ref=e793] [cursor=pointer]:
+                              - generic [ref=e794]: Spremi oglas
+                        - list [ref=e796]:
+                          - listitem [ref=e797]:
+                            - link "Prikaži na mapi" [ref=e798] [cursor=pointer]:
+                              - generic [ref=e799]: Prikaži na mapi
+                        - list [ref=e801]:
+                          - listitem [ref=e802]:
+                            - strong [ref=e803]: 220.000 €
+                    - listitem [ref=e804]:
+                      - article [ref=e805]:
+                        - heading "Rijeka, Kozala, 45.24m2, 2s+db, stan s okućnicom na korištenje" [level=3] [ref=e806]:
+                          - link "Rijeka, Kozala, 45.24m2, 2s+db, stan s okućnicom na korištenje" [ref=e807] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-kozala-45.24m2-2s-db-stan-okucnicom-koristenje-oglas-48898846
+                        - link [ref=e809] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-kozala-45.24m2-2s-db-stan-okucnicom-koristenje-oglas-48898846
+                        - generic [ref=e810]:
+                          - text: Stan u stambenoj zgradi
+                          - text: "Stambena površina: 45.24 m2"
+                          - text: "Lokacija: Rijeka, Kozala"
+                        - generic [ref=e811]:
+                          - text: "Objavljen:"
+                          - time [ref=e812]: 01.05.2026.
+                        - list [ref=e814]:
+                          - listitem [ref=e815]:
+                            - button "Spremi oglas" [ref=e816] [cursor=pointer]:
+                              - generic [ref=e817]: Spremi oglas
+                        - list [ref=e819]:
+                          - listitem [ref=e820]:
+                            - link "Prikaži na mapi" [ref=e821] [cursor=pointer]:
+                              - generic [ref=e822]: Prikaži na mapi
+                        - list [ref=e824]:
+                          - listitem [ref=e825]:
+                            - strong [ref=e826]: 165.000 €
+                    - listitem [ref=e827]:
+                      - article [ref=e828]:
+                        - heading "Rijeka, Kantrida, 41.04m2, 1skl, terasa, pogled na more" [level=3] [ref=e829]:
+                          - link "Rijeka, Kantrida, 41.04m2, 1skl, terasa, pogled na more" [ref=e830] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-kantrida-50.05m2-1skl-terasa-pogled-more-oglas-50046248
+                        - link [ref=e832] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-kantrida-50.05m2-1skl-terasa-pogled-more-oglas-50046248
+                        - generic [ref=e833]:
+                          - text: Stan u stambenoj zgradi
+                          - text: "Stambena površina: 41.04 m2"
+                          - text: "Lokacija: Rijeka, Kantrida"
+                        - generic [ref=e834]:
+                          - text: "Objavljen:"
+                          - time [ref=e835]: 01.05.2026.
+                        - list [ref=e837]:
+                          - listitem [ref=e838]:
+                            - button "Spremi oglas" [ref=e839] [cursor=pointer]:
+                              - generic [ref=e840]: Spremi oglas
+                        - list [ref=e842]:
+                          - listitem [ref=e843]:
+                            - link "Prikaži na mapi" [ref=e844] [cursor=pointer]:
+                              - generic [ref=e845]: Prikaži na mapi
+                        - list [ref=e847]:
+                          - listitem [ref=e848]:
+                            - strong [ref=e849]: 169.000 €
+                    - listitem
+                    - listitem
+                    - listitem [ref=e850]:
+                      - article [ref=e851]:
+                        - heading "Rijeka, Pećine, 3s+db, 127.35m2" [level=3] [ref=e852]:
+                          - link "Rijeka, Pećine, 3s+db, 127.35m2" [ref=e853] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-pecine-3s-db-127.35m2-samo-kod-nas-oglas-49263853
+                        - link [ref=e855] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-pecine-3s-db-127.35m2-samo-kod-nas-oglas-49263853
+                        - generic [ref=e856]:
+                          - text: Stan u stambenoj zgradi
+                          - text: "Stambena površina: 127.35 m2"
+                          - text: "Lokacija: Rijeka, Pećine"
+                        - generic [ref=e857]:
+                          - text: "Objavljen:"
+                          - time [ref=e858]: 01.05.2026.
+                        - list [ref=e860]:
+                          - listitem [ref=e861]:
+                            - button "Spremi oglas" [ref=e862] [cursor=pointer]:
+                              - generic [ref=e863]: Spremi oglas
+                        - list [ref=e865]:
+                          - listitem [ref=e866]:
+                            - link "Prikaži na mapi" [ref=e867] [cursor=pointer]:
+                              - generic [ref=e868]: Prikaži na mapi
+                        - list [ref=e870]:
+                          - listitem [ref=e871]:
+                            - strong [ref=e872]: 435.000 €
+                    - listitem [ref=e873]:
+                      - article [ref=e874]:
+                        - heading "Rijeka, Turnić, 2s+db, 71,83m2, lođa" [level=3] [ref=e875]:
+                          - link "Rijeka, Turnić, 2s+db, 71,83m2, lođa" [ref=e876] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-turnic-2s-db-71.83m2-loda-oglas-50382021
+                        - link [ref=e878] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-turnic-2s-db-71.83m2-loda-oglas-50382021
+                        - generic [ref=e879]:
+                          - text: Stan u stambenoj zgradi
+                          - text: "Stambena površina: 71.83 m2"
+                          - text: "Lokacija: Rijeka, Turnić"
+                        - generic [ref=e880]:
+                          - text: "Objavljen:"
+                          - time [ref=e881]: 01.05.2026.
+                        - list [ref=e883]:
+                          - listitem [ref=e884]:
+                            - button "Spremi oglas" [ref=e885] [cursor=pointer]:
+                              - generic [ref=e886]: Spremi oglas
+                        - list [ref=e888]:
+                          - listitem [ref=e889]:
+                            - link "Prikaži na mapi" [ref=e890] [cursor=pointer]:
+                              - generic [ref=e891]: Prikaži na mapi
+                        - list [ref=e893]:
+                          - listitem [ref=e894]:
+                            - strong [ref=e895]: 180.000 €
+                    - listitem [ref=e896]:
+                      - article [ref=e897]:
+                        - heading "Rijeka, Škurinje, 84.12m2, 3s+db, balkon" [level=3] [ref=e898]:
+                          - link "Rijeka, Škurinje, 84.12m2, 3s+db, balkon" [ref=e899] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-skurinje-84.12m2-3s-db-balkon-oglas-48559011
+                        - link [ref=e901] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-skurinje-84.12m2-3s-db-balkon-oglas-48559011
+                        - generic [ref=e902]:
+                          - text: Stan u stambenoj zgradi
+                          - text: "Stambena površina: 84.12 m2"
+                          - text: "Lokacija: Rijeka, Škurinje"
+                        - generic [ref=e903]:
+                          - text: "Objavljen:"
+                          - time [ref=e904]: 01.05.2026.
+                        - list [ref=e906]:
+                          - listitem [ref=e907]:
+                            - button "Spremi oglas" [ref=e908] [cursor=pointer]:
+                              - generic [ref=e909]: Spremi oglas
+                        - list [ref=e911]:
+                          - listitem [ref=e912]:
+                            - link "Prikaži na mapi" [ref=e913] [cursor=pointer]:
+                              - generic [ref=e914]: Prikaži na mapi
+                        - list [ref=e916]:
+                          - listitem [ref=e917]:
+                            - strong [ref=e918]: 249.000 €
+                    - listitem [ref=e919]:
+                      - article [ref=e920]:
+                        - heading "Rijeka, Turnić, 3s+db, 114.75m2, terasa, pogled na more" [level=3] [ref=e921]:
+                          - link "Rijeka, Turnić, 3s+db, 114.75m2, terasa, pogled na more" [ref=e922] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-turnic-3s-db-114.75m2-terasa-pogled-more-oglas-49805493
+                        - link [ref=e924] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-turnic-3s-db-114.75m2-terasa-pogled-more-oglas-49805493
+                        - generic [ref=e925]:
+                          - text: Stan u stambenoj zgradi
+                          - text: "Stambena površina: 114.75 m2"
+                          - text: "Lokacija: Rijeka, Turnić"
+                        - generic [ref=e926]:
+                          - text: "Objavljen:"
+                          - time [ref=e927]: 01.05.2026.
+                        - list [ref=e929]:
+                          - listitem [ref=e930]:
+                            - button "Spremi oglas" [ref=e931] [cursor=pointer]:
+                              - generic [ref=e932]: Spremi oglas
+                        - list [ref=e934]:
+                          - listitem [ref=e935]:
+                            - link "Prikaži na mapi" [ref=e936] [cursor=pointer]:
+                              - generic [ref=e937]: Prikaži na mapi
+                          - listitem [ref=e938]:
+                            - link "Video" [ref=e939] [cursor=pointer]:
+                              - generic [ref=e940]: Video
+                        - list [ref=e942]:
+                          - listitem [ref=e943]:
+                            - strong [ref=e944]: 490.000 €
+                    - listitem [ref=e945]:
+                      - article [ref=e946]:
+                        - heading "Rijeka, Vojak, 2s+b, pogled na more - SAMO KOD NAS !" [level=3] [ref=e947]:
+                          - link "Rijeka, Vojak, 2s+b, pogled na more - SAMO KOD NAS !" [ref=e948] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-vojak-2s-b-pogled-more-samo-kod-nas-oglas-50408622
+                        - link [ref=e950] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-vojak-2s-b-pogled-more-samo-kod-nas-oglas-50408622
+                        - generic [ref=e951]:
+                          - text: Stan u stambenoj zgradi
+                          - text: "Stambena površina: 60 m2"
+                          - text: "Lokacija: Rijeka, Vojak"
+                        - generic [ref=e952]:
+                          - text: "Objavljen:"
+                          - time [ref=e953]: 01.05.2026.
+                        - list [ref=e955]:
+                          - listitem [ref=e956]:
+                            - button "Spremi oglas" [ref=e957] [cursor=pointer]:
+                              - generic [ref=e958]: Spremi oglas
+                        - list [ref=e960]:
+                          - listitem [ref=e961]:
+                            - link "Prikaži na mapi" [ref=e962] [cursor=pointer]:
+                              - generic [ref=e963]: Prikaži na mapi
+                        - list [ref=e965]:
+                          - listitem [ref=e966]:
+                            - strong [ref=e967]: 230.000 €
+                    - listitem
+                    - listitem
+                    - listitem [ref=e968]:
+                      - article [ref=e969]:
+                        - heading "Rijeka, Kantrida, stan i garsonijera u kući na samoj morskoj obali, vl" [level=3] [ref=e970]:
+                          - link "Rijeka, Kantrida, stan i garsonijera u kući na samoj morskoj obali, vl" [ref=e971] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-kantrida-3s-db-garsonijera-1-red-mora-oglas-49414804
+                        - link [ref=e973] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-kantrida-3s-db-garsonijera-1-red-mora-oglas-49414804
+                        - generic [ref=e974]:
+                          - text: Stan u kući
+                          - text: "Stambena površina: 99.35 m2"
+                          - text: "Lokacija: Rijeka, Kantrida"
+                        - generic [ref=e975]:
+                          - text: "Objavljen:"
+                          - time [ref=e976]: 01.05.2026.
+                        - list [ref=e978]:
+                          - listitem [ref=e979]:
+                            - button "Spremi oglas" [ref=e980] [cursor=pointer]:
+                              - generic [ref=e981]: Spremi oglas
+                        - list [ref=e983]:
+                          - listitem [ref=e984]:
+                            - link "Prikaži na mapi" [ref=e985] [cursor=pointer]:
+                              - generic [ref=e986]: Prikaži na mapi
+                          - listitem [ref=e987]:
+                            - link "Video" [ref=e988] [cursor=pointer]:
+                              - generic [ref=e989]: Video
+                        - list [ref=e991]:
+                          - listitem [ref=e992]:
+                            - strong [ref=e993]: 1.100.000 €
+                    - listitem [ref=e994]:
+                      - article [ref=e995]:
+                        - heading "Rijeka, Brajda, 5skl, 120.25m2, balkon" [level=3] [ref=e996]:
+                          - link "Rijeka, Brajda, 5skl, 120.25m2, balkon" [ref=e997] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-brajda-5dkl-120.25m2-balkon-oglas-49421410
+                        - link [ref=e999] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-brajda-5dkl-120.25m2-balkon-oglas-49421410
+                        - generic [ref=e1000]:
+                          - text: Stan u stambenoj zgradi
+                          - text: "Stambena površina: 120.25 m2"
+                          - text: "Lokacija: Rijeka, Brajda"
+                        - generic [ref=e1001]:
+                          - text: "Objavljen:"
+                          - time [ref=e1002]: 01.05.2026.
+                        - list [ref=e1004]:
+                          - listitem [ref=e1005]:
+                            - button "Spremi oglas" [ref=e1006] [cursor=pointer]:
+                              - generic [ref=e1007]: Spremi oglas
+                        - list [ref=e1009]:
+                          - listitem [ref=e1010]:
+                            - link "Prikaži na mapi" [ref=e1011] [cursor=pointer]:
+                              - generic [ref=e1012]: Prikaži na mapi
+                        - list [ref=e1014]:
+                          - listitem [ref=e1015]:
+                            - strong [ref=e1016]: 275.000 €
+                    - listitem [ref=e1017]:
+                      - article [ref=e1018]:
+                        - heading "Rijeka, Centar, 3skl, 87.65m2" [level=3] [ref=e1019]:
+                          - link "Rijeka, Centar, 3skl, 87.65m2" [ref=e1020] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-centar-3skl-87.65m2-oglas-49286364
+                        - link [ref=e1022] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-centar-3skl-87.65m2-oglas-49286364
+                        - generic [ref=e1023]:
+                          - text: Stan u stambenoj zgradi
+                          - text: "Stambena površina: 87.65 m2"
+                          - text: "Lokacija: Rijeka, Centar"
+                        - generic [ref=e1024]:
+                          - text: "Objavljen:"
+                          - time [ref=e1025]: 01.05.2026.
+                        - list [ref=e1027]:
+                          - listitem [ref=e1028]:
+                            - button "Spremi oglas" [ref=e1029] [cursor=pointer]:
+                              - generic [ref=e1030]: Spremi oglas
+                        - list [ref=e1032]:
+                          - listitem [ref=e1033]:
+                            - link "Prikaži na mapi" [ref=e1034] [cursor=pointer]:
+                              - generic [ref=e1035]: Prikaži na mapi
+                        - list [ref=e1037]:
+                          - listitem [ref=e1038]:
+                            - strong [ref=e1039]: 400.000 €
+                    - listitem [ref=e1040]:
+                      - article [ref=e1041]:
+                        - heading "Rijeka, Marčeljeva Draga, 2s+db i garsonijera, pogled na more" [level=3] [ref=e1042]:
+                          - link "Rijeka, Marčeljeva Draga, 2s+db i garsonijera, pogled na more" [ref=e1043] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-marceljeva-draga-2s-db-garsonijera-pogled-more-oglas-49105035
+                        - link [ref=e1045] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-marceljeva-draga-2s-db-garsonijera-pogled-more-oglas-49105035
+                        - generic [ref=e1046]:
+                          - text: Stan u kući
+                          - text: "Stambena površina: 80.24 m2"
+                          - text: "Lokacija: Rijeka, Marčeljeva Draga"
+                        - generic [ref=e1047]:
+                          - text: "Objavljen:"
+                          - time [ref=e1048]: 01.05.2026.
+                        - list [ref=e1050]:
+                          - listitem [ref=e1051]:
+                            - button "Spremi oglas" [ref=e1052] [cursor=pointer]:
+                              - generic [ref=e1053]: Spremi oglas
+                        - list [ref=e1055]:
+                          - listitem [ref=e1056]:
+                            - link "Prikaži na mapi" [ref=e1057] [cursor=pointer]:
+                              - generic [ref=e1058]: Prikaži na mapi
+                        - list [ref=e1060]:
+                          - listitem [ref=e1061]:
+                            - strong [ref=e1062]: 322.000 €
+                    - listitem [ref=e1063]:
+                      - article [ref=e1064]:
+                        - heading "Rijeka, Potok, 94.46m2, 2s+db" [level=3] [ref=e1065]:
+                          - link "Rijeka, Potok, 94.46m2, 2s+db" [ref=e1066] [cursor=pointer]:
+                            - /url: /nekretnine/rijeka-potok-94.46m2-2s-db-oglas-49035048
+                        - link [ref=e1068] [cursor=pointer]:
+                          - /url: /nekretnine/rijeka-potok-94.46m2-2s-db-oglas-49035048
+                        - generic [ref=e1069]:
+                          - text: Stan u stambenoj zgradi, 1. kat
+                          - text: "Stambena površina: 94.46 m2"
+                          - text: "Lokacija: Rijeka, Potok"
+                        - generic [ref=e1070]:
+                          - text: "Objavljen:"
+                          - time [ref=e1071]: 01.05.2026.
+                        - list [ref=e1073]:
+                          - listitem [ref=e1074]:
+                            - button "Spremi oglas" [ref=e1075] [cursor=pointer]:
+                              - generic [ref=e1076]: Spremi oglas
+                        - list [ref=e1078]:
+                          - listitem [ref=e1079]:
+                            - link "Prikaži na mapi" [ref=e1080] [cursor=pointer]:
+                              - generic [ref=e1081]: Prikaži na mapi
+                        - list [ref=e1083]:
+                          - listitem [ref=e1084]:
+                            - strong [ref=e1085]: 363.500 €
+                - navigation [ref=e1087]:
+                  - list [ref=e1088]:
+                    - listitem [ref=e1089]:
+                      - link "Stranica 1" [ref=e1090] [cursor=pointer]:
+                        - strong [ref=e1091]:
+                          - generic [ref=e1092]: Stranica
+                          - text: "1"
+                    - listitem [ref=e1093]:
+                      - link "2" [ref=e1094] [cursor=pointer]
+                    - listitem [ref=e1095]:
+                      - link "3" [ref=e1096] [cursor=pointer]
+                    - listitem [ref=e1097]:
+                      - link "4" [ref=e1098] [cursor=pointer]
+                    - listitem [ref=e1099]:
+                      - link "5" [ref=e1100] [cursor=pointer]
+                    - listitem [ref=e1101]:
+                      - link "6" [ref=e1102] [cursor=pointer]
+                    - listitem [ref=e1103]:
+                      - link "7-12" [ref=e1104] [cursor=pointer]
+                    - listitem [ref=e1105]:
+                      - link "Sljedeća" [ref=e1106] [cursor=pointer]: Sljedeća »
+            - generic [ref=e1107]:
+              - button "Spremi pretragu i primaj nove oglase" [ref=e1113] [cursor=pointer]
+              - generic [ref=e1117]:
+                - heading "Filtriraj rezultate" [level=2] [ref=e1118]
+                - generic [ref=e1120]:
+                  - group [ref=e1121]:
+                    - generic [ref=e1123]:
+                      - generic [ref=e1131]:
+                        - generic [ref=e1133]:
+                          - generic [ref=e1134] [cursor=pointer]: Županija
+                          - generic [ref=e1136]:
+                            - combobox [ref=e1137] [cursor=pointer]:
+                              - list [ref=e1138]:
+                                - listitem [ref=e1139]:
+                                  - text: Primorsko-goranska
+                                  - button [ref=e1140]
+                            - listbox [ref=e1141] [cursor=pointer]
+                        - generic [ref=e1143]:
+                          - generic [ref=e1144] [cursor=pointer]: Grad/Općina
+                          - generic [ref=e1146]:
+                            - combobox [ref=e1147] [cursor=pointer]:
+                              - list [ref=e1148]:
+                                - listitem [ref=e1149]:
+                                  - text: Rijeka
+                                  - button [ref=e1150]
+                            - listbox [ref=e1151] [cursor=pointer]
+                        - generic [ref=e1153]:
+                          - generic [ref=e1154] [cursor=pointer]: Naselje
+                          - generic [ref=e1156]:
+                            - combobox [ref=e1157] [cursor=pointer]:
+                              - generic [ref=e1158]: "---"
+                            - listbox [ref=e1159] [cursor=pointer]
+                      - generic [ref=e1163] [cursor=pointer]:
+                        - checkbox "Razgledavanje putem video poziva" [ref=e1165]
+                        - generic [ref=e1166]: Razgledavanje putem video poziva
+                      - generic [ref=e1167]:
+                        - group "Cijena (ukupna cijena u EUR)" [ref=e1169]:
+                          - generic [ref=e1170]: Cijena (ukupna cijena u EUR)
+                          - generic [ref=e1173]:
+                            - generic [ref=e1174]:
+                              - generic [ref=e1175] [cursor=pointer]: od
+                              - textbox "od" [ref=e1178]
+                            - generic [ref=e1179]: do
+                            - textbox "do" [ref=e1183]
+                        - generic [ref=e1186] [cursor=pointer]:
+                          - checkbox "Prikaži i luksuzne stanove" [ref=e1188]
+                          - generic [ref=e1189]: Prikaži i luksuzne stanove
+                      - generic [ref=e1190]:
+                        - group "Stambena površina (u m²)" [ref=e1192]:
+                          - generic [ref=e1193]: Stambena površina (u m²)
+                          - generic [ref=e1194]:
+                            - generic [ref=e1195]:
+                              - generic [ref=e1196] [cursor=pointer]: od
+                              - textbox "od" [ref=e1199]
+                            - generic [ref=e1200]: do
+                            - textbox "do" [ref=e1204]
+                        - generic [ref=e1207] [cursor=pointer]:
+                          - checkbox "Samo oglasi sa slikom" [ref=e1209]
+                          - generic [ref=e1210]: Samo oglasi sa slikom
+                      - generic [ref=e1211]:
+                        - generic [ref=e1213]:
+                          - generic [ref=e1214] [cursor=pointer]: Tip stana
+                          - combobox "Tip stana" [ref=e1216] [cursor=pointer]:
+                            - option "---" [selected]
+                            - option "U kući"
+                            - option "U stambenoj zgradi"
+                        - generic [ref=e1218]:
+                          - generic [ref=e1219] [cursor=pointer]: Broj etaža
+                          - combobox "Broj etaža" [ref=e1221] [cursor=pointer]:
+                            - option "---" [selected]
+                            - option "Jednoetažni"
+                            - option "Dvoetažni"
+                            - option "Višeetažni"
+                      - generic [ref=e1222]:
+                        - group "Broj soba" [ref=e1224]:
+                          - generic [ref=e1225]: Broj soba
+                          - generic [ref=e1226]:
+                            - generic [ref=e1227]:
+                              - generic [ref=e1228] [cursor=pointer]: od
+                              - combobox "od" [ref=e1231] [cursor=pointer]:
+                                - option "od" [selected]
+                                - option "Garsonijera"
+                                - option "1-sobni"
+                                - option "2-sobni"
+                                - option "3-sobni"
+                                - option "4-sobni"
+                                - option "5+"
+                            - generic [ref=e1232]: do
+                            - combobox "do" [ref=e1236] [cursor=pointer]:
+                              - option "do" [selected]
+                              - option "Garsonijera"
+                              - option "1-sobni"
+                              - option "2-sobni"
+                              - option "3-sobni"
+                              - option "4-sobni"
+                              - option "5+"
+                        - generic [ref=e1238]:
+                          - generic [ref=e1239] [cursor=pointer]: Balkon/Lođa/Terasa
+                          - combobox "Balkon/Lođa/Terasa" [ref=e1241] [cursor=pointer]:
+                            - option "---" [selected]
+                            - option "Balkon ili lođa ili terasa"
+                            - option "Balkon"
+                            - option "Lođa (Loggia)"
+                            - option "Terasa"
+                            - option "Ništa navedeno"
+                      - generic [ref=e1242]:
+                        - group "Podaci o objektu" [ref=e1244]:
+                          - generic [ref=e1245]: Podaci o objektu
+                          - list [ref=e1249]:
+                            - listitem [ref=e1250]:
+                              - generic [ref=e1252] [cursor=pointer]:
+                                - checkbox "Novogradnja" [ref=e1254]
+                                - generic [ref=e1255]: Novogradnja
+                            - listitem [ref=e1256]:
+                              - generic [ref=e1258] [cursor=pointer]:
+                                - checkbox "Lift" [ref=e1260]
+                                - generic [ref=e1261]: Lift
+                            - listitem [ref=e1262]:
+                              - generic [ref=e1264] [cursor=pointer]:
+                                - checkbox "Pristup za osobe s invaliditetom" [ref=e1266]
+                                - generic [ref=e1267]: Pristup za osobe s invaliditetom
+                            - listitem [ref=e1268]:
+                              - generic [ref=e1270] [cursor=pointer]:
+                                - checkbox "Gradski plin" [ref=e1272]
+                                - generic [ref=e1273]: Gradski plin
+                        - group "Namještenost i stanje" [ref=e1275]:
+                          - generic [ref=e1276]: Namještenost i stanje
+                          - list [ref=e1280]:
+                            - listitem [ref=e1281]:
+                              - generic [ref=e1283] [cursor=pointer]:
+                                - checkbox "Potpuno namješten" [ref=e1285]
+                                - generic [ref=e1286]: Potpuno namješten
+                            - listitem [ref=e1287]:
+                              - generic [ref=e1289] [cursor=pointer]:
+                                - checkbox "Djelomično namješten" [ref=e1291]
+                                - generic [ref=e1292]: Djelomično namješten
+                            - listitem [ref=e1293]:
+                              - generic [ref=e1295] [cursor=pointer]:
+                                - checkbox "Nenamješten" [ref=e1297]
+                                - generic [ref=e1298]: Nenamješten
+                            - listitem [ref=e1299]:
+                              - generic [ref=e1301] [cursor=pointer]:
+                                - checkbox "Roh-bau/Za renoviranje" [ref=e1303]
+                                - generic [ref=e1304]: Roh-bau/Za renoviranje
+                      - generic [ref=e1305]:
+                        - generic [ref=e1307]:
+                          - generic [ref=e1308] [cursor=pointer]: Sustav grijanja
+                          - combobox "Sustav grijanja" [ref=e1310] [cursor=pointer]:
+                            - option "---" [selected]
+                            - option "Nema sustav grijanja"
+                            - option "Gradska toplana"
+                            - option "Etažno plinsko centralno"
+                            - option "Etažno centralno na struju"
+                            - option "Zajednička kotlovnica"
+                            - option "Peć na lož ulje"
+                            - option "Peć na plin"
+                            - option "Peć na drva"
+                            - option "Peć na brikete/pelete"
+                            - option "Peć na kruta goriva"
+                            - option "Grijalice i radijatori na struju"
+                            - option "Sustav grijanja, klimatizacije i ventilacije"
+                            - option "Dizalica topline"
+                        - group "Energetski razred" [ref=e1312]:
+                          - generic [ref=e1313]: Energetski razred
+                          - generic [ref=e1314]:
+                            - generic [ref=e1315]:
+                              - generic [ref=e1316] [cursor=pointer]: od
+                              - combobox "od" [ref=e1319] [cursor=pointer]:
+                                - option "---" [selected]
+                                - option "A+"
+                                - option "A"
+                                - option "B"
+                                - option "C"
+                                - option "D"
+                                - option "E"
+                                - option "F"
+                                - option "G"
+                            - generic [ref=e1320]: do
+                            - combobox "do" [ref=e1324] [cursor=pointer]:
+                              - option "---" [selected]
+                              - option "A+"
+                              - option "A"
+                              - option "B"
+                              - option "C"
+                              - option "D"
+                              - option "E"
+                              - option "F"
+                              - option "G"
+                  - generic [ref=e1325]:
+                    - button "Više opcija filtriranja" [ref=e1327] [cursor=pointer]
+                    - button "Pronjuškaj" [ref=e1332] [cursor=pointer]
+      - generic [ref=e1334]:
+        - complementary [ref=e1336]:
+          - heading "Super Vau oglasi" [level=2] [ref=e1337]
+          - list [ref=e1339]:
+            - listitem [ref=e1340]:
+              - article [ref=e1341]:
+                - 'heading "Stan: Rijeka, 36.00 m2, novogradnja - pokraj medicinskog fakulteta" [level=3] [ref=e1342]':
+                  - 'link "Stan: Rijeka, 36.00 m2, novogradnja - pokraj medicinskog fakulteta" [ref=e1343] [cursor=pointer]':
+                    - /url: /nekretnine/stan-rijeka-36.00-m2-novogradnja-pokraj-medicinskog-fakulteta-oglas-47268898
+                - link [ref=e1345] [cursor=pointer]:
+                  - /url: /nekretnine/stan-rijeka-36.00-m2-novogradnja-pokraj-medicinskog-fakulteta-oglas-47268898
+                - paragraph [ref=e1347]: Prodaje se stan s parkingom (STAN 1 -…
+            - listitem [ref=e1348]:
+              - article [ref=e1349]:
+                - 'heading "Jadranovo Prodaje se Stan: , 43,23 m2+7m2+parking" [level=3] [ref=e1350]':
+                  - 'link "Jadranovo Prodaje se Stan: , 43,23 m2+7m2+parking" [ref=e1351] [cursor=pointer]':
+                    - /url: /nekretnine/stan-jadranovo-50.23-m2-oglas-48110562
+                - link [ref=e1353] [cursor=pointer]:
+                  - /url: /nekretnine/stan-jadranovo-50.23-m2-oglas-48110562
+                - paragraph [ref=e1355]: "Prodaje se Stan: Jadranovo, od mora…"
+            - listitem [ref=e1356]:
+              - article [ref=e1357]:
+                - 'heading "Stan: Rijeka, Donja Vežica, 183.44 m2, prodaju vlasnici" [level=3] [ref=e1358]':
+                  - 'link "Stan: Rijeka, Donja Vežica, 183.44 m2, prodaju vlasnici" [ref=e1359] [cursor=pointer]':
+                    - /url: /nekretnine/stan-rijeka-donja-vezica-183.44-m2-oglas-50143672
+                - link [ref=e1361] [cursor=pointer]:
+                  - /url: /nekretnine/stan-rijeka-donja-vezica-183.44-m2-oglas-50143672
+                - paragraph [ref=e1363]: Dvoetažni stan na prvom katu od 183,44…
+        - complementary [ref=e1366]:
+          - heading "Posljednji oglasi" [level=2] [ref=e1367]
+          - list [ref=e1369]:
+            - listitem [ref=e1370]:
+              - article [ref=e1371]:
+                - heading "Klima INVENTOR ARIA" [level=3] [ref=e1372]:
+                  - link "Klima INVENTOR ARIA" [ref=e1373] [cursor=pointer]:
+                    - /url: /klima-uredaji/klima-inventor-aria-oglas-50495913
+            - listitem [ref=e1374]:
+              - article [ref=e1375]:
+                - heading "Trilogija Gospodar prstenova" [level=3] [ref=e1376]:
+                  - link "Trilogija Gospodar prstenova" [ref=e1377] [cursor=pointer]:
+                    - /url: /knjizevnost-klasici/trilogija-gospodar-prstenova-oglas-50495912
+            - listitem [ref=e1378]:
+              - article [ref=e1379]:
+                - heading "Nerast i krmače" [level=3] [ref=e1380]:
+                  - link "Nerast i krmače" [ref=e1381] [cursor=pointer]:
+                    - /url: /svinjogojstvo/nerast-krmace-oglas-50495911
+            - listitem [ref=e1382]:
+              - article [ref=e1383]:
+                - heading "Računalo komplet sa monitorom, tipkovnicom i zvučnicima" [level=3] [ref=e1384]:
+                  - link "Računalo komplet sa monitorom, tipkovnicom i zvučnicima" [ref=e1385] [cursor=pointer]:
+                    - /url: /pc-racunala/racunalo-komplet-monitorom-tipkovnicom-zvucnicima-oglas-50495910
+            - listitem [ref=e1386]:
+              - article [ref=e1387]:
+                - heading "slika - Đurić - 1986." [level=3] [ref=e1388]:
+                  - link "slika - Đurić - 1986." [ref=e1389] [cursor=pointer]:
+                    - /url: /slike/slika-duric-1986-oglas-50495909
+            - listitem [ref=e1390]:
+              - article [ref=e1391]:
+                - heading "PIONEER DV-430V DVD PLAYER IZVRSTAN" [level=3] [ref=e1392]:
+                  - link "PIONEER DV-430V DVD PLAYER IZVRSTAN" [ref=e1393] [cursor=pointer]:
+                    - /url: /dvd-playeri/pioneer-dv-430v-dvd-player-izvrstan-oglas-50495908
+    - contentinfo [ref=e1394]:
+      - generic [ref=e1395]:
+        - region "Korisni linkovi" [ref=e1396]:
+          - text: Korisni linkovi
+          - list [ref=e1397]:
+            - listitem [ref=e1398]:
+              - link "Kontakt i pomoć" [ref=e1399] [cursor=pointer]:
+                - /url: /help/kontakt-i-pomoc-tid1
+            - listitem [ref=e1400]:
+              - link "O nama" [ref=e1401] [cursor=pointer]:
+                - /url: https://about.njuskalo.hr/
+            - listitem [ref=e1402]:
+              - link "Oglašavanje" [ref=e1403] [cursor=pointer]:
+                - /url: /help/oglasavanje-tid3
+            - listitem [ref=e1404]:
+              - link "Uvjeti i pravila korištenja" [ref=e1405] [cursor=pointer]:
+                - /url: /info/disclaimer
+            - listitem [ref=e1406]:
+              - link "Politika privatnosti" [ref=e1407] [cursor=pointer]:
+                - /url: /help/o-nama/politika-privatnosti/politika-privatnosti-cid359
+            - listitem [ref=e1408]:
+              - button "Podešavanje kolačića" [ref=e1409] [cursor=pointer]
+            - listitem [ref=e1410]:
+              - link "Načini plaćanja" [ref=e1411] [cursor=pointer]:
+                - /url: /help/nacini-placanja-tid5
+            - listitem [ref=e1412]:
+              - link "Mapa stranica" [ref=e1413] [cursor=pointer]:
+                - /url: /sitemap/
+            - listitem [ref=e1414]:
+              - link "Blog" [ref=e1415] [cursor=pointer]:
+                - /url: https://blog.njuskalo.hr/
+        - region "Partnerski portali" [ref=e1416]:
+          - text: Partnerski portali
+          - list [ref=e1417]:
+            - listitem [ref=e1418]:
+              - link "24sata" [ref=e1419] [cursor=pointer]:
+                - /url: https://www.24sata.hr/
+            - listitem [ref=e1420]:
+              - link "Poslovni dnevnik" [ref=e1421] [cursor=pointer]
+            - listitem [ref=e1422]:
+              - link "Večernji list" [ref=e1423] [cursor=pointer]:
+                - /url: https://www.vecernji.hr/
+            - listitem [ref=e1424]:
+              - link "missMAMA" [ref=e1425] [cursor=pointer]
+            - listitem [ref=e1426]:
+              - link "missZDRAVA" [ref=e1427] [cursor=pointer]
+            - listitem [ref=e1428]:
+              - link "Miss7" [ref=e1429] [cursor=pointer]
+            - listitem [ref=e1430]:
+              - link "Gastro" [ref=e1431] [cursor=pointer]
+            - listitem [ref=e1432]:
+              - link "Pixsell" [ref=e1433] [cursor=pointer]
+            - listitem [ref=e1434]:
+              - link "Diva" [ref=e1435] [cursor=pointer]
+            - listitem [ref=e1436]:
+              - link "Ordinacija.hr" [ref=e1437] [cursor=pointer]
+        - region "Preuzmi aplikaciju" [ref=e1438]:
+          - text: Preuzmi aplikaciju
+          - list [ref=e1439]:
+            - listitem [ref=e1440]:
+              - link "iOS aplikacija" [ref=e1441] [cursor=pointer]:
+                - /url: https://apps.apple.com/app/apple-store/id492744958?pt=118511210&ct=footerinstallios&mt=8
+            - listitem [ref=e1442]:
+              - link "Android aplikacija" [ref=e1443] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.undabot.android.njuskalo&referrer=utm_source%%3Dnjuskalo%%26utm_medium%%3Dinstallbutton%%26utm_campaign%%3Dfooterinstallandroid%%26anid%%3Dadmob
+            - listitem [ref=e1444]:
+              - link "Huawei aplikacija" [ref=e1445] [cursor=pointer]
+        - region "Potraži nas" [ref=e1446]:
+          - text: Potraži nas
+          - list [ref=e1447]:
+            - listitem [ref=e1448]:
+              - link "Facebook" [ref=e1449] [cursor=pointer]:
+                - /url: https://www.facebook.com/njuskalo.hr/
+            - listitem [ref=e1450]:
+              - link "TikTok" [ref=e1451] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@njuskalo_hr
+            - listitem [ref=e1452]:
+              - link "Instagram" [ref=e1453] [cursor=pointer]:
+                - /url: https://www.instagram.com/njuskalo.hr/
+            - listitem [ref=e1454]:
+              - link "YouTube" [ref=e1455] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UC-yiF7SMTYFdGOdQ2oDLC8Q
+            - listitem [ref=e1456]:
+              - link "LinkedIn" [ref=e1457] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/njuskalo-hr
+            - listitem [ref=e1458]:
+              - link "Njuškalo blog" [ref=e1459] [cursor=pointer]:
+                - /url: https://blog.njuskalo.hr/
+      - paragraph [ref=e1461]:
+        - strong [ref=e1462]: © Njuškalo d.o.o. 2026.
+        - text: Sva prava pridržana.
+  - button "Live chat" [ref=e1464] [cursor=pointer]

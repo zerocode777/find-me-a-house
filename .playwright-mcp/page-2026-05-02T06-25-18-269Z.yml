@@ -1,0 +1,986 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e7]:
+        - list [ref=e9]:
+          - listitem [ref=e10]:
+            - link "" [ref=e11] [cursor=pointer]:
+              - /url: https://www.facebook.com/dogma.hr/
+          - listitem [ref=e12]:
+            - link "" [ref=e13] [cursor=pointer]:
+              - /url: https://twitter.com/dogmanekretnine
+          - listitem [ref=e14]:
+            - link "" [ref=e15] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/dogmanekretnine
+          - listitem [ref=e16]:
+            - link "" [ref=e17] [cursor=pointer]:
+              - /url: https://hr.linkedin.com/company/dogma-nekretnine-rijeka
+          - listitem [ref=e18]:
+            - link "" [ref=e19] [cursor=pointer]:
+              - /url: https://www.instagram.com/dogmarealestate/
+          - listitem [ref=e20]:
+            - link "" [ref=e21] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@dogma_realestate
+          - listitem [ref=e22]:
+            - link [ref=e23] [cursor=pointer]:
+              - /url: https://issuu.com/dogma-nekretnine
+        - generic [ref=e24]:  First pet friendly agency
+        - generic [ref=e25]:
+          - text: " Telefon:"
+          - link "+385 51 341 080" [ref=e26] [cursor=pointer]:
+            - /url: tel:+38551341080
+          - text: •
+          - link "+385 51 564 890" [ref=e27] [cursor=pointer]:
+            - /url: tel:+38551564890
+        - list [ref=e29]:
+          - listitem [ref=e30]:
+            - link " Hrvatski" [ref=e31] [cursor=pointer]:
+              - /url: "#"
+              - text: 
+              - text: Hrvatski
+      - generic [ref=e34]:
+        - generic [ref=e38]:
+          - link "Povratak na početnu stranicu" [ref=e40] [cursor=pointer]:
+            - /url: https://dogma-nekretnine.com/
+          - navigation "Glavna navigacija" [ref=e42]:
+            - list [ref=e43]:
+              - listitem [ref=e44]:
+                - link " Naslovnica" [ref=e45] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/
+              - listitem [ref=e46]:
+                - link "Prodaja" [ref=e47] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/prodaja
+                - list [ref=e48]:
+                  - listitem [ref=e49]:
+                    - link "Samo kod nas" [ref=e50] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/prodaja/samo-kod-nas
+                  - listitem [ref=e51]:
+                    - link "Novo u ponudi" [ref=e52] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/prodaja/novo-u-ponudi
+                  - listitem [ref=e53]:
+                    - link "Montažne kuće" [ref=e54] [cursor=pointer]:
+                      - /url: /niskoenergetske-montazne-kuce
+                  - listitem [ref=e55]:
+                    - link " Top ponuda" [ref=e56] [cursor=pointer]:
+                      - /url: "#"
+                    - list [ref=e57]:
+                      - listitem [ref=e58]:
+                        - link "Snižene cijene" [ref=e59] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/top-ponuda/snizene-cijene
+                      - listitem [ref=e60]:
+                        - link "Prilike tjedna" [ref=e61] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/top-ponuda/prilike-tjedna
+                      - listitem [ref=e62]:
+                        - link "Video nekretnine" [ref=e63] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/top-ponuda/video-nekretnine
+                      - listitem [ref=e64]:
+                        - link "Panorama 360°" [ref=e65] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/top-ponuda/panorama-360
+                  - listitem [ref=e66]:
+                    - link " Stanovi" [ref=e67] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/prodaja/stanovi
+                    - list [ref=e68]:
+                      - listitem [ref=e69]:
+                        - link "Stanovi za studente" [ref=e70] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/stanovi-za-studente
+                      - listitem [ref=e71]:
+                        - link "Svi stanovi" [ref=e72] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/svi-stanovi
+                      - listitem [ref=e73]:
+                        - link "Garsonijere / 1SKL" [ref=e74] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/garsonijere-1skl
+                      - listitem [ref=e75]:
+                        - link "1S+DB / 2SKL" [ref=e76] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/1sdb-2skl
+                      - listitem [ref=e77]:
+                        - link "2S+DB / 3SKL" [ref=e78] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/2sdb-3skl
+                      - listitem [ref=e79]:
+                        - link "3S+DB i veći" [ref=e80] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/3sdb-i-veci
+                      - listitem [ref=e81]:
+                        - link "Novogradnje" [ref=e82] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/novogradnje
+                      - listitem [ref=e83]:
+                        - link "Projekt RIO - KANTRIDA" [ref=e84] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/novogradnje-projekt-kantrida-rio
+                      - listitem [ref=e85]:
+                        - link "Etaže" [ref=e86] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/etaze
+                      - listitem [ref=e87]:
+                        - link "Stanovi s garažom" [ref=e88] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/stanovi-s-garazom
+                      - listitem [ref=e89]:
+                        - link "Stanovi sa okućnicom" [ref=e90] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/stanovi-sa-okucnicom
+                      - listitem [ref=e91]:
+                        - link "Ekskluzivni stanovi" [ref=e92] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/ekskluzivni-stanovi
+                  - listitem [ref=e93]:
+                    - link "Apartmani" [ref=e94] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/prodaja/apartmani
+                  - listitem [ref=e95]:
+                    - link " Kuće" [ref=e96] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/prodaja/kuce
+                    - list [ref=e97]:
+                      - listitem [ref=e98]:
+                        - link "Sve kuće" [ref=e99] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/kuce/sve-kuce
+                      - listitem [ref=e100]:
+                        - link "Starine" [ref=e101] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/kuce/starine
+                      - listitem [ref=e102]:
+                        - link "Prizemnice" [ref=e103] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/kuce/prizemnice
+                      - listitem [ref=e104]:
+                        - link "Novogradnje" [ref=e105] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/kuce/novogradnje
+                      - listitem [ref=e106]:
+                        - link "Ekskluzivne kuće" [ref=e107] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/kuce/ekskluzivne-kuce
+                      - listitem [ref=e108]:
+                        - link "Kamene kuće" [ref=e109] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/kuce/kamene-kuce
+                      - listitem [ref=e110]:
+                        - link "Kuće s bazenom" [ref=e111] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/kuce/kuce-s-bazenom
+                      - listitem [ref=e112]:
+                        - link "Prvi red do mora" [ref=e113] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/kuce/prvi-red-do-mora
+                  - listitem [ref=e114]:
+                    - link " Zemljišta" [ref=e115] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/prodaja/zemljista
+                    - list [ref=e116]:
+                      - listitem [ref=e117]:
+                        - link "Sva zemljišta" [ref=e118] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/zemljista/sva-zemljista
+                      - listitem [ref=e119]:
+                        - link "Građevinska zemljišta" [ref=e120] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/zemljista/gradevinska-zemljista
+                      - listitem [ref=e121]:
+                        - link "Poljoprivredna zemljišta" [ref=e122] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/zemljista/poljoprivredna-zemljista
+                  - listitem [ref=e123]:
+                    - link "Poslovni prostori" [ref=e124] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/prodaja/poslovni-prostori
+                  - listitem [ref=e125]:
+                    - link "Garaže" [ref=e126] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/prodaja/garaze
+                  - listitem [ref=e127]:
+                    - link "Hoteli" [ref=e128] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/prodaja/hoteli
+                  - listitem [ref=e129]:
+                    - link "Potražnja nekretnina" [ref=e130] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/prodaja/potraznja-nekretnina
+              - listitem [ref=e131]:
+                - link "Najam" [ref=e132] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/najam
+                - list [ref=e133]:
+                  - listitem [ref=e134]:
+                    - link " Stanovi" [ref=e135] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/najam/stanovi
+                    - list [ref=e136]:
+                      - listitem [ref=e137]:
+                        - link "Stanovi za studente" [ref=e138] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/najam/stanovi/stanovi-za-studente
+                      - listitem [ref=e139]:
+                        - link "Garsonijere / 1SKL" [ref=e140] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/najam/stanovi/garsonijere-1skl
+                      - listitem [ref=e141]:
+                        - link "1S+DB / 2SKL" [ref=e142] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/najam/stanovi/1sdb-2skl
+                      - listitem [ref=e143]:
+                        - link "2S+DB / 3SKL" [ref=e144] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/najam/stanovi/2sdb-3skl
+                      - listitem [ref=e145]:
+                        - link "3S+DB i veći" [ref=e146] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/najam/stanovi/3sdb-i-veci
+                  - listitem [ref=e147]:
+                    - link "Apartmani" [ref=e148] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/najam/apartmani
+                  - listitem [ref=e149]:
+                    - link "Kuće" [ref=e150] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/najam/kuce
+                  - listitem [ref=e151]:
+                    - link "Poslovni prostori" [ref=e152] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/najam/poslovni-prostori
+                  - listitem [ref=e153]:
+                    - link "Zemljišta" [ref=e154] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/najam/zemljista
+                  - listitem [ref=e155]:
+                    - link "Garaže" [ref=e156] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/najam/garaze
+                  - listitem [ref=e157]:
+                    - link "IZNAJMLJUJETE NEKRETNINU?" [ref=e158] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/najam/prodajte-nekretninu-brzo-i-efikasno2
+              - listitem [ref=e159]:
+                - link "Projekti" [ref=e160] [cursor=pointer]:
+                  - /url: "#"
+                - list [ref=e161]:
+                  - listitem [ref=e162]:
+                    - link "Projekt Umag Dom" [ref=e163] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/projekti/projekt-umag-dom
+                  - listitem [ref=e164]:
+                    - link "Rio Kantrida - Zgrada B1" [ref=e165] [cursor=pointer]:
+                      - /url: /zgrada/projekt-rio-kantrida-zgrada-b1
+                  - listitem [ref=e166]:
+                    - link "Rio Kantrida - Zgrada B2" [ref=e167] [cursor=pointer]:
+                      - /url: /zgrada/projekt-rio-kantrida-zgrada-b2
+                  - listitem [ref=e168]:
+                    - link "Projekt Velika Gorica" [ref=e169] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/zgrada/projekt-velika-gorica
+                  - listitem [ref=e170]:
+                    - link "Novogradnja Kvatrić" [ref=e171] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/zgrada/novogradnja-kvatric
+                  - listitem [ref=e172]:
+                    - link "Zagreb, Gornja Dubrava" [ref=e173] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/zgrada/projekt-zagreb-gornja-dubrava
+                  - listitem [ref=e174]:
+                    - link "Projekt Srdoči" [ref=e175] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/listings/results?id_listing=99799;99755
+                  - listitem [ref=e176]:
+                    - link "Projekt Rešetari" [ref=e177] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/projekti/projekt-resetari
+                  - listitem [ref=e178]:
+                    - link "Premium Living" [ref=e179] [cursor=pointer]:
+                      - /url: /listings/results?keywords=premium%20living%20rijeka
+                  - listitem [ref=e180]:
+                    - link "Projekt Jahorina" [ref=e181] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/projekti/projekt-jahorina
+                  - listitem [ref=e182]:
+                    - link "ZAGORJE - Sveti Križ Začretje" [ref=e183] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/zgrada/zagorje-sveti-kriz-zacretje
+                  - listitem [ref=e184]:
+                    - link "Novogradnja Makarska" [ref=e185] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/projekti/novogradnja-makarska
+                  - listitem [ref=e186]:
+                    - link "Novogradnja Split - Dugopolje" [ref=e187] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/zgrada/novogradnja-dugoplje
+                  - listitem [ref=e188]:
+                    - link "Črnomerec-Mandalićina" [ref=e189] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/zgrada/crnomerec-mandalicina-nova-rezidencija-od-30-do-107-m2
+              - listitem [ref=e190]:
+                - link "Dogma plus" [ref=e191] [cursor=pointer]:
+                  - /url: "#"
+                - list [ref=e192]:
+                  - listitem [ref=e193]:
+                    - link "Dogma Istra" [ref=e194] [cursor=pointer]:
+                      - /url: http://dogma-istra.com/
+                  - listitem [ref=e195]:
+                    - link "Dogma Zagreb" [ref=e196] [cursor=pointer]:
+                      - /url: https://dogma-zagreb.com/
+                  - listitem [ref=e197]:
+                    - link "Dogma Krk" [ref=e198] [cursor=pointer]:
+                      - /url: http://dogma-krk.com
+                  - listitem [ref=e199]:
+                    - link "Dogma Opatija" [ref=e200] [cursor=pointer]:
+                      - /url: http://dogma-opatija.com/
+                  - listitem [ref=e201]:
+                    - link "Dogma Crikvenica" [ref=e202] [cursor=pointer]:
+                      - /url: https://dogma-crikvenica.com/
+                  - listitem [ref=e203]:
+                    - link "Dogma Dalmacija" [ref=e204] [cursor=pointer]:
+                      - /url: https://dogma-dalmacija.com/
+                  - listitem [ref=e205]:
+                    - link "Dogma Varaždin" [ref=e206] [cursor=pointer]:
+                      - /url: https://dogma-varazdin.com/
+                  - listitem [ref=e207]:
+                    - link "Dogma exclusive" [ref=e208] [cursor=pointer]:
+                      - /url: http://www.dogma-exclusive.com/
+                  - listitem [ref=e209]:
+                    - link "Dogma Slovenija" [ref=e210] [cursor=pointer]:
+                      - /url: https://dogma-nepremicnine.si/
+                  - listitem [ref=e211]:
+                    - link "Dogma Beograd" [ref=e212] [cursor=pointer]:
+                      - /url: http://dogma-beograd.com
+              - listitem [ref=e213]:
+                - link "Dogma Dubai" [ref=e214] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/dogma-dubai
+                - list [ref=e215]:
+                  - listitem [ref=e216]:
+                    - link "Dogma Dubai Roadshow" [ref=e217] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/dogma-dubai/dogma-dubai-roadshow
+                  - listitem [ref=e218]:
+                    - 'link "Prezentacija: Dubai - Sigurno ulaganje u budućnost" [ref=e219] [cursor=pointer]':
+                      - /url: https://dogma-nekretnine.com/dogma-dubai/prezentacija-dubai-sigurno-ulaganje-u-buducnost
+              - listitem [ref=e220]:
+                - link "Montažne kuće" [ref=e221] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/niskoenergetske-montazne-kuce
+              - listitem [ref=e222]:
+                - link "O nama" [ref=e223] [cursor=pointer]:
+                  - /url: "#"
+                - list [ref=e224]:
+                  - listitem [ref=e225]:
+                    - link "O agenciji" [ref=e226] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/o-agenciji
+                  - listitem [ref=e227]:
+                    - link "Misija i vizija" [ref=e228] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/misija-i-vizija
+                  - listitem [ref=e229]:
+                    - link "Dogma tim" [ref=e230] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/dogma-tim
+                  - listitem [ref=e231]:
+                    - link "Dogma blog" [ref=e232] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/dogma-blog
+                  - listitem [ref=e233]:
+                    - link "Društveno odgovorno poslovanje" [ref=e234] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/drustveno-odgovorno-poslovanje
+                  - listitem [ref=e235]:
+                    - link " Izgradite svoju karijeru s Dogma nekretninama" [ref=e236] [cursor=pointer]:
+                      - /url: "#"
+                    - list [ref=e237]:
+                      - listitem [ref=e238]:
+                        - link "Riješi kviz!" [ref=e239] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/o-nama/karijera-u-dogmi/zelis-promijeniti-karijeru
+                      - listitem [ref=e240]:
+                        - link "Tražimo agente" [ref=e241] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/o-nama/karijera-u-dogmi/trazimo-agente
+                      - listitem [ref=e242]:
+                        - link "Zapošljavamo" [ref=e243] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/o-nama/karijera-u-dogmi/zaposljavamo
+                  - listitem [ref=e244]:
+                    - link " Dodatne usluge" [ref=e245] [cursor=pointer]:
+                      - /url: "#"
+                    - list [ref=e246]:
+                      - listitem [ref=e247]:
+                        - link "Krediti" [ref=e248] [cursor=pointer]:
+                          - /url: https://dogma-kapital.com/
+                      - listitem [ref=e249]:
+                        - link "Energetski certifikati" [ref=e250] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/o-nama/usluge/energetski-certifikati
+                      - listitem [ref=e251]:
+                        - link "Upravljanje zgradama" [ref=e252] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/o-nama/usluge/upravljanje-zgradama
+                      - listitem [ref=e253]:
+                        - link "Pravna podrška" [ref=e254] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/o-nama/usluge/pravna-podrska
+                  - listitem [ref=e255]:
+                    - link "Besplatna tržišna procjena" [ref=e256] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/besplatna-trzisna-procjena
+                  - listitem [ref=e257]:
+                    - link "PRODAJTE NEKRETNINU BRZO I EFIKASNO!" [ref=e258] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/prodajte-nekretninu-brzo-i-efikasno
+                  - listitem [ref=e259]:
+                    - link "Dogma Forum" [ref=e260] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/dogma-forum
+                  - listitem [ref=e261]:
+                    - link "Kontakt" [ref=e262] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/kontakt
+                  - listitem [ref=e263]:
+                    - link " Časopisi" [ref=e264] [cursor=pointer]:
+                      - /url: "#"
+                    - list [ref=e265]:
+                      - listitem [ref=e266]:
+                        - link "DREAM (Dogma Real Estate Agency Magazine)" [ref=e267] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/o-nama/casopisi/dream-dogma-real-estate-agency-magazine
+                  - listitem [ref=e268]:
+                    - link "Novosti" [ref=e269] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/novosti
+                  - listitem [ref=e270]:
+                    - link "Opći uvjeti poslovanja" [ref=e271] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/opci-uvjeti-poslovanja
+                  - listitem [ref=e272]:
+                    - link "Zaštita osobnih podataka" [ref=e273] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/zastita-osobnih-podataka
+                  - listitem [ref=e274]:
+                    - link "Pravila nagradnog natječaja" [ref=e275] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/pravila-nagradnog-natjecaja
+          - list [ref=e278]:
+            - listitem [ref=e279]:
+              - link " Prijava" [ref=e280] [cursor=pointer]:
+                - /url: https://dogma-nekretnine.com/login
+            - listitem [ref=e281]:
+              - link "Registracija" [ref=e282] [cursor=pointer]:
+                - /url: https://dogma-nekretnine.com/login
+          - text: 
+          - link "" [ref=e284] [cursor=pointer]:
+            - /url: /listings/results?lightbox=1
+        - generic [ref=e285]:
+          - link "Navigacija" [ref=e287] [cursor=pointer]:
+            - /url: "#"
+          - navigation "Glavna navigacija" [ref=e291]:
+            - list [ref=e292]:
+              - listitem [ref=e293]:
+                - link "Hrvatski" [ref=e294] [cursor=pointer]:
+                  - /url: "#"
+                  - text: Hrvatski
+              - listitem [ref=e297]:
+                - link "Naslovnica" [ref=e298] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/
+              - listitem [ref=e299]:
+                - link "Prodaja" [ref=e300] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/prodaja
+              - listitem [ref=e301]:
+                - link "Najam" [ref=e302] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/najam
+              - listitem [ref=e303]:
+                - link "Projekti" [ref=e304] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e305]:
+                - link "Dogma plus" [ref=e306] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e307]:
+                - link "Dogma Dubai" [ref=e308] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/dogma-dubai
+              - listitem [ref=e309]:
+                - link "Montažne kuće" [ref=e310] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/niskoenergetske-montazne-kuce
+              - listitem [ref=e311]:
+                - link "O nama" [ref=e312] [cursor=pointer]:
+                  - /url: "#"
+    - generic [ref=e314]:
+      - generic [ref=e317]:
+        - generic [ref=e322]:
+          - generic [ref=e324]:
+            - generic [ref=e326]:
+              - generic [ref=e331]:
+                - generic [ref=e332]: Projekt Umag Dom
+                - generic [ref=e333]: 4 ZGRADE – 192 STANA, 600 m od mora
+                - link "Saznaj više" [ref=e335] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/projekti/projekt-umag-dom
+                - link "Pretraživanje" [ref=e336] [cursor=pointer]:
+                  - /url: javascript:$('.drawer').toggleClass('active');
+              - img "Projekt Umag Dom 4 ZGRADE – 192 STANA, 600 m od mora" [ref=e339]
+            - generic [ref=e341]:
+              - generic [ref=e346]:
+                - generic [ref=e347]: Projekt Rio Kantrida - Faza B1 / B2
+                - generic [ref=e348]: DVIJE ZGRADE - 156 STANOVA
+                - link "Saznaj više" [ref=e350] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/projekti/projekt-rio-kantrida-zgrade-b1-i-b2
+                - link "Pretraživanje" [ref=e351] [cursor=pointer]:
+                  - /url: javascript:$('.drawer').toggleClass('active');
+              - img "Projekt Rio Kantrida - Faza B1 / B2 DVIJE ZGRADE - 156 STANOVA" [ref=e354]
+            - generic [ref=e356]:
+              - generic [ref=e361]:
+                - generic [ref=e362]: Projekt Umag Dom
+                - generic [ref=e363]: 4 ZGRADE – 192 STANA, 600 m od mora
+                - link "Saznaj više" [ref=e365] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/projekti/projekt-umag-dom
+                - link "Pretraživanje" [ref=e366] [cursor=pointer]:
+                  - /url: javascript:$('.drawer').toggleClass('active');
+              - img "Projekt Umag Dom 4 ZGRADE – 192 STANA, 600 m od mora" [ref=e369]
+            - generic [ref=e371]:
+              - generic [ref=e376]:
+                - generic [ref=e377]: Projekt Rio Kantrida - Faza B1 / B2
+                - generic [ref=e378]: DVIJE ZGRADE - 156 STANOVA
+                - link "Saznaj više" [ref=e380] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/projekti/projekt-rio-kantrida-zgrade-b1-i-b2
+                - link "Pretraživanje" [ref=e381] [cursor=pointer]:
+                  - /url: javascript:$('.drawer').toggleClass('active');
+              - img "Projekt Rio Kantrida - Faza B1 / B2 DVIJE ZGRADE - 156 STANOVA" [ref=e384]
+            - generic [ref=e386]:
+              - generic [ref=e391]:
+                - generic [ref=e392]: Projekt Umag Dom
+                - generic [ref=e393]: 4 ZGRADE – 192 STANA, 600 m od mora
+                - link "Saznaj više" [ref=e395] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/projekti/projekt-umag-dom
+                - link "Pretraživanje" [ref=e396] [cursor=pointer]:
+                  - /url: javascript:$('.drawer').toggleClass('active');
+              - img "Projekt Umag Dom 4 ZGRADE – 192 STANA, 600 m od mora" [ref=e399]
+            - generic [ref=e401]:
+              - generic [ref=e406]:
+                - generic [ref=e407]: Projekt Rio Kantrida - Faza B1 / B2
+                - generic [ref=e408]: DVIJE ZGRADE - 156 STANOVA
+                - link "Saznaj više" [ref=e410] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/projekti/projekt-rio-kantrida-zgrade-b1-i-b2
+                - link "Pretraživanje" [ref=e411] [cursor=pointer]:
+                  - /url: javascript:$('.drawer').toggleClass('active');
+              - img "Projekt Rio Kantrida - Faza B1 / B2 DVIJE ZGRADE - 156 STANOVA" [ref=e414]
+          - generic:
+            - generic:
+              - generic [ref=e415] [cursor=pointer]: 
+              - generic [ref=e416] [cursor=pointer]: 
+        - search [ref=e422]:
+          - generic [ref=e423]:
+            - link "Napredno pretraživanje" [ref=e424] [cursor=pointer]:
+              - /url: "#"
+            - generic [ref=e425]:
+              - generic [ref=e426]:
+                - list [ref=e429]:
+                  - listitem [ref=e430]:
+                    - text: 
+                    - textbox "Transakcija" [ref=e431]
+                - generic [ref=e433]:
+                  - textbox "Lokacija:" [ref=e434]:
+                    - /placeholder: Lokacija
+                  - list:
+                    - listitem
+                - button " Pretraživanje" [ref=e436] [cursor=pointer]
+              - generic [ref=e437]:
+                - list [ref=e440]:
+                  - listitem [ref=e441]:
+                    - text: 
+                    - textbox "Vrsta nekretnine" [ref=e442]
+                - generic [ref=e445]:
+                  - textbox "Cijena:" [ref=e447]:
+                    - /placeholder: Cijena (od €)
+                  - textbox "Cijena (do €)" [ref=e449]
+                - generic [ref=e452]:
+                  - textbox "Površina:" [ref=e454]:
+                    - /placeholder: Površina (od m²)
+                  - textbox "Površina (do m²)" [ref=e456]
+                - textbox "ID Kod:" [ref=e459]:
+                  - /placeholder: ID Kod
+      - generic [ref=e468]:
+        - generic [ref=e469]:
+          - link "Gorski kotar i Lika" [ref=e471] [cursor=pointer]:
+            - /url: https://dogma-nekretnine.com/gorski-kotar-i-lika
+            - img "Gorski kotar i Lika" [ref=e473]
+          - link "Gorski kotar i Lika" [ref=e476] [cursor=pointer]:
+            - /url: https://dogma-nekretnine.com/gorski-kotar-i-lika
+        - generic [ref=e477]:
+          - link "Varaždin" [ref=e479] [cursor=pointer]:
+            - /url: https://dogma-nekretnine.com/varazdin
+            - img "Varaždin" [ref=e481]
+          - link "Varaždin" [ref=e484] [cursor=pointer]:
+            - /url: https://dogma-nekretnine.com/varazdin
+        - generic [ref=e485]:
+          - link "Zagreb" [ref=e487] [cursor=pointer]:
+            - /url: https://dogma-nekretnine.com/zagreb
+            - img "Zagreb" [ref=e489]
+          - link "Zagreb" [ref=e492] [cursor=pointer]:
+            - /url: https://dogma-nekretnine.com/zagreb
+        - generic [ref=e493]:
+          - link "Dalmacija" [ref=e495] [cursor=pointer]:
+            - /url: https://dogma-nekretnine.com/dalmacija
+            - img "Dalmacija" [ref=e497]
+          - link "Dalmacija" [ref=e500] [cursor=pointer]:
+            - /url: https://dogma-nekretnine.com/dalmacija
+        - generic [ref=e501]:
+          - link "Rijeka i kvarner" [ref=e503] [cursor=pointer]:
+            - /url: https://dogma-nekretnine.com/rijeka-i-kvarner
+            - img "Rijeka i kvarner" [ref=e505]
+          - link "Rijeka i kvarner" [ref=e508] [cursor=pointer]:
+            - /url: https://dogma-nekretnine.com/rijeka-i-kvarner
+        - generic [ref=e509]:
+          - link "Istra" [ref=e511] [cursor=pointer]:
+            - /url: https://dogma-nekretnine.com/istra
+            - img "Istra" [ref=e513]
+          - link "Istra" [ref=e516] [cursor=pointer]:
+            - /url: https://dogma-nekretnine.com/istra
+      - generic [ref=e523]:
+        - generic [ref=e525]:
+          - heading "Izdvojene nekretnine" [level=2] [ref=e527]
+          - generic [ref=e529]:
+            - generic [ref=e531]:
+              - generic [ref=e532] [cursor=pointer]: 
+              - generic [ref=e533] [cursor=pointer]: 
+            - link "Prikaži sve" [ref=e534] [cursor=pointer]:
+              - /url: /listings/results?featured=1
+        - list [ref=e541]:
+          - listitem [ref=e542]:
+            - generic [ref=e543]:
+              - link "PROJEKT UMAG - zgrada B stan 4, 8. kat" [ref=e545] [cursor=pointer]:
+                - /url: https://dogma-nekretnine.com/stan/projekt-umag-stanovi-prodaja1769420252
+                - img "PROJEKT UMAG - zgrada B stan 4, 8. kat" [ref=e547]
+              - generic [ref=e548]:
+                - generic [ref=e550]:
+                  - link "Stan Umag" [ref=e551] [cursor=pointer]:
+                    - /url: https://dogma-nekretnine.com/stan/projekt-umag-stanovi-prodaja1769420252
+                  - generic [ref=e552]:
+                    - term [ref=e553]: "ID Kod :"
+                    - definition [ref=e554]: IS1519753
+                - generic [ref=e556]:
+                  - text: ": : : :"
+                  - generic [ref=e557]:
+                    - term [ref=e558]: "Površina :"
+                    - definition [ref=e559]:
+                      - text: 44,70 m
+                      - superscript [ref=e560]: "2"
+                  - text: ": : : :"
+                - strong [ref=e566]: 188.673€
+          - listitem [ref=e567]:
+            - generic [ref=e568]:
+              - link "Stan Belveder 83m2 (u naravi 100m2), rijetkost u ponudi - PRILIKA!" [ref=e570] [cursor=pointer]:
+                - /url: https://dogma-nekretnine.com/stan/belveder-trosoban-stan-sa-dnevnim-boravkom
+                - img "Stan Belveder 83m2 (u naravi 100m2), rijetkost u ponudi - PRILIKA!" [ref=e572]
+              - generic [ref=e573]:
+                - generic [ref=e575]:
+                  - link "Stan Belveder" [ref=e576] [cursor=pointer]:
+                    - /url: https://dogma-nekretnine.com/stan/belveder-trosoban-stan-sa-dnevnim-boravkom
+                  - generic [ref=e577]:
+                    - term [ref=e578]: "ID Kod :"
+                    - definition [ref=e579]: ID14087
+                - generic [ref=e581]:
+                  - text: ": : : :"
+                  - generic [ref=e582]:
+                    - term [ref=e583]: "Površina :"
+                    - definition [ref=e584]:
+                      - text: 83 m
+                      - superscript [ref=e585]: "2"
+                  - text: ": : : :"
+                - strong [ref=e591]: 239.000€
+          - listitem [ref=e592]:
+            - generic [ref=e593]:
+              - link "Rijeka Kantrida 55 m² – 1S+DB, terasa, podno grijanje, blizu mora" [ref=e595] [cursor=pointer]:
+                - /url: https://dogma-nekretnine.com/stan/rijeka-kantrida-odlican-stan-sa-terasom
+                - img "Rijeka Kantrida 55 m² – 1S+DB, terasa, podno grijanje, blizu mora" [ref=e597]
+              - generic [ref=e598]:
+                - generic [ref=e600]:
+                  - link "Stan Kantrida" [ref=e601] [cursor=pointer]:
+                    - /url: https://dogma-nekretnine.com/stan/rijeka-kantrida-odlican-stan-sa-terasom
+                  - generic [ref=e602]:
+                    - term [ref=e603]: "ID Kod :"
+                    - definition [ref=e604]: ID14414
+                - generic [ref=e606]:
+                  - text: ": : : :"
+                  - generic [ref=e607]:
+                    - term [ref=e608]: "Površina :"
+                    - definition [ref=e609]:
+                      - text: 55 m
+                      - superscript [ref=e610]: "2"
+                  - text: ": : : :"
+                - strong [ref=e616]: 225.000€
+      - generic [ref=e628]:
+        - generic [ref=e630]:
+          - heading "Novo u ponudi" [level=2] [ref=e632]
+          - generic [ref=e636]:
+            - generic [ref=e637] [cursor=pointer]: 
+            - generic [ref=e638] [cursor=pointer]: 
+        - generic [ref=e643]:
+          - generic [ref=e645]:
+            - link "VIR KUĆA PRIZEMNICA TOP LOKACIJA" [ref=e648] [cursor=pointer]:
+              - /url: https://dogma-nekretnine.com/kuca/vir-kuca-prizemnica-top-lokacija
+              - img "VIR KUĆA PRIZEMNICA TOP LOKACIJA" [ref=e650]
+            - generic [ref=e651]:
+              - generic [ref=e653]:
+                - link "Kuća Vir" [ref=e654] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/kuca/vir-kuca-prizemnica-top-lokacija
+                - generic [ref=e655]:
+                  - term [ref=e656]: "ID Kod :"
+                  - definition [ref=e657]: DA100067500
+              - generic [ref=e659]:
+                - text: ": : : :"
+                - generic [ref=e660]:
+                  - term [ref=e661]: "Površina :"
+                  - definition [ref=e662]:
+                    - text: 84 m
+                    - superscript [ref=e663]: "2"
+                - text: ": : : : : :"
+              - strong [ref=e669]: 310.000€
+          - generic [ref=e671]:
+            - link "VIR APARTMAN PRVI RED DO MORA I KAT" [ref=e674] [cursor=pointer]:
+              - /url: https://dogma-nekretnine.com/apartman/vir-apartman-prvi-red-do-mora-i-kat
+              - img "VIR APARTMAN PRVI RED DO MORA I KAT" [ref=e676]
+            - generic [ref=e677]:
+              - generic [ref=e679]:
+                - link "Apartman Vir" [ref=e680] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/apartman/vir-apartman-prvi-red-do-mora-i-kat
+                - generic [ref=e681]:
+                  - term [ref=e682]: "ID Kod :"
+                  - definition [ref=e683]: DA100067499
+              - generic [ref=e685]:
+                - text: ": : : :"
+                - generic [ref=e686]:
+                  - term [ref=e687]: "Površina :"
+                  - definition [ref=e688]:
+                    - text: 33,48 m
+                    - superscript [ref=e689]: "2"
+                - text: ": : : : : :"
+              - strong [ref=e695]: 179.000€
+          - generic [ref=e697]:
+            - link "VIR APARTMAN PRVI RED DO MORA PRIZEMLJE" [ref=e700] [cursor=pointer]:
+              - /url: https://dogma-nekretnine.com/apartman/vir-apartman-prvi-red-do-mora-prizemlje
+              - img "VIR APARTMAN PRVI RED DO MORA PRIZEMLJE" [ref=e702]
+            - generic [ref=e703]:
+              - generic [ref=e705]:
+                - link "Apartman Vir" [ref=e706] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/apartman/vir-apartman-prvi-red-do-mora-prizemlje
+                - generic [ref=e707]:
+                  - term [ref=e708]: "ID Kod :"
+                  - definition [ref=e709]: DA100067498
+              - generic [ref=e711]:
+                - text: ": : : :"
+                - generic [ref=e712]:
+                  - term [ref=e713]: "Površina :"
+                  - definition [ref=e714]:
+                    - text: 44,10 m
+                    - superscript [ref=e715]: "2"
+                - text: ": : : : : :"
+              - strong [ref=e721]: 199.000€
+          - generic [ref=e723]:
+            - link "KUĆA DRVENIK DRUGI RED OD MORA" [ref=e726] [cursor=pointer]:
+              - /url: https://dogma-nekretnine.com/kuca/kuca-drvenik-drugi-red-od-mora
+              - img "KUĆA DRVENIK DRUGI RED OD MORA" [ref=e728]
+            - generic [ref=e729]:
+              - generic [ref=e731]:
+                - link "Kuća Drvenik Veliki" [ref=e732] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/kuca/kuca-drvenik-drugi-red-od-mora
+                - generic [ref=e733]:
+                  - term [ref=e734]: "ID Kod :"
+                  - definition [ref=e735]: ST5457
+              - generic [ref=e737]:
+                - text: ": : : :"
+                - generic [ref=e738]:
+                  - term [ref=e739]: "Površina :"
+                  - definition [ref=e740]:
+                    - text: 130 m
+                    - superscript [ref=e741]: "2"
+                - text: ": : : : :"
+              - strong [ref=e747]: 580.000€
+          - generic [ref=e749]:
+            - link "POLJOPRIVREDNO ZEMLJIŠTE BRAČ" [ref=e752] [cursor=pointer]:
+              - /url: https://dogma-nekretnine.com/poljoprivredno-zemljiste/poljoprivredno-zemljiste-brac2
+              - img "POLJOPRIVREDNO ZEMLJIŠTE BRAČ" [ref=e754]
+            - generic [ref=e755]:
+              - generic [ref=e757]:
+                - link "Poljoprivredno zemljište Milna" [ref=e758] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/poljoprivredno-zemljiste/poljoprivredno-zemljiste-brac2
+                - generic [ref=e759]:
+                  - term [ref=e760]: "ID Kod :"
+                  - definition [ref=e761]: ST5456
+              - generic [ref=e763]:
+                - text: ": : : :"
+                - generic [ref=e764]:
+                  - term [ref=e765]: "Površina :"
+                  - definition [ref=e766]:
+                    - text: 1.057 m
+                    - superscript [ref=e767]: "2"
+                - text: ": :"
+              - strong [ref=e773]: 57.500€
+      - generic [ref=e785]:
+        - heading "Agenti mjeseca" [level=2] [ref=e787]
+        - generic [ref=e789]:
+          - generic [ref=e794]:
+            - generic [ref=e796]:
+              - link "Leonida Meglaj" [ref=e798] [cursor=pointer]:
+                - /url: https://dogma-nekretnine.com/users/more?id_user=188925
+                - img "Leonida Meglaj" [ref=e800]
+              - generic [ref=e801]:
+                - link "Leonida Meglaj" [ref=e804] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/users/more?id_user=188925
+                - generic [ref=e806]:
+                  - definition [ref=e808]: Agent s licencom
+                  - generic [ref=e809]:
+                    - term [ref=e810]: "Mob:"
+                    - definition [ref=e811]:
+                      - link "095/905-9898" [ref=e812] [cursor=pointer]:
+                        - /url: tel:0959059898
+                  - generic [ref=e813]:
+                    - term [ref=e814]: "Telefon:"
+                    - definition [ref=e815]:
+                      - link "052/639-390" [ref=e816] [cursor=pointer]:
+                        - /url: tel:052639390
+                  - definition [ref=e818]:
+                    - link "leonida.meglaj@dogma-nekretnine.com" [ref=e819] [cursor=pointer]:
+                      - /url: mailto:leonida.meglaj@dogma-nekretnine.com
+                  - definition [ref=e821]:
+                    - link "Svi oglasi agenta" [ref=e822] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/listings/results?id_user=188925
+            - generic [ref=e824]:
+              - link "Drago Palić" [ref=e826] [cursor=pointer]:
+                - /url: https://dogma-nekretnine.com/users/more?id_user=192685
+                - img "Drago Palić" [ref=e828]
+              - generic [ref=e829]:
+                - link "Drago Palić" [ref=e832] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/users/more?id_user=192685
+                - generic [ref=e834]:
+                  - definition [ref=e836]: Agent s licencom
+                  - generic [ref=e837]:
+                    - term [ref=e838]: "Mob:"
+                    - definition [ref=e839]:
+                      - link "091/407-0777" [ref=e840] [cursor=pointer]:
+                        - /url: tel:0914070777
+                  - generic [ref=e841]:
+                    - term [ref=e842]: "Telefon:"
+                    - definition [ref=e843]:
+                      - link "01/647-3011" [ref=e844] [cursor=pointer]:
+                        - /url: tel:016473011
+                  - definition [ref=e846]:
+                    - link "drago.palic@dogma-nekretnine.com" [ref=e847] [cursor=pointer]:
+                      - /url: mailto:drago.palic@dogma-nekretnine.com
+                  - definition [ref=e849]:
+                    - link "Svi oglasi agenta" [ref=e850] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/listings/results?id_user=192685
+          - strong [ref=e852]:
+            - link "Agenti mjeseca preporučuju" [ref=e853] [cursor=pointer]:
+              - /url: /listings/results?listings_to_categories=1
+    - contentinfo [ref=e855]:
+      - generic [ref=e856]:
+        - generic [ref=e866]:
+          - link "Dream Dogma Real Estate Agency Magazine Pročitajte" [ref=e869] [cursor=pointer]:
+            - /url: /o-nama/casopisi/dream-dogma-real-estate-agency-magazine
+            - generic [ref=e874]:
+              - generic [ref=e875]: Dream
+              - generic [ref=e876]: Dogma Real Estate Agency Magazine
+              - generic [ref=e877]: Pročitajte
+          - link "Prodajete nekretninu? Javite nam se" [ref=e881] [cursor=pointer]:
+            - /url: https://dogma-nekretnine.com/o-nama/prodajte-nekretninu-brzo-i-efikasno
+            - generic [ref=e886]:
+              - generic [ref=e887]: Prodajete
+              - generic [ref=e888]: nekretninu?
+              - generic [ref=e889]: Javite nam se
+        - generic [ref=e901]:
+          - generic [ref=e902]:
+            - generic [ref=e903]: Budite u toku, prijavite se na newsletter
+            - generic [ref=e904]: Primajte novosti iz svijeta nekretnina
+          - generic [ref=e906]:
+            - textbox "Upišite Vašu e-mail adresu..." [ref=e908]
+            - button "Prijavi se" [ref=e909] [cursor=pointer]:
+              - generic [ref=e910]: 
+        - generic [ref=e914]:
+          - generic [ref=e915]:
+            - link "Dogma nekretnine" [ref=e919] [cursor=pointer]:
+              - /url: https://dogma-nekretnine.com/
+              - img "Dogma nekretnine" [ref=e920]
+            - generic [ref=e924]:
+              - generic [ref=e925]:
+                - text: Fiorella la Guardia 6
+                - text: 51 000 RIJEKA
+              - generic [ref=e926]:
+                - text: "Tel./fax: +385 51 341 080"
+                - text: +385 51 341 081, +385 51 333 407
+              - generic [ref=e927]:
+                - text: "E-mail:"
+                - link "info@dogma-nekretnine.com" [ref=e928] [cursor=pointer]:
+                  - /url: "#"
+              - list [ref=e930]:
+                - listitem [ref=e931]:
+                  - link "" [ref=e932] [cursor=pointer]:
+                    - /url: https://www.facebook.com/dogma.hr/
+                - listitem [ref=e933]:
+                  - link "" [ref=e934] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/dogmanekretnine
+                - listitem [ref=e935]:
+                  - link "" [ref=e936] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/dogma-nekretnine-d-o-o
+                - listitem [ref=e937]:
+                  - link "" [ref=e938] [cursor=pointer]:
+                    - /url: https://www.instagram.com/dogmarealestate/
+          - generic [ref=e941]:
+            - heading "Dogma" [level=2] [ref=e943]
+            - navigation "Lokalna navigacija" [ref=e945]:
+              - list [ref=e946]:
+                - listitem [ref=e947]:
+                  - link "Dogma Istra" [ref=e948] [cursor=pointer]:
+                    - /url: http://dogma-istra.com/
+                - listitem [ref=e949]:
+                  - link "Dogma Opatija" [ref=e950] [cursor=pointer]:
+                    - /url: http://dogma-opatija.com/
+                - listitem [ref=e951]:
+                  - link "Dogma Zagreb" [ref=e952] [cursor=pointer]:
+                    - /url: https://dogma-zagreb.com/
+                - listitem [ref=e953]:
+                  - link "Dogma Krk" [ref=e954] [cursor=pointer]:
+                    - /url: http://dogma-krk.com
+                - listitem [ref=e955]:
+                  - link "Dogma Dalmacija" [ref=e956] [cursor=pointer]:
+                    - /url: https://dogma-dalmacija.com/
+                - listitem [ref=e957]:
+                  - link "Dogma Crikvenica" [ref=e958] [cursor=pointer]:
+                    - /url: https://dogma-crikvenica.com/
+                - listitem [ref=e959]:
+                  - link "Dogma Varaždin" [ref=e960] [cursor=pointer]:
+                    - /url: https://dogma-varazdin.com/
+                - listitem [ref=e961]:
+                  - link "Dogma exclusive" [ref=e962] [cursor=pointer]:
+                    - /url: http://www.dogma-exclusive.com/
+          - generic [ref=e965]:
+            - heading "Nekretnine Hrvatska" [level=2] [ref=e967]
+            - navigation "Lokalna navigacija" [ref=e969]:
+              - list [ref=e970]:
+                - listitem [ref=e971]:
+                  - link "Svi stanovi" [ref=e972] [cursor=pointer]:
+                    - /url: https://dogma-nekretnine.com/prodaja/stanovi/svi-stanovi
+                - listitem [ref=e973]:
+                  - link "Apartmani" [ref=e974] [cursor=pointer]:
+                    - /url: https://dogma-nekretnine.com/prodaja/apartmani
+                - listitem [ref=e975]:
+                  - link "Sve kuće" [ref=e976] [cursor=pointer]:
+                    - /url: https://dogma-nekretnine.com/prodaja/kuce/sve-kuce
+                - listitem [ref=e977]:
+                  - link "Ekskluzivne kuće" [ref=e978] [cursor=pointer]:
+                    - /url: https://dogma-nekretnine.com/prodaja/kuce/ekskluzivne-kuce
+                - listitem [ref=e979]:
+                  - link "Zemljišta" [ref=e980] [cursor=pointer]:
+                    - /url: https://dogma-nekretnine.com/prodaja/zemljista
+                - listitem [ref=e981]:
+                  - link "Poslovni prostori" [ref=e982] [cursor=pointer]:
+                    - /url: https://dogma-nekretnine.com/prodaja/poslovni-prostori
+                - listitem [ref=e983]:
+                  - link "Samo kod nas" [ref=e984] [cursor=pointer]:
+                    - /url: https://dogma-nekretnine.com/prodaja/samo-kod-nas
+        - generic [ref=e991]:
+          - generic [ref=e994]:
+            - text: © 2023.
+            - link "Dogma nekretnine d.o.o." [ref=e995] [cursor=pointer]:
+              - /url: https://dogma-nekretnine.com
+            - text: ", Sva prava pridržana"
+          - generic [ref=e998]:
+            - link "Nekretnine1" [ref=e999] [cursor=pointer]:
+              - /url: https://www.nekretnine1.hr
+            - text: "- program za agencije"
+  - generic [ref=e1000]:
+    - generic:
+      - link "Zatvori" [ref=e1002] [cursor=pointer]:
+        - /url: "#"
+      - generic [ref=e1007]:
+        - heading "Pretraživanje" [level=2] [ref=e1009]
+        - search [ref=e1011]:
+          - generic [ref=e1012]:
+            - link "Napredno pretraživanje" [ref=e1013] [cursor=pointer]:
+              - /url: "#"
+            - generic [ref=e1014]:
+              - generic [ref=e1015]:
+                - generic [ref=e1016]: "Transakcija:"
+                - list [ref=e1017]:
+                  - listitem [ref=e1018]:
+                    - text: 
+                    - textbox "Transakcija" [ref=e1019]
+              - generic [ref=e1020]:
+                - generic [ref=e1021]: "Vrsta nekretnine:"
+                - list [ref=e1022]:
+                  - listitem [ref=e1023]:
+                    - text: 
+                    - textbox "Vrsta nekretnine" [ref=e1024]
+              - generic [ref=e1025]:
+                - generic [ref=e1026]: "Lokacija:"
+                - textbox "Lokacija" [ref=e1027]
+                - list:
+                  - listitem
+              - generic [ref=e1028]:
+                - generic [ref=e1029]: "Cijena:"
+                - generic [ref=e1030]:
+                  - textbox "od €" [ref=e1032]
+                  - textbox "do €" [ref=e1034]
+              - generic [ref=e1035]:
+                - generic [ref=e1036]: "Površina:"
+                - generic [ref=e1037]:
+                  - textbox "od m²" [ref=e1039]
+                  - textbox "do m²" [ref=e1041]
+              - generic [ref=e1042]:
+                - generic [ref=e1043]: "ID Kod:"
+                - textbox "ID Kod" [ref=e1044]
+            - button " Pretraživanje" [ref=e1046] [cursor=pointer]
+  - generic [ref=e1047]:
+    - link " Nazovite nas " [ref=e1048] [cursor=pointer]:
+      - /url: "#"
+      - text: 
+      - generic [ref=e1049]: Nazovite nas
+      - text: 
+    - generic [ref=e1050]:
+      - strong [ref=e1051]: Dogma nekretnine
+      - text: F. La Guardia 6
+      - text: 51 000 Rijeka - Croatia
+      - text: "Tel./fax:"
+      - link "+385 51 341 080" [ref=e1052] [cursor=pointer]:
+        - /url: tel:+38551341080
+      - link "+385 51 341 081" [ref=e1053] [cursor=pointer]:
+        - /url: tel:+38551341081
+      - link "+385 51 333 407" [ref=e1054] [cursor=pointer]:
+        - /url: tel:+38551333407
+  - generic [ref=e1055]:
+    - link "":
+      - /url: "#"
+    - strong [ref=e1057]: Stambeni krediti
+    - generic [ref=e1058]:
+      - strong [ref=e1059]: Dogma invest
+      - generic [ref=e1060]: Licencirani kreditni posrednik
+      - generic [ref=e1061]: Kupite nekretninu uz najpovoljnije uvjete financiranja
+      - text: "Tel:"
+      - link "051/321-086" [ref=e1062] [cursor=pointer]:
+        - /url: tel:+38551321086
+      - text: Korzo 35, Rijeka
+      - link "Saznajte više" [ref=e1063] [cursor=pointer]:
+        - /url: /usluge/krediti
+        - generic [ref=e1064]: Saznajte više

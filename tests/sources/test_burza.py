@@ -16,7 +16,7 @@ def test_burza_parse_extracts_core_fields() -> None:
     adapter = BurzaAdapter(client=PoliteClient())
     listing = adapter.parse(
         html,
-        "https://www.burza-nekretnina.com/oglasi/stan-rijeka-trsat-12345",
+        "https://www.burza-nekretnina.com/property/90-kuca-samobor-550-m2-anindol-prodaja",
     )
     assert listing.source_site == SourceSite.BURZA
     assert listing.title  # any non-empty

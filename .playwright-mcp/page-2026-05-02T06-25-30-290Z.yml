@@ -1,0 +1,1819 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e7]:
+        - list [ref=e9]:
+          - listitem [ref=e10]:
+            - link "" [ref=e11] [cursor=pointer]:
+              - /url: https://www.facebook.com/dogma.hr/
+          - listitem [ref=e12]:
+            - link "" [ref=e13] [cursor=pointer]:
+              - /url: https://twitter.com/dogmanekretnine
+          - listitem [ref=e14]:
+            - link "" [ref=e15] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/dogmanekretnine
+          - listitem [ref=e16]:
+            - link "" [ref=e17] [cursor=pointer]:
+              - /url: https://hr.linkedin.com/company/dogma-nekretnine-rijeka
+          - listitem [ref=e18]:
+            - link "" [ref=e19] [cursor=pointer]:
+              - /url: https://www.instagram.com/dogmarealestate/
+          - listitem [ref=e20]:
+            - link "" [ref=e21] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@dogma_realestate
+          - listitem [ref=e22]:
+            - link [ref=e23] [cursor=pointer]:
+              - /url: https://issuu.com/dogma-nekretnine
+        - generic [ref=e24]:  First pet friendly agency
+        - generic [ref=e25]:
+          - text: " Telefon:"
+          - link "+385 51 341 080" [ref=e26] [cursor=pointer]:
+            - /url: tel:+38551341080
+          - text: •
+          - link "+385 51 564 890" [ref=e27] [cursor=pointer]:
+            - /url: tel:+38551564890
+        - list [ref=e29]:
+          - listitem [ref=e30]:
+            - link " Hrvatski" [ref=e31] [cursor=pointer]:
+              - /url: "#"
+              - text: 
+              - text: Hrvatski
+      - generic [ref=e34]:
+        - generic [ref=e38]:
+          - link "Dogma nekretnine" [ref=e40] [cursor=pointer]:
+            - /url: https://dogma-nekretnine.com/
+            - img "Dogma nekretnine" [ref=e41]
+          - navigation "Glavna navigacija" [ref=e43]:
+            - list [ref=e44]:
+              - listitem [ref=e45]:
+                - link " Naslovnica" [ref=e46] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/
+              - listitem [ref=e47]:
+                - link "Prodaja" [ref=e48] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/prodaja
+                - list [ref=e49]:
+                  - listitem [ref=e50]:
+                    - link "Samo kod nas" [ref=e51] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/prodaja/samo-kod-nas
+                  - listitem [ref=e52]:
+                    - link "Novo u ponudi" [ref=e53] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/prodaja/novo-u-ponudi
+                  - listitem [ref=e54]:
+                    - link "Montažne kuće" [ref=e55] [cursor=pointer]:
+                      - /url: /niskoenergetske-montazne-kuce
+                  - listitem [ref=e56]:
+                    - link " Top ponuda" [ref=e57] [cursor=pointer]:
+                      - /url: "#"
+                    - list [ref=e58]:
+                      - listitem [ref=e59]:
+                        - link "Snižene cijene" [ref=e60] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/top-ponuda/snizene-cijene
+                      - listitem [ref=e61]:
+                        - link "Prilike tjedna" [ref=e62] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/top-ponuda/prilike-tjedna
+                      - listitem [ref=e63]:
+                        - link "Video nekretnine" [ref=e64] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/top-ponuda/video-nekretnine
+                      - listitem [ref=e65]:
+                        - link "Panorama 360°" [ref=e66] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/top-ponuda/panorama-360
+                  - listitem [ref=e67]:
+                    - link " Stanovi" [ref=e68] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/prodaja/stanovi
+                    - list [ref=e69]:
+                      - listitem [ref=e70]:
+                        - link "Stanovi za studente" [ref=e71] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/stanovi-za-studente
+                      - listitem [ref=e72]:
+                        - link "Svi stanovi" [ref=e73] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/svi-stanovi
+                      - listitem [ref=e74]:
+                        - link "Garsonijere / 1SKL" [ref=e75] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/garsonijere-1skl
+                      - listitem [ref=e76]:
+                        - link "1S+DB / 2SKL" [ref=e77] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/1sdb-2skl
+                      - listitem [ref=e78]:
+                        - link "2S+DB / 3SKL" [ref=e79] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/2sdb-3skl
+                      - listitem [ref=e80]:
+                        - link "3S+DB i veći" [ref=e81] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/3sdb-i-veci
+                      - listitem [ref=e82]:
+                        - link "Novogradnje" [ref=e83] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/novogradnje
+                      - listitem [ref=e84]:
+                        - link "Projekt RIO - KANTRIDA" [ref=e85] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/novogradnje-projekt-kantrida-rio
+                      - listitem [ref=e86]:
+                        - link "Etaže" [ref=e87] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/etaze
+                      - listitem [ref=e88]:
+                        - link "Stanovi s garažom" [ref=e89] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/stanovi-s-garazom
+                      - listitem [ref=e90]:
+                        - link "Stanovi sa okućnicom" [ref=e91] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/stanovi-sa-okucnicom
+                      - listitem [ref=e92]:
+                        - link "Ekskluzivni stanovi" [ref=e93] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/stanovi/ekskluzivni-stanovi
+                  - listitem [ref=e94]:
+                    - link "Apartmani" [ref=e95] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/prodaja/apartmani
+                  - listitem [ref=e96]:
+                    - link " Kuće" [ref=e97] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/prodaja/kuce
+                    - list [ref=e98]:
+                      - listitem [ref=e99]:
+                        - link "Sve kuće" [ref=e100] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/kuce/sve-kuce
+                      - listitem [ref=e101]:
+                        - link "Starine" [ref=e102] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/kuce/starine
+                      - listitem [ref=e103]:
+                        - link "Prizemnice" [ref=e104] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/kuce/prizemnice
+                      - listitem [ref=e105]:
+                        - link "Novogradnje" [ref=e106] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/kuce/novogradnje
+                      - listitem [ref=e107]:
+                        - link "Ekskluzivne kuće" [ref=e108] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/kuce/ekskluzivne-kuce
+                      - listitem [ref=e109]:
+                        - link "Kamene kuće" [ref=e110] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/kuce/kamene-kuce
+                      - listitem [ref=e111]:
+                        - link "Kuće s bazenom" [ref=e112] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/kuce/kuce-s-bazenom
+                      - listitem [ref=e113]:
+                        - link "Prvi red do mora" [ref=e114] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/kuce/prvi-red-do-mora
+                  - listitem [ref=e115]:
+                    - link " Zemljišta" [ref=e116] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/prodaja/zemljista
+                    - list [ref=e117]:
+                      - listitem [ref=e118]:
+                        - link "Sva zemljišta" [ref=e119] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/zemljista/sva-zemljista
+                      - listitem [ref=e120]:
+                        - link "Građevinska zemljišta" [ref=e121] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/zemljista/gradevinska-zemljista
+                      - listitem [ref=e122]:
+                        - link "Poljoprivredna zemljišta" [ref=e123] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/prodaja/zemljista/poljoprivredna-zemljista
+                  - listitem [ref=e124]:
+                    - link "Poslovni prostori" [ref=e125] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/prodaja/poslovni-prostori
+                  - listitem [ref=e126]:
+                    - link "Garaže" [ref=e127] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/prodaja/garaze
+                  - listitem [ref=e128]:
+                    - link "Hoteli" [ref=e129] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/prodaja/hoteli
+                  - listitem [ref=e130]:
+                    - link "Potražnja nekretnina" [ref=e131] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/prodaja/potraznja-nekretnina
+              - listitem [ref=e132]:
+                - link "Najam" [ref=e133] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/najam
+                - list [ref=e134]:
+                  - listitem [ref=e135]:
+                    - link " Stanovi" [ref=e136] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/najam/stanovi
+                    - list [ref=e137]:
+                      - listitem [ref=e138]:
+                        - link "Stanovi za studente" [ref=e139] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/najam/stanovi/stanovi-za-studente
+                      - listitem [ref=e140]:
+                        - link "Garsonijere / 1SKL" [ref=e141] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/najam/stanovi/garsonijere-1skl
+                      - listitem [ref=e142]:
+                        - link "1S+DB / 2SKL" [ref=e143] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/najam/stanovi/1sdb-2skl
+                      - listitem [ref=e144]:
+                        - link "2S+DB / 3SKL" [ref=e145] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/najam/stanovi/2sdb-3skl
+                      - listitem [ref=e146]:
+                        - link "3S+DB i veći" [ref=e147] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/najam/stanovi/3sdb-i-veci
+                  - listitem [ref=e148]:
+                    - link "Apartmani" [ref=e149] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/najam/apartmani
+                  - listitem [ref=e150]:
+                    - link "Kuće" [ref=e151] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/najam/kuce
+                  - listitem [ref=e152]:
+                    - link "Poslovni prostori" [ref=e153] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/najam/poslovni-prostori
+                  - listitem [ref=e154]:
+                    - link "Zemljišta" [ref=e155] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/najam/zemljista
+                  - listitem [ref=e156]:
+                    - link "Garaže" [ref=e157] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/najam/garaze
+                  - listitem [ref=e158]:
+                    - link "IZNAJMLJUJETE NEKRETNINU?" [ref=e159] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/najam/prodajte-nekretninu-brzo-i-efikasno2
+              - listitem [ref=e160]:
+                - link "Projekti" [ref=e161] [cursor=pointer]:
+                  - /url: "#"
+                - list [ref=e162]:
+                  - listitem [ref=e163]:
+                    - link "Projekt Umag Dom" [ref=e164] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/projekti/projekt-umag-dom
+                  - listitem [ref=e165]:
+                    - link "Rio Kantrida - Zgrada B1" [ref=e166] [cursor=pointer]:
+                      - /url: /zgrada/projekt-rio-kantrida-zgrada-b1
+                  - listitem [ref=e167]:
+                    - link "Rio Kantrida - Zgrada B2" [ref=e168] [cursor=pointer]:
+                      - /url: /zgrada/projekt-rio-kantrida-zgrada-b2
+                  - listitem [ref=e169]:
+                    - link "Projekt Velika Gorica" [ref=e170] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/zgrada/projekt-velika-gorica
+                  - listitem [ref=e171]:
+                    - link "Novogradnja Kvatrić" [ref=e172] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/zgrada/novogradnja-kvatric
+                  - listitem [ref=e173]:
+                    - link "Zagreb, Gornja Dubrava" [ref=e174] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/zgrada/projekt-zagreb-gornja-dubrava
+                  - listitem [ref=e175]:
+                    - link "Projekt Srdoči" [ref=e176] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/listings/results?id_listing=99799;99755
+                  - listitem [ref=e177]:
+                    - link "Projekt Rešetari" [ref=e178] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/projekti/projekt-resetari
+                  - listitem [ref=e179]:
+                    - link "Premium Living" [ref=e180] [cursor=pointer]:
+                      - /url: /listings/results?keywords=premium%20living%20rijeka
+                  - listitem [ref=e181]:
+                    - link "Projekt Jahorina" [ref=e182] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/projekti/projekt-jahorina
+                  - listitem [ref=e183]:
+                    - link "ZAGORJE - Sveti Križ Začretje" [ref=e184] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/zgrada/zagorje-sveti-kriz-zacretje
+                  - listitem [ref=e185]:
+                    - link "Novogradnja Makarska" [ref=e186] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/projekti/novogradnja-makarska
+                  - listitem [ref=e187]:
+                    - link "Novogradnja Split - Dugopolje" [ref=e188] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/zgrada/novogradnja-dugoplje
+                  - listitem [ref=e189]:
+                    - link "Črnomerec-Mandalićina" [ref=e190] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/zgrada/crnomerec-mandalicina-nova-rezidencija-od-30-do-107-m2
+              - listitem [ref=e191]:
+                - link "Dogma plus" [ref=e192] [cursor=pointer]:
+                  - /url: "#"
+                - list [ref=e193]:
+                  - listitem [ref=e194]:
+                    - link "Dogma Istra" [ref=e195] [cursor=pointer]:
+                      - /url: http://dogma-istra.com/
+                  - listitem [ref=e196]:
+                    - link "Dogma Zagreb" [ref=e197] [cursor=pointer]:
+                      - /url: https://dogma-zagreb.com/
+                  - listitem [ref=e198]:
+                    - link "Dogma Krk" [ref=e199] [cursor=pointer]:
+                      - /url: http://dogma-krk.com
+                  - listitem [ref=e200]:
+                    - link "Dogma Opatija" [ref=e201] [cursor=pointer]:
+                      - /url: http://dogma-opatija.com/
+                  - listitem [ref=e202]:
+                    - link "Dogma Crikvenica" [ref=e203] [cursor=pointer]:
+                      - /url: https://dogma-crikvenica.com/
+                  - listitem [ref=e204]:
+                    - link "Dogma Dalmacija" [ref=e205] [cursor=pointer]:
+                      - /url: https://dogma-dalmacija.com/
+                  - listitem [ref=e206]:
+                    - link "Dogma Varaždin" [ref=e207] [cursor=pointer]:
+                      - /url: https://dogma-varazdin.com/
+                  - listitem [ref=e208]:
+                    - link "Dogma exclusive" [ref=e209] [cursor=pointer]:
+                      - /url: http://www.dogma-exclusive.com/
+                  - listitem [ref=e210]:
+                    - link "Dogma Slovenija" [ref=e211] [cursor=pointer]:
+                      - /url: https://dogma-nepremicnine.si/
+                  - listitem [ref=e212]:
+                    - link "Dogma Beograd" [ref=e213] [cursor=pointer]:
+                      - /url: http://dogma-beograd.com
+              - listitem [ref=e214]:
+                - link "Dogma Dubai" [ref=e215] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/dogma-dubai
+                - list [ref=e216]:
+                  - listitem [ref=e217]:
+                    - link "Dogma Dubai Roadshow" [ref=e218] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/dogma-dubai/dogma-dubai-roadshow
+                  - listitem [ref=e219]:
+                    - 'link "Prezentacija: Dubai - Sigurno ulaganje u budućnost" [ref=e220] [cursor=pointer]':
+                      - /url: https://dogma-nekretnine.com/dogma-dubai/prezentacija-dubai-sigurno-ulaganje-u-buducnost
+              - listitem [ref=e221]:
+                - link "Montažne kuće" [ref=e222] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/niskoenergetske-montazne-kuce
+              - listitem [ref=e223]:
+                - link "O nama" [ref=e224] [cursor=pointer]:
+                  - /url: "#"
+                - list [ref=e225]:
+                  - listitem [ref=e226]:
+                    - link "O agenciji" [ref=e227] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/o-agenciji
+                  - listitem [ref=e228]:
+                    - link "Misija i vizija" [ref=e229] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/misija-i-vizija
+                  - listitem [ref=e230]:
+                    - link "Dogma tim" [ref=e231] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/dogma-tim
+                  - listitem [ref=e232]:
+                    - link "Dogma blog" [ref=e233] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/dogma-blog
+                  - listitem [ref=e234]:
+                    - link "Društveno odgovorno poslovanje" [ref=e235] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/drustveno-odgovorno-poslovanje
+                  - listitem [ref=e236]:
+                    - link " Izgradite svoju karijeru s Dogma nekretninama" [ref=e237] [cursor=pointer]:
+                      - /url: "#"
+                    - list [ref=e238]:
+                      - listitem [ref=e239]:
+                        - link "Riješi kviz!" [ref=e240] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/o-nama/karijera-u-dogmi/zelis-promijeniti-karijeru
+                      - listitem [ref=e241]:
+                        - link "Tražimo agente" [ref=e242] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/o-nama/karijera-u-dogmi/trazimo-agente
+                      - listitem [ref=e243]:
+                        - link "Zapošljavamo" [ref=e244] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/o-nama/karijera-u-dogmi/zaposljavamo
+                  - listitem [ref=e245]:
+                    - link " Dodatne usluge" [ref=e246] [cursor=pointer]:
+                      - /url: "#"
+                    - list [ref=e247]:
+                      - listitem [ref=e248]:
+                        - link "Krediti" [ref=e249] [cursor=pointer]:
+                          - /url: https://dogma-kapital.com/
+                      - listitem [ref=e250]:
+                        - link "Energetski certifikati" [ref=e251] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/o-nama/usluge/energetski-certifikati
+                      - listitem [ref=e252]:
+                        - link "Upravljanje zgradama" [ref=e253] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/o-nama/usluge/upravljanje-zgradama
+                      - listitem [ref=e254]:
+                        - link "Pravna podrška" [ref=e255] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/o-nama/usluge/pravna-podrska
+                  - listitem [ref=e256]:
+                    - link "Besplatna tržišna procjena" [ref=e257] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/besplatna-trzisna-procjena
+                  - listitem [ref=e258]:
+                    - link "PRODAJTE NEKRETNINU BRZO I EFIKASNO!" [ref=e259] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/prodajte-nekretninu-brzo-i-efikasno
+                  - listitem [ref=e260]:
+                    - link "Dogma Forum" [ref=e261] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/dogma-forum
+                  - listitem [ref=e262]:
+                    - link "Kontakt" [ref=e263] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/kontakt
+                  - listitem [ref=e264]:
+                    - link " Časopisi" [ref=e265] [cursor=pointer]:
+                      - /url: "#"
+                    - list [ref=e266]:
+                      - listitem [ref=e267]:
+                        - link "DREAM (Dogma Real Estate Agency Magazine)" [ref=e268] [cursor=pointer]:
+                          - /url: https://dogma-nekretnine.com/o-nama/casopisi/dream-dogma-real-estate-agency-magazine
+                  - listitem [ref=e269]:
+                    - link "Novosti" [ref=e270] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/novosti
+                  - listitem [ref=e271]:
+                    - link "Opći uvjeti poslovanja" [ref=e272] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/opci-uvjeti-poslovanja
+                  - listitem [ref=e273]:
+                    - link "Zaštita osobnih podataka" [ref=e274] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/zastita-osobnih-podataka
+                  - listitem [ref=e275]:
+                    - link "Pravila nagradnog natječaja" [ref=e276] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/o-nama/pravila-nagradnog-natjecaja
+          - list [ref=e279]:
+            - listitem [ref=e280]:
+              - link " Prijava" [ref=e281] [cursor=pointer]:
+                - /url: https://dogma-nekretnine.com/login
+            - listitem [ref=e282]:
+              - link "Registracija" [ref=e283] [cursor=pointer]:
+                - /url: https://dogma-nekretnine.com/login
+          - text: 
+          - link "" [ref=e285] [cursor=pointer]:
+            - /url: /listings/results?lightbox=1
+        - generic [ref=e286]:
+          - link "Navigacija" [ref=e288] [cursor=pointer]:
+            - /url: "#"
+          - navigation "Glavna navigacija" [ref=e292]:
+            - list [ref=e293]:
+              - listitem [ref=e294]:
+                - link "Hrvatski" [ref=e295] [cursor=pointer]:
+                  - /url: "#"
+                  - text: Hrvatski
+              - listitem [ref=e298]:
+                - link "Naslovnica" [ref=e299] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/
+              - listitem [ref=e300]:
+                - link "Prodaja" [ref=e301] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/prodaja
+              - listitem [ref=e302]:
+                - link "Najam" [ref=e303] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/najam
+              - listitem [ref=e304]:
+                - link "Projekti" [ref=e305] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e306]:
+                - link "Dogma plus" [ref=e307] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e308]:
+                - link "Dogma Dubai" [ref=e309] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/dogma-dubai
+              - listitem [ref=e310]:
+                - link "Montažne kuće" [ref=e311] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/niskoenergetske-montazne-kuce
+              - listitem [ref=e312]:
+                - link "O nama" [ref=e313] [cursor=pointer]:
+                  - /url: "#"
+    - list [ref=e317]:
+      - text: "Nalazite se ovdje:"
+      - listitem [ref=e318]:
+        - link "Početna" [ref=e319] [cursor=pointer]:
+          - /url: https://dogma-nekretnine.com/
+      - listitem [ref=e320]:
+        - text: 
+        - link "Prodaja" [ref=e321] [cursor=pointer]:
+          - /url: https://dogma-nekretnine.com/prodaja
+      - listitem [ref=e322]:
+        - text: 
+        - link "Stanovi" [ref=e323] [cursor=pointer]:
+          - /url: https://dogma-nekretnine.com/prodaja/stanovi
+      - listitem [ref=e324]:
+        - text: 
+        - link "Svi stanovi" [ref=e325] [cursor=pointer]:
+          - /url: https://dogma-nekretnine.com/prodaja/stanovi/svi-stanovi
+    - generic [ref=e330]:
+      - generic [ref=e335]:
+        - heading "Pretraživanje" [level=2] [ref=e337]
+        - search [ref=e339]:
+          - generic [ref=e340]:
+            - generic [ref=e341]:
+              - generic [ref=e342]:
+                - generic [ref=e343]: "Transakcija:"
+                - list [ref=e344]:
+                  - listitem [ref=e345]:
+                    - text: 
+                    - textbox "Transakcija" [ref=e346]: Za prodaju
+              - generic [ref=e347]:
+                - generic [ref=e348]: "Vrsta nekretnine:"
+                - list [ref=e349]:
+                  - listitem [ref=e350]:
+                    - text: 
+                    - textbox "Vrsta nekretnine" [ref=e351]: Stan
+              - generic [ref=e352]:
+                - generic [ref=e353]: "Lokacija:"
+                - 'textbox "Lokacija: Lokacija:" [ref=e354]':
+                  - /placeholder: Lokacija
+                - list:
+                  - listitem
+              - generic [ref=e355]:
+                - generic [ref=e356]: "Cijena:"
+                - generic [ref=e357]:
+                  - 'textbox "Cijena: Cijena:" [ref=e359]':
+                    - /placeholder: od €
+                  - textbox "do €" [ref=e361]
+              - generic [ref=e362]:
+                - generic [ref=e363]: "Površina:"
+                - generic [ref=e364]:
+                  - 'textbox "Površina: Površina:" [ref=e366]':
+                    - /placeholder: od m²
+                  - textbox "do m²" [ref=e368]
+              - generic [ref=e369]:
+                - generic [ref=e370]: "ID Kod:"
+                - 'textbox "ID Kod: ID Kod:" [ref=e371]':
+                  - /placeholder: ID Kod
+            - button " Pretraživanje" [ref=e373] [cursor=pointer]
+      - generic [ref=e375]:
+        - generic [ref=e376]:
+          - heading "Svi stanovi (5.792)" [level=1] [ref=e377]
+          - generic [ref=e378]:
+            - generic [ref=e381]:
+              - text: 
+              - list [ref=e384]:
+                - listitem [ref=e385]:
+                  - text: 
+                  - textbox "Posloži prema" [ref=e386]
+            - generic [ref=e387]:  
+            - generic [ref=e390]:
+              - text: "Stranice:"
+              - generic [ref=e391]: "1"
+              - link "2" [ref=e392] [cursor=pointer]:
+                - /url: https://dogma-nekretnine.com/prodaja/stanovi/svi-stanovi?page=1
+              - link "3" [ref=e393] [cursor=pointer]:
+                - /url: https://dogma-nekretnine.com/prodaja/stanovi/svi-stanovi?page=2
+              - link "4" [ref=e394] [cursor=pointer]:
+                - /url: https://dogma-nekretnine.com/prodaja/stanovi/svi-stanovi?page=3
+              - link "5" [ref=e395] [cursor=pointer]:
+                - /url: https://dogma-nekretnine.com/prodaja/stanovi/svi-stanovi?page=4
+              - link "..." [ref=e396] [cursor=pointer]:
+                - /url: https://dogma-nekretnine.com/prodaja/stanovi/svi-stanovi?page=5
+              - link "242" [ref=e397] [cursor=pointer]:
+                - /url: https://dogma-nekretnine.com/prodaja/stanovi/svi-stanovi?page=241
+              - link "Sljedeća" [ref=e398] [cursor=pointer]:
+                - /url: https://dogma-nekretnine.com/prodaja/stanovi/svi-stanovi?page=1
+        - generic [ref=e399]:
+          - generic [ref=e401]:
+            - generic [ref=e403]:
+              - generic [ref=e404]:
+                - generic [ref=e408]: Novo u ponudi
+                - link "Stan 40,82 m2 300 m od mora" [ref=e409] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/stan-4082-m2-300-m-od-mora
+                  - img "Stan 40,82 m2 300 m od mora" [ref=e411]
+              - generic [ref=e412]:
+                - generic [ref=e414]:
+                  - generic [ref=e415]:
+                    - link "Stan Stoja" [ref=e416] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/stan-4082-m2-300-m-od-mora
+                    - generic [ref=e417]:
+                      - term [ref=e418]: ID Kod
+                      - definition [ref=e419]: IS1521082
+                  - strong [ref=e424]: 152.500€
+                - generic [ref=e425]:
+                  - generic [ref=e426]: Stan 40,82 m2 300 m od mora
+                  - generic [ref=e427]:
+                    - generic [ref=e428]:
+                      - term [ref=e429]: "Lokacija:"
+                      - definition [ref=e430]: Stoja - Pula
+                    - text: ": :"
+                    - generic [ref=e431]:
+                      - term [ref=e432]: "Vrsta nekretnine:"
+                      - definition [ref=e433]: Stan
+                    - generic [ref=e434]:
+                      - term [ref=e435]: "Površina:"
+                      - definition [ref=e436]:
+                        - text: 40,82 m
+                        - superscript [ref=e437]: "2"
+                    - text: ": : : :"
+                    - generic [ref=e438]:
+                      - term [ref=e439]: "Transakcija:"
+                      - definition [ref=e440]: Za prodaju
+                - generic [ref=e442]:
+                  - list [ref=e445]:
+                    - listitem [ref=e446]:
+                      - link "" [ref=e447] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e449]:
+                    - listitem [ref=e450]:
+                      - link "Lea Išić" [ref=e451] [cursor=pointer]:
+                        - /url: "#"
+                        - img "Lea Išić" [ref=e453]
+            - generic [ref=e455]:
+              - generic [ref=e456]:
+                - generic [ref=e460]: Novo u ponudi
+                - link "Dvosban stan s krovnom terasom u novogradnji! Okrug Gornji o.Čiovo" [ref=e461] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/dvosban-stan-s-krovnom-terasom-u-novogradnji-okrug-gornji-ociovo1
+                  - img "Dvosban stan s krovnom terasom u novogradnji! Okrug Gornji o.Čiovo" [ref=e463]
+              - generic [ref=e464]:
+                - generic [ref=e466]:
+                  - generic [ref=e467]:
+                    - link "Stan Okrug Gornji" [ref=e468] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/dvosban-stan-s-krovnom-terasom-u-novogradnji-okrug-gornji-ociovo1
+                    - generic [ref=e469]:
+                      - term [ref=e470]: ID Kod
+                      - definition [ref=e471]: ST5455
+                  - strong [ref=e476]: 363.999€
+                - generic [ref=e477]:
+                  - generic [ref=e478]: Dvosban stan s krovnom terasom u novogradnji! Okrug Gornji o.Čiovo
+                  - generic [ref=e479]:
+                    - generic [ref=e480]:
+                      - term [ref=e481]: "Lokacija:"
+                      - definition [ref=e482]: Okrug Gornji - Okrug
+                    - text: ": :"
+                    - generic [ref=e483]:
+                      - term [ref=e484]: "Vrsta nekretnine:"
+                      - definition [ref=e485]: Stan
+                    - generic [ref=e486]:
+                      - term [ref=e487]: "Površina:"
+                      - definition [ref=e488]:
+                        - text: 82,16 m
+                        - superscript [ref=e489]: "2"
+                    - text: ": : : :"
+                    - generic [ref=e490]:
+                      - term [ref=e491]: "Transakcija:"
+                      - definition [ref=e492]: Za prodaju
+                - generic [ref=e494]:
+                  - list [ref=e497]:
+                    - listitem [ref=e498]:
+                      - link "" [ref=e499] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e501]:
+                    - listitem [ref=e502]:
+                      - link "Dragana Colić" [ref=e503] [cursor=pointer]:
+                        - /url: "#"
+                        - img "Dragana Colić" [ref=e505]
+            - generic [ref=e507]:
+              - generic [ref=e508]:
+                - generic [ref=e512]: Novo u ponudi
+                - link "Dvosban stan s krovnom terasom u novogradnji! Okrug Gornji o.Čiovo" [ref=e513] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/dvosban-stan-s-krovnom-terasom-u-novogradnji-okrug-gornji-ociovo
+                  - img "Dvosban stan s krovnom terasom u novogradnji! Okrug Gornji o.Čiovo" [ref=e515]
+              - generic [ref=e516]:
+                - generic [ref=e518]:
+                  - generic [ref=e519]:
+                    - link "Stan Okrug Gornji" [ref=e520] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/dvosban-stan-s-krovnom-terasom-u-novogradnji-okrug-gornji-ociovo
+                    - generic [ref=e521]:
+                      - term [ref=e522]: ID Kod
+                      - definition [ref=e523]: ST5454
+                  - strong [ref=e528]: 363.999€
+                - generic [ref=e529]:
+                  - generic [ref=e530]: Dvosban stan s krovnom terasom u novogradnji! Okrug Gornji o.Čiovo
+                  - generic [ref=e531]:
+                    - generic [ref=e532]:
+                      - term [ref=e533]: "Lokacija:"
+                      - definition [ref=e534]: Okrug Gornji - Okrug
+                    - text: ": :"
+                    - generic [ref=e535]:
+                      - term [ref=e536]: "Vrsta nekretnine:"
+                      - definition [ref=e537]: Stan
+                    - generic [ref=e538]:
+                      - term [ref=e539]: "Površina:"
+                      - definition [ref=e540]:
+                        - text: 72,39 m
+                        - superscript [ref=e541]: "2"
+                    - text: ": : : :"
+                    - generic [ref=e542]:
+                      - term [ref=e543]: "Transakcija:"
+                      - definition [ref=e544]: Za prodaju
+                - generic [ref=e546]:
+                  - list [ref=e549]:
+                    - listitem [ref=e550]:
+                      - link "" [ref=e551] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e553]:
+                    - listitem [ref=e554]:
+                      - link "Dragana Colić" [ref=e555] [cursor=pointer]:
+                        - /url: "#"
+                        - img "Dragana Colić" [ref=e557]
+            - generic [ref=e559]:
+              - generic [ref=e560]:
+                - generic [ref=e564]: Novo u ponudi
+                - link "Dvosoban stan na prvom katu u novogradnji! Okrug Gornji o. Čiovo" [ref=e565] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/dvosoban-stan-na-prvom-katu-u-novogradnji-okrug-gornji-o-ciovo
+                  - img "Dvosoban stan na prvom katu u novogradnji! Okrug Gornji o. Čiovo" [ref=e567]
+              - generic [ref=e568]:
+                - generic [ref=e570]:
+                  - generic [ref=e571]:
+                    - link "Stan Okrug Gornji" [ref=e572] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/dvosoban-stan-na-prvom-katu-u-novogradnji-okrug-gornji-o-ciovo
+                    - generic [ref=e573]:
+                      - term [ref=e574]: ID Kod
+                      - definition [ref=e575]: ST5453
+                  - strong [ref=e580]: 290.999€
+                - generic [ref=e581]:
+                  - generic [ref=e582]: Dvosoban stan na prvom katu u novogradnji! Okrug Gornji o. Čiovo
+                  - generic [ref=e583]:
+                    - generic [ref=e584]:
+                      - term [ref=e585]: "Lokacija:"
+                      - definition [ref=e586]: Okrug Gornji - Okrug
+                    - text: ": :"
+                    - generic [ref=e587]:
+                      - term [ref=e588]: "Vrsta nekretnine:"
+                      - definition [ref=e589]: Stan
+                    - generic [ref=e590]:
+                      - term [ref=e591]: "Površina:"
+                      - definition [ref=e592]:
+                        - text: 65,77 m
+                        - superscript [ref=e593]: "2"
+                    - text: ": : : :"
+                    - generic [ref=e594]:
+                      - term [ref=e595]: "Transakcija:"
+                      - definition [ref=e596]: Za prodaju
+                - generic [ref=e598]:
+                  - list [ref=e601]:
+                    - listitem [ref=e602]:
+                      - link "" [ref=e603] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e605]:
+                    - listitem [ref=e606]:
+                      - link "Dragana Colić" [ref=e607] [cursor=pointer]:
+                        - /url: "#"
+                        - img "Dragana Colić" [ref=e609]
+            - generic [ref=e611]:
+              - generic [ref=e612]:
+                - generic [ref=e616]: Novo u ponudi
+                - link "Dvosban stan na prvom katu novogradnje! Okrug Gornjii o. Čiovo" [ref=e617] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/dvosban-stan-na-prvom-katu-novogradnje-okrug-gornjii-o-ciovo
+                  - img "Dvosban stan na prvom katu novogradnje! Okrug Gornjii o. Čiovo" [ref=e619]
+              - generic [ref=e620]:
+                - generic [ref=e622]:
+                  - generic [ref=e623]:
+                    - link "Stan Okrug Gornji" [ref=e624] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/dvosban-stan-na-prvom-katu-novogradnje-okrug-gornjii-o-ciovo
+                    - generic [ref=e625]:
+                      - term [ref=e626]: ID Kod
+                      - definition [ref=e627]: ST5452
+                  - strong [ref=e632]: 269.999€
+                - generic [ref=e633]:
+                  - generic [ref=e634]: Dvosban stan na prvom katu novogradnje! Okrug Gornjii o. Čiovo
+                  - generic [ref=e635]:
+                    - generic [ref=e636]:
+                      - term [ref=e637]: "Lokacija:"
+                      - definition [ref=e638]: Okrug Gornji - Okrug
+                    - text: ": :"
+                    - generic [ref=e639]:
+                      - term [ref=e640]: "Vrsta nekretnine:"
+                      - definition [ref=e641]: Stan
+                    - generic [ref=e642]:
+                      - term [ref=e643]: "Površina:"
+                      - definition [ref=e644]:
+                        - text: 57,84 m
+                        - superscript [ref=e645]: "2"
+                    - text: ": : : :"
+                    - generic [ref=e646]:
+                      - term [ref=e647]: "Transakcija:"
+                      - definition [ref=e648]: Za prodaju
+                - generic [ref=e650]:
+                  - list [ref=e653]:
+                    - listitem [ref=e654]:
+                      - link "" [ref=e655] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e657]:
+                    - listitem [ref=e658]:
+                      - link "Dragana Colić" [ref=e659] [cursor=pointer]:
+                        - /url: "#"
+                        - img "Dragana Colić" [ref=e661]
+            - generic [ref=e663]:
+              - generic [ref=e664]:
+                - generic [ref=e668]: Novo u ponudi
+                - link "Dvosban stan s velikim vrtom u novogradnji! Okrug Gornji o. Čiovo" [ref=e669] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/dvosban-stan-s-velikim-vrtom-u-novogradnji-okrug-gornji-o-ciovo
+                  - img "Dvosban stan s velikim vrtom u novogradnji! Okrug Gornji o. Čiovo" [ref=e671]
+              - generic [ref=e672]:
+                - generic [ref=e674]:
+                  - generic [ref=e675]:
+                    - link "Stan Okrug Gornji" [ref=e676] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/dvosban-stan-s-velikim-vrtom-u-novogradnji-okrug-gornji-o-ciovo
+                    - generic [ref=e677]:
+                      - term [ref=e678]: ID Kod
+                      - definition [ref=e679]: ST5451
+                  - strong [ref=e684]: 352.999€
+                - generic [ref=e685]:
+                  - generic [ref=e686]: Dvosban stan s velikim vrtom u novogradnji! Okrug Gornji o. Čiovo
+                  - generic [ref=e687]:
+                    - generic [ref=e688]:
+                      - term [ref=e689]: "Lokacija:"
+                      - definition [ref=e690]: Okrug Gornji - Okrug
+                    - text: ": :"
+                    - generic [ref=e691]:
+                      - term [ref=e692]: "Vrsta nekretnine:"
+                      - definition [ref=e693]: Stan
+                    - generic [ref=e694]:
+                      - term [ref=e695]: "Površina:"
+                      - definition [ref=e696]:
+                        - text: 84,89 m
+                        - superscript [ref=e697]: "2"
+                    - text: ": : : :"
+                    - generic [ref=e698]:
+                      - term [ref=e699]: "Transakcija:"
+                      - definition [ref=e700]: Za prodaju
+                - generic [ref=e702]:
+                  - list [ref=e705]:
+                    - listitem [ref=e706]:
+                      - link "" [ref=e707] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e709]:
+                    - listitem [ref=e710]:
+                      - link "Dragana Colić" [ref=e711] [cursor=pointer]:
+                        - /url: "#"
+                        - img "Dragana Colić" [ref=e713]
+            - generic [ref=e715]:
+              - generic [ref=e716]:
+                - generic [ref=e720]: Novo u ponudi
+                - link "Dosoban stan s vrtom u novogradnji! Okrug Gornji o. Čiovo" [ref=e721] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/dosoban-stan-s-vrtom-u-novogradnji-okrug-gornji-o-ciovo
+                  - img "Dosoban stan s vrtom u novogradnji! Okrug Gornji o. Čiovo" [ref=e723]
+              - generic [ref=e724]:
+                - generic [ref=e726]:
+                  - generic [ref=e727]:
+                    - link "Stan Okrug Gornji" [ref=e728] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/dosoban-stan-s-vrtom-u-novogradnji-okrug-gornji-o-ciovo
+                    - generic [ref=e729]:
+                      - term [ref=e730]: ID Kod
+                      - definition [ref=e731]: ST5450
+                  - strong [ref=e736]: 269.999€
+                - generic [ref=e737]:
+                  - generic [ref=e738]: Dosoban stan s vrtom u novogradnji! Okrug Gornji o. Čiovo
+                  - generic [ref=e739]:
+                    - generic [ref=e740]:
+                      - term [ref=e741]: "Lokacija:"
+                      - definition [ref=e742]: Okrug Gornji - Okrug
+                    - text: ": :"
+                    - generic [ref=e743]:
+                      - term [ref=e744]: "Vrsta nekretnine:"
+                      - definition [ref=e745]: Stan
+                    - generic [ref=e746]:
+                      - term [ref=e747]: "Površina:"
+                      - definition [ref=e748]:
+                        - text: 63,83 m
+                        - superscript [ref=e749]: "2"
+                    - text: ": : : : :"
+                    - generic [ref=e750]:
+                      - term [ref=e751]: "Transakcija:"
+                      - definition [ref=e752]: Za prodaju
+                - generic [ref=e754]:
+                  - list [ref=e757]:
+                    - listitem [ref=e758]:
+                      - link "" [ref=e759] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e761]:
+                    - listitem [ref=e762]:
+                      - link "Dragana Colić" [ref=e763] [cursor=pointer]:
+                        - /url: "#"
+                        - img "Dragana Colić" [ref=e765]
+            - generic [ref=e767]:
+              - generic [ref=e768]:
+                - generic [ref=e772]: Novo u ponudi
+                - link "RENOVIRAN STAN U KANFANARU" [ref=e773] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/renoviran-stan-u-knfanaru
+                  - img "RENOVIRAN STAN U KANFANARU" [ref=e775]
+              - generic [ref=e776]:
+                - generic [ref=e778]:
+                  - generic [ref=e779]:
+                    - link "Stan Kanfanar" [ref=e780] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/renoviran-stan-u-knfanaru
+                    - generic [ref=e781]:
+                      - term [ref=e782]: ID Kod
+                      - definition [ref=e783]: IS1521081
+                  - strong [ref=e788]: 187.000€
+                - generic [ref=e789]:
+                  - generic [ref=e790]: RENOVIRAN STAN U KANFANARU
+                  - generic [ref=e791]:
+                    - generic [ref=e792]:
+                      - term [ref=e793]: "Lokacija:"
+                      - definition [ref=e794]: Kanfanar
+                    - text: ": :"
+                    - generic [ref=e795]:
+                      - term [ref=e796]: "Vrsta nekretnine:"
+                      - definition [ref=e797]: Stan
+                    - generic [ref=e798]:
+                      - term [ref=e799]: "Površina:"
+                      - definition [ref=e800]:
+                        - text: 70 m
+                        - superscript [ref=e801]: "2"
+                    - text: ": : : : :"
+                    - generic [ref=e802]:
+                      - term [ref=e803]: "Transakcija:"
+                      - definition [ref=e804]: Za prodaju
+                - generic [ref=e806]:
+                  - list [ref=e809]:
+                    - listitem [ref=e810]:
+                      - link "" [ref=e811] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e813]:
+                    - listitem [ref=e814]:
+                      - link "Mikela Jurcan" [ref=e815] [cursor=pointer]:
+                        - /url: "#"
+                        - img "Mikela Jurcan" [ref=e817]
+            - generic [ref=e819]:
+              - generic [ref=e820]:
+                - generic [ref=e824]: Novo u ponudi
+                - link "Dvosoban stan na Savici" [ref=e825] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/dvosoban-stan-na-savici
+                  - img "Dvosoban stan na Savici" [ref=e827]
+              - generic [ref=e828]:
+                - generic [ref=e830]:
+                  - generic [ref=e831]:
+                    - link "Stan Savica" [ref=e832] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/dvosoban-stan-na-savici
+                    - generic [ref=e833]:
+                      - term [ref=e834]: ID Kod
+                      - definition [ref=e835]: ZG887068
+                  - strong [ref=e840]: 200.000€
+                - generic [ref=e841]:
+                  - generic [ref=e842]: Dvosoban stan na Savici
+                  - generic [ref=e843]:
+                    - generic [ref=e844]:
+                      - term [ref=e845]: "Lokacija:"
+                      - definition [ref=e846]: Savica - Trnje
+                    - text: ": :"
+                    - generic [ref=e847]:
+                      - term [ref=e848]: "Vrsta nekretnine:"
+                      - definition [ref=e849]: Stan
+                    - generic [ref=e850]:
+                      - term [ref=e851]: "Površina:"
+                      - definition [ref=e852]:
+                        - text: 47,60 m
+                        - superscript [ref=e853]: "2"
+                    - text: ": : : :"
+                    - generic [ref=e854]:
+                      - term [ref=e855]: "Transakcija:"
+                      - definition [ref=e856]: Za prodaju
+                - generic [ref=e858]:
+                  - list [ref=e861]:
+                    - listitem [ref=e862]:
+                      - link "" [ref=e863] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e865]:
+                    - listitem [ref=e866]:
+                      - link "Luka Radić" [ref=e867] [cursor=pointer]:
+                        - /url: "#"
+                        - generic:
+                          - img "Luka Radić"
+            - generic [ref=e869]:
+              - generic [ref=e870]:
+                - generic [ref=e874]: Novo u ponudi
+                - link "STAN + GARAŽA 13m2" [ref=e875] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/1-s-stan-garaza
+                  - img "STAN + GARAŽA 13m2" [ref=e877]
+              - generic [ref=e878]:
+                - generic [ref=e880]:
+                  - generic [ref=e881]:
+                    - link "Stan Zapruđe" [ref=e882] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/1-s-stan-garaza
+                    - generic [ref=e883]:
+                      - term [ref=e884]: ID Kod
+                      - definition [ref=e885]: ZG887066
+                  - strong [ref=e890]: 194.000€
+                - generic [ref=e891]:
+                  - generic [ref=e892]: STAN + GARAŽA 13m2
+                  - generic [ref=e893]:
+                    - generic [ref=e894]:
+                      - term [ref=e895]: "Lokacija:"
+                      - definition [ref=e896]: Zapruđe - Novi Zagreb - Istok
+                    - text: ": :"
+                    - generic [ref=e897]:
+                      - term [ref=e898]: "Vrsta nekretnine:"
+                      - definition [ref=e899]: Stan
+                    - generic [ref=e900]:
+                      - term [ref=e901]: "Površina:"
+                      - definition [ref=e902]:
+                        - text: 32 m
+                        - superscript [ref=e903]: "2"
+                    - text: ": : : :"
+                    - generic [ref=e904]:
+                      - term [ref=e905]: "Transakcija:"
+                      - definition [ref=e906]: Za prodaju
+                - generic [ref=e908]:
+                  - list [ref=e911]:
+                    - listitem [ref=e912]:
+                      - link "" [ref=e913] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e915]:
+                    - listitem [ref=e916]:
+                      - link "Dominik Pintarić" [ref=e917] [cursor=pointer]:
+                        - /url: "#"
+                        - generic:
+                          - img "Dominik Pintarić"
+            - generic [ref=e919]:
+              - generic [ref=e920]:
+                - generic [ref=e924]: Novo u ponudi
+                - link "Stan s dvorištem i pomoćnim zgradama" [ref=e925] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/stan-s-dvoristem-i-pomocnim-zgradama
+                  - img "Stan s dvorištem i pomoćnim zgradama" [ref=e927]
+              - generic [ref=e928]:
+                - generic [ref=e930]:
+                  - generic [ref=e931]:
+                    - link "Stan Vladislavci" [ref=e932] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/stan-s-dvoristem-i-pomocnim-zgradama
+                    - generic [ref=e933]:
+                      - term [ref=e934]: ID Kod
+                      - definition [ref=e935]: "1513718"
+                  - strong [ref=e940]: 33.000€
+                - generic [ref=e941]:
+                  - generic [ref=e942]: Stan s dvorištem i pomoćnim zgradama
+                  - generic [ref=e943]:
+                    - generic [ref=e944]:
+                      - term [ref=e945]: "Lokacija:"
+                      - definition [ref=e946]: Vladislavci
+                    - text: ": :"
+                    - generic [ref=e947]:
+                      - term [ref=e948]: "Vrsta nekretnine:"
+                      - definition [ref=e949]: Stan
+                    - generic [ref=e950]:
+                      - term [ref=e951]: "Površina:"
+                      - definition [ref=e952]:
+                        - text: 70 m
+                        - superscript [ref=e953]: "2"
+                    - text: ": : :"
+                    - generic [ref=e954]:
+                      - term [ref=e955]: "Transakcija:"
+                      - definition [ref=e956]: Za prodaju
+                - generic [ref=e958]:
+                  - list [ref=e961]:
+                    - listitem [ref=e962]:
+                      - link "" [ref=e963] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e965]:
+                    - listitem [ref=e966]:
+                      - link "Maja Rajković" [ref=e967] [cursor=pointer]:
+                        - /url: "#"
+                        - generic:
+                          - img "Maja Rajković"
+            - generic [ref=e969]:
+              - generic [ref=e970]:
+                - generic [ref=e974]: Novo u ponudi
+                - link "DVOSOBAN STAN U NOVOGRADNJI, 2. kat (B-S14)" [ref=e975] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/dvosoban-stan-u-novogradnji-2-kat-b-s14
+                  - img "DVOSOBAN STAN U NOVOGRADNJI, 2. kat (B-S14)" [ref=e977]
+              - generic [ref=e978]:
+                - generic [ref=e980]:
+                  - generic [ref=e981]:
+                    - link "Stan Duilovo" [ref=e982] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/dvosoban-stan-u-novogradnji-2-kat-b-s14
+                    - generic [ref=e983]:
+                      - term [ref=e984]: ID Kod
+                      - definition [ref=e985]: ST5442
+                  - strong [ref=e990]: 554.515€
+                - generic [ref=e991]:
+                  - generic [ref=e992]: DVOSOBAN STAN U NOVOGRADNJI, 2. kat (B-S14)
+                  - generic [ref=e993]:
+                    - generic [ref=e994]:
+                      - term [ref=e995]: "Lokacija:"
+                      - definition [ref=e996]: Duilovo - Split
+                    - text: ": :"
+                    - generic [ref=e997]:
+                      - term [ref=e998]: "Vrsta nekretnine:"
+                      - definition [ref=e999]: Stan
+                    - generic [ref=e1000]:
+                      - term [ref=e1001]: "Površina:"
+                      - definition [ref=e1002]:
+                        - text: 85,31 m
+                        - superscript [ref=e1003]: "2"
+                    - text: ": : : :"
+                    - generic [ref=e1004]:
+                      - term [ref=e1005]: "Transakcija:"
+                      - definition [ref=e1006]: Za prodaju
+                - generic [ref=e1008]:
+                  - list [ref=e1011]:
+                    - listitem [ref=e1012]:
+                      - link "" [ref=e1013] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e1015]:
+                    - listitem [ref=e1016]:
+                      - link "Ivana Fabiana Buljubašić" [ref=e1017] [cursor=pointer]:
+                        - /url: "#"
+                        - generic:
+                          - img "Ivana Fabiana Buljubašić"
+            - generic [ref=e1019]:
+              - generic [ref=e1020]:
+                - generic [ref=e1024]: Novo u ponudi
+                - link "Srednjaci, 4soban stan s terasom, 103m2" [ref=e1025] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/srednjaci-4soban-stan-s-terasom-103m2
+                  - img "Srednjaci, 4soban stan s terasom, 103m2" [ref=e1027]
+              - generic [ref=e1028]:
+                - generic [ref=e1030]:
+                  - generic [ref=e1031]:
+                    - link "Stan Srednjaci" [ref=e1032] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/srednjaci-4soban-stan-s-terasom-103m2
+                    - generic [ref=e1033]:
+                      - term [ref=e1034]: ID Kod
+                      - definition [ref=e1035]: ZG887059
+                  - strong [ref=e1040]: 359.000€
+                - generic [ref=e1041]:
+                  - generic [ref=e1042]: Srednjaci, 4soban stan s terasom, 103m2
+                  - generic [ref=e1043]:
+                    - generic [ref=e1044]:
+                      - term [ref=e1045]: "Lokacija:"
+                      - definition [ref=e1046]: Srednjaci - Trešnjevka - Jug
+                    - text: ": :"
+                    - generic [ref=e1047]:
+                      - term [ref=e1048]: "Vrsta nekretnine:"
+                      - definition [ref=e1049]: Stan
+                    - generic [ref=e1050]:
+                      - term [ref=e1051]: "Površina:"
+                      - definition [ref=e1052]:
+                        - text: 103,30 m
+                        - superscript [ref=e1053]: "2"
+                    - text: ": : : :"
+                    - generic [ref=e1054]:
+                      - term [ref=e1055]: "Transakcija:"
+                      - definition [ref=e1056]: Za prodaju
+                - generic [ref=e1058]:
+                  - list [ref=e1061]:
+                    - listitem [ref=e1062]:
+                      - link "" [ref=e1063] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e1065]:
+                    - listitem [ref=e1066]:
+                      - link "Leon Lužija Andrijašević" [ref=e1067] [cursor=pointer]:
+                        - /url: "#"
+                        - generic:
+                          - img "Leon Lužija Andrijašević"
+            - generic [ref=e1069]:
+              - generic [ref=e1070]:
+                - generic [ref=e1074]: Novo u ponudi
+                - link "Luksuzan stan u urbanoj vili s loggiom i parkingom" [ref=e1075] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/luksuzan-stan-u-urbanoj-vili-s-loggiom-i-parkingom
+                  - img "Luksuzan stan u urbanoj vili s loggiom i parkingom" [ref=e1077]
+              - generic [ref=e1078]:
+                - generic [ref=e1080]:
+                  - generic [ref=e1081]:
+                    - link "Stan Donji grad" [ref=e1082] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/luksuzan-stan-u-urbanoj-vili-s-loggiom-i-parkingom
+                    - generic [ref=e1083]:
+                      - term [ref=e1084]: ID Kod
+                      - definition [ref=e1085]: "1513717"
+                  - strong [ref=e1090]: 295.000€
+                - generic [ref=e1091]:
+                  - generic [ref=e1092]: Luksuzan stan u urbanoj vili s loggiom i parkingom
+                  - generic [ref=e1093]:
+                    - generic [ref=e1094]:
+                      - term [ref=e1095]: "Lokacija:"
+                      - definition [ref=e1096]: Donji grad - Osijek
+                    - text: ": :"
+                    - generic [ref=e1097]:
+                      - term [ref=e1098]: "Vrsta nekretnine:"
+                      - definition [ref=e1099]: Stan
+                    - generic [ref=e1100]:
+                      - term [ref=e1101]: "Površina:"
+                      - definition [ref=e1102]:
+                        - text: 116,20 m
+                        - superscript [ref=e1103]: "2"
+                    - text: ": : : :"
+                    - generic [ref=e1104]:
+                      - term [ref=e1105]: "Transakcija:"
+                      - definition [ref=e1106]: Za prodaju
+                - generic [ref=e1108]:
+                  - list [ref=e1111]:
+                    - listitem [ref=e1112]:
+                      - link "" [ref=e1113] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e1115]:
+                    - listitem [ref=e1116]:
+                      - link "Maja Rajković" [ref=e1117] [cursor=pointer]:
+                        - /url: "#"
+                        - generic:
+                          - img "Maja Rajković"
+            - generic [ref=e1119]:
+              - generic [ref=e1120]:
+                - generic [ref=e1124]: Novo u ponudi
+                - link "Luksuzan 2soban stan na drugom katu s pogledom na more" [ref=e1125] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/luksuzan-2soban-stan-na-drugom-katu-s-pogledom-na-more1
+                  - img "Luksuzan 2soban stan na drugom katu s pogledom na more" [ref=e1127]
+              - generic [ref=e1128]:
+                - generic [ref=e1130]:
+                  - generic [ref=e1131]:
+                    - link "Stan Peroj" [ref=e1132] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/luksuzan-2soban-stan-na-drugom-katu-s-pogledom-na-more1
+                    - generic [ref=e1133]:
+                      - term [ref=e1134]: ID Kod
+                      - definition [ref=e1135]: IS1521076
+                  - strong [ref=e1140]: 333.600€
+                - generic [ref=e1141]:
+                  - generic [ref=e1142]: Luksuzan 2soban stan na drugom katu s pogledom na more
+                  - generic [ref=e1143]:
+                    - generic [ref=e1144]:
+                      - term [ref=e1145]: "Lokacija:"
+                      - definition [ref=e1146]: Peroj - Vodnjan
+                    - text: ": :"
+                    - generic [ref=e1147]:
+                      - term [ref=e1148]: "Vrsta nekretnine:"
+                      - definition [ref=e1149]: Stan
+                    - generic [ref=e1150]:
+                      - term [ref=e1151]: "Površina:"
+                      - definition [ref=e1152]:
+                        - text: 83,40 m
+                        - superscript [ref=e1153]: "2"
+                    - text: ": : : :"
+                    - generic [ref=e1154]:
+                      - term [ref=e1155]: "Transakcija:"
+                      - definition [ref=e1156]: Za prodaju
+                - generic [ref=e1158]:
+                  - list [ref=e1161]:
+                    - listitem [ref=e1162]:
+                      - link "" [ref=e1163] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e1165]:
+                    - listitem [ref=e1166]:
+                      - link "Filip Crnjac" [ref=e1167] [cursor=pointer]:
+                        - /url: "#"
+                        - generic:
+                          - img "Filip Crnjac"
+            - generic [ref=e1169]:
+              - generic [ref=e1170]:
+                - generic [ref=e1174]: Novo u ponudi
+                - link "PEROJ - LUKSUZAN STAN U PRIZEMLJU S VRTOM BLIZU MORA" [ref=e1175] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/peroj-luksuzan-stan-u-prizemlju-s-vrtom-blizu-mora
+                  - img "PEROJ - LUKSUZAN STAN U PRIZEMLJU S VRTOM BLIZU MORA" [ref=e1177]
+              - generic [ref=e1178]:
+                - generic [ref=e1180]:
+                  - generic [ref=e1181]:
+                    - link "Stan Peroj" [ref=e1182] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/peroj-luksuzan-stan-u-prizemlju-s-vrtom-blizu-mora
+                    - generic [ref=e1183]:
+                      - term [ref=e1184]: ID Kod
+                      - definition [ref=e1185]: IS1521077
+                  - strong [ref=e1190]: 208.650€
+                - generic [ref=e1191]:
+                  - generic [ref=e1192]: PEROJ - LUKSUZAN STAN U PRIZEMLJU S VRTOM BLIZU MORA
+                  - generic [ref=e1193]:
+                    - generic [ref=e1194]:
+                      - term [ref=e1195]: "Lokacija:"
+                      - definition [ref=e1196]: Peroj - Vodnjan
+                    - text: ": :"
+                    - generic [ref=e1197]:
+                      - term [ref=e1198]: "Vrsta nekretnine:"
+                      - definition [ref=e1199]: Stan
+                    - generic [ref=e1200]:
+                      - term [ref=e1201]: "Površina:"
+                      - definition [ref=e1202]:
+                        - text: 64,20 m
+                        - superscript [ref=e1203]: "2"
+                    - text: ": : : : :"
+                    - generic [ref=e1204]:
+                      - term [ref=e1205]: "Transakcija:"
+                      - definition [ref=e1206]: Za prodaju
+                - generic [ref=e1208]:
+                  - list [ref=e1211]:
+                    - listitem [ref=e1212]:
+                      - link "" [ref=e1213] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e1215]:
+                    - listitem [ref=e1216]:
+                      - link "Filip Crnjac" [ref=e1217] [cursor=pointer]:
+                        - /url: "#"
+                        - generic:
+                          - img "Filip Crnjac"
+            - generic [ref=e1219]:
+              - generic [ref=e1220]:
+                - generic [ref=e1224]: Novo u ponudi
+                - link "Moderan dvosoban stan na 1. katu u u zgradu s liftom" [ref=e1225] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/moderan-dvosoban-stan-na-1-katu-u-u-zgradu-s-liftom1
+                  - img "Moderan dvosoban stan na 1. katu u u zgradu s liftom" [ref=e1227]
+              - generic [ref=e1228]:
+                - generic [ref=e1230]:
+                  - generic [ref=e1231]:
+                    - link "Stan Peroj" [ref=e1232] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/moderan-dvosoban-stan-na-1-katu-u-u-zgradu-s-liftom1
+                    - generic [ref=e1233]:
+                      - term [ref=e1234]: ID Kod
+                      - definition [ref=e1235]: IS1521074
+                  - strong [ref=e1240]: 333.600€
+                - generic [ref=e1241]:
+                  - generic [ref=e1242]: Moderan dvosoban stan na 1. katu u u zgradu s liftom
+                  - generic [ref=e1243]:
+                    - generic [ref=e1244]:
+                      - term [ref=e1245]: "Lokacija:"
+                      - definition [ref=e1246]: Peroj - Vodnjan
+                    - text: ": :"
+                    - generic [ref=e1247]:
+                      - term [ref=e1248]: "Vrsta nekretnine:"
+                      - definition [ref=e1249]: Stan
+                    - generic [ref=e1250]:
+                      - term [ref=e1251]: "Površina:"
+                      - definition [ref=e1252]:
+                        - text: 83,40 m
+                        - superscript [ref=e1253]: "2"
+                    - text: ": : : :"
+                    - generic [ref=e1254]:
+                      - term [ref=e1255]: "Transakcija:"
+                      - definition [ref=e1256]: Za prodaju
+                - generic [ref=e1258]:
+                  - list [ref=e1261]:
+                    - listitem [ref=e1262]:
+                      - link "" [ref=e1263] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e1265]:
+                    - listitem [ref=e1266]:
+                      - link "Filip Crnjac" [ref=e1267] [cursor=pointer]:
+                        - /url: "#"
+                        - generic:
+                          - img "Filip Crnjac"
+            - generic [ref=e1269]:
+              - generic [ref=e1270]:
+                - generic [ref=e1274]: Novo u ponudi
+                - link "Peroj, moderan 2soban stan na 2. katu s pogledom na more" [ref=e1275] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/peroj-moderan-2soban-stan-na-2-katu-s-pogledom-na-more1
+                  - img "Peroj, moderan 2soban stan na 2. katu s pogledom na more" [ref=e1277]
+              - generic [ref=e1278]:
+                - generic [ref=e1280]:
+                  - generic [ref=e1281]:
+                    - link "Stan Peroj" [ref=e1282] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/peroj-moderan-2soban-stan-na-2-katu-s-pogledom-na-more1
+                    - generic [ref=e1283]:
+                      - term [ref=e1284]: ID Kod
+                      - definition [ref=e1285]: IS1521075
+                  - strong [ref=e1290]: 306.800€
+                - generic [ref=e1291]:
+                  - generic [ref=e1292]: Peroj, moderan 2soban stan na 2. katu s pogledom na more
+                  - generic [ref=e1293]:
+                    - generic [ref=e1294]:
+                      - term [ref=e1295]: "Lokacija:"
+                      - definition [ref=e1296]: Peroj - Vodnjan
+                    - text: ": :"
+                    - generic [ref=e1297]:
+                      - term [ref=e1298]: "Vrsta nekretnine:"
+                      - definition [ref=e1299]: Stan
+                    - generic [ref=e1300]:
+                      - term [ref=e1301]: "Površina:"
+                      - definition [ref=e1302]:
+                        - text: 76,70 m
+                        - superscript [ref=e1303]: "2"
+                    - text: ": : : :"
+                    - generic [ref=e1304]:
+                      - term [ref=e1305]: "Transakcija:"
+                      - definition [ref=e1306]: Za prodaju
+                - generic [ref=e1308]:
+                  - list [ref=e1311]:
+                    - listitem [ref=e1312]:
+                      - link "" [ref=e1313] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e1315]:
+                    - listitem [ref=e1316]:
+                      - link "Filip Crnjac" [ref=e1317] [cursor=pointer]:
+                        - /url: "#"
+                        - generic:
+                          - img "Filip Crnjac"
+            - generic [ref=e1319]:
+              - generic [ref=e1320]:
+                - generic [ref=e1324]: Novo u ponudi
+                - link "Prekrasan stan u prizemlju s dvorištem - Peroj" [ref=e1325] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/prekrasan-stan-u-prizemlju-s-dvoristem-peroj1
+                  - img "Prekrasan stan u prizemlju s dvorištem - Peroj" [ref=e1327]
+              - generic [ref=e1328]:
+                - generic [ref=e1330]:
+                  - generic [ref=e1331]:
+                    - link "Stan Peroj" [ref=e1332] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/prekrasan-stan-u-prizemlju-s-dvoristem-peroj1
+                    - generic [ref=e1333]:
+                      - term [ref=e1334]: ID Kod
+                      - definition [ref=e1335]: IS1521072
+                  - strong [ref=e1340]: 278.800€
+                - generic [ref=e1341]:
+                  - generic [ref=e1342]: Prekrasan stan u prizemlju s dvorištem - Peroj
+                  - generic [ref=e1343]:
+                    - generic [ref=e1344]:
+                      - term [ref=e1345]: "Lokacija:"
+                      - definition [ref=e1346]: Peroj - Vodnjan
+                    - text: ": :"
+                    - generic [ref=e1347]:
+                      - term [ref=e1348]: "Vrsta nekretnine:"
+                      - definition [ref=e1349]: Stan
+                    - generic [ref=e1350]:
+                      - term [ref=e1351]: "Površina:"
+                      - definition [ref=e1352]:
+                        - text: 69,70 m
+                        - superscript [ref=e1353]: "2"
+                    - text: ": : : : :"
+                    - generic [ref=e1354]:
+                      - term [ref=e1355]: "Transakcija:"
+                      - definition [ref=e1356]: Za prodaju
+                - generic [ref=e1358]:
+                  - list [ref=e1361]:
+                    - listitem [ref=e1362]:
+                      - link "" [ref=e1363] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e1365]:
+                    - listitem [ref=e1366]:
+                      - link "Filip Crnjac" [ref=e1367] [cursor=pointer]:
+                        - /url: "#"
+                        - generic:
+                          - img "Filip Crnjac"
+            - generic [ref=e1369]:
+              - generic [ref=e1370]:
+                - generic [ref=e1374]: Novo u ponudi
+                - link "Dvosoban stan na 1. katu s pogledom na more!" [ref=e1375] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/dvosoban-stan-na-1-katu-s-pogledom-na-more1
+                  - img "Dvosoban stan na 1. katu s pogledom na more!" [ref=e1377]
+              - generic [ref=e1378]:
+                - generic [ref=e1380]:
+                  - generic [ref=e1381]:
+                    - link "Stan Peroj" [ref=e1382] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/dvosoban-stan-na-1-katu-s-pogledom-na-more1
+                    - generic [ref=e1383]:
+                      - term [ref=e1384]: ID Kod
+                      - definition [ref=e1385]: IS1521073
+                  - strong [ref=e1390]: 306.800€
+                - generic [ref=e1391]:
+                  - generic [ref=e1392]: Dvosoban stan na 1. katu s pogledom na more!
+                  - generic [ref=e1393]:
+                    - generic [ref=e1394]:
+                      - term [ref=e1395]: "Lokacija:"
+                      - definition [ref=e1396]: Peroj - Vodnjan
+                    - text: ": :"
+                    - generic [ref=e1397]:
+                      - term [ref=e1398]: "Vrsta nekretnine:"
+                      - definition [ref=e1399]: Stan
+                    - generic [ref=e1400]:
+                      - term [ref=e1401]: "Površina:"
+                      - definition [ref=e1402]:
+                        - text: 76,70 m
+                        - superscript [ref=e1403]: "2"
+                    - text: ": : : :"
+                    - generic [ref=e1404]:
+                      - term [ref=e1405]: "Transakcija:"
+                      - definition [ref=e1406]: Za prodaju
+                - generic [ref=e1408]:
+                  - list [ref=e1411]:
+                    - listitem [ref=e1412]:
+                      - link "" [ref=e1413] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e1415]:
+                    - listitem [ref=e1416]:
+                      - link "Filip Crnjac" [ref=e1417] [cursor=pointer]:
+                        - /url: "#"
+                        - generic:
+                          - img "Filip Crnjac"
+            - generic [ref=e1419]:
+              - generic [ref=e1420]:
+                - generic [ref=e1424]: Novo u ponudi
+                - link "Peroj - luksuzan 2soban stan na 2. katu s pogledom na more" [ref=e1425] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/peroj-luksuzan-2soban-stan-na-2-katu-s-pogledom-na-more1
+                  - img "Peroj - luksuzan 2soban stan na 2. katu s pogledom na more" [ref=e1427]
+              - generic [ref=e1428]:
+                - generic [ref=e1430]:
+                  - generic [ref=e1431]:
+                    - link "Stan Peroj" [ref=e1432] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/peroj-luksuzan-2soban-stan-na-2-katu-s-pogledom-na-more1
+                    - generic [ref=e1433]:
+                      - term [ref=e1434]: ID Kod
+                      - definition [ref=e1435]: IS1521070
+                  - strong [ref=e1440]: 335.600€
+                - generic [ref=e1441]:
+                  - generic [ref=e1442]: Peroj - luksuzan 2soban stan na 2. katu s pogledom na more
+                  - generic [ref=e1443]:
+                    - generic [ref=e1444]:
+                      - term [ref=e1445]: "Lokacija:"
+                      - definition [ref=e1446]: Peroj - Vodnjan
+                    - text: ": :"
+                    - generic [ref=e1447]:
+                      - term [ref=e1448]: "Vrsta nekretnine:"
+                      - definition [ref=e1449]: Stan
+                    - generic [ref=e1450]:
+                      - term [ref=e1451]: "Površina:"
+                      - definition [ref=e1452]:
+                        - text: 83,90 m
+                        - superscript [ref=e1453]: "2"
+                    - text: ": : : :"
+                    - generic [ref=e1454]:
+                      - term [ref=e1455]: "Transakcija:"
+                      - definition [ref=e1456]: Za prodaju
+                - generic [ref=e1458]:
+                  - list [ref=e1461]:
+                    - listitem [ref=e1462]:
+                      - link "" [ref=e1463] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e1465]:
+                    - listitem [ref=e1466]:
+                      - link "Filip Crnjac" [ref=e1467] [cursor=pointer]:
+                        - /url: "#"
+                        - generic:
+                          - img "Filip Crnjac"
+            - generic [ref=e1469]:
+              - generic [ref=e1470]:
+                - generic [ref=e1474]: Novo u ponudi
+                - link "Komforan dvosoban stan s pogledom na more, Peroj" [ref=e1475] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/komforan-dvosoban-stan-s-pogledom-na-more-peroj1
+                  - img "Komforan dvosoban stan s pogledom na more, Peroj" [ref=e1477]
+              - generic [ref=e1478]:
+                - generic [ref=e1480]:
+                  - generic [ref=e1481]:
+                    - link "Stan Peroj" [ref=e1482] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/komforan-dvosoban-stan-s-pogledom-na-more-peroj1
+                    - generic [ref=e1483]:
+                      - term [ref=e1484]: ID Kod
+                      - definition [ref=e1485]: IS1521071
+                  - strong [ref=e1490]: 358.000€
+                - generic [ref=e1491]:
+                  - generic [ref=e1492]: Komforan dvosoban stan s pogledom na more, Peroj
+                  - generic [ref=e1493]:
+                    - generic [ref=e1494]:
+                      - term [ref=e1495]: "Lokacija:"
+                      - definition [ref=e1496]: Peroj - Vodnjan
+                    - text: ": :"
+                    - generic [ref=e1497]:
+                      - term [ref=e1498]: "Vrsta nekretnine:"
+                      - definition [ref=e1499]: Stan
+                    - generic [ref=e1500]:
+                      - term [ref=e1501]: "Površina:"
+                      - definition [ref=e1502]:
+                        - text: 89,50 m
+                        - superscript [ref=e1503]: "2"
+                    - text: ": : : :"
+                    - generic [ref=e1504]:
+                      - term [ref=e1505]: "Transakcija:"
+                      - definition [ref=e1506]: Za prodaju
+                - generic [ref=e1508]:
+                  - list [ref=e1511]:
+                    - listitem [ref=e1512]:
+                      - link "" [ref=e1513] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e1515]:
+                    - listitem [ref=e1516]:
+                      - link "Filip Crnjac" [ref=e1517] [cursor=pointer]:
+                        - /url: "#"
+                        - generic:
+                          - img "Filip Crnjac"
+            - generic [ref=e1519]:
+              - generic [ref=e1520]:
+                - generic [ref=e1524]: Novo u ponudi
+                - link "Moderan dvosoban stan na prvom katu s pogledom na more" [ref=e1525] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/moderan-dvosoban-stan-na-prvom-katu-s-pogledom-na-more1
+                  - img "Moderan dvosoban stan na prvom katu s pogledom na more" [ref=e1527]
+              - generic [ref=e1528]:
+                - generic [ref=e1530]:
+                  - generic [ref=e1531]:
+                    - link "Stan Peroj" [ref=e1532] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/moderan-dvosoban-stan-na-prvom-katu-s-pogledom-na-more1
+                    - generic [ref=e1533]:
+                      - term [ref=e1534]: ID Kod
+                      - definition [ref=e1535]: IS1521068
+                  - strong [ref=e1540]: 335.600€
+                - generic [ref=e1541]:
+                  - generic [ref=e1542]: Moderan dvosoban stan na prvom katu s pogledom na more
+                  - generic [ref=e1543]:
+                    - generic [ref=e1544]:
+                      - term [ref=e1545]: "Lokacija:"
+                      - definition [ref=e1546]: Peroj - Vodnjan
+                    - text: ": :"
+                    - generic [ref=e1547]:
+                      - term [ref=e1548]: "Vrsta nekretnine:"
+                      - definition [ref=e1549]: Stan
+                    - generic [ref=e1550]:
+                      - term [ref=e1551]: "Površina:"
+                      - definition [ref=e1552]:
+                        - text: 83,90 m
+                        - superscript [ref=e1553]: "2"
+                    - text: ": : : :"
+                    - generic [ref=e1554]:
+                      - term [ref=e1555]: "Transakcija:"
+                      - definition [ref=e1556]: Za prodaju
+                - generic [ref=e1558]:
+                  - list [ref=e1561]:
+                    - listitem [ref=e1562]:
+                      - link "" [ref=e1563] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e1565]:
+                    - listitem [ref=e1566]:
+                      - link "Filip Crnjac" [ref=e1567] [cursor=pointer]:
+                        - /url: "#"
+                        - generic:
+                          - img "Filip Crnjac"
+            - generic [ref=e1569]:
+              - generic [ref=e1570]:
+                - generic [ref=e1574]: Novo u ponudi
+                - link "PEROJ - DVOSOBAN STAN 700 METARA OD MORA!" [ref=e1575] [cursor=pointer]:
+                  - /url: https://dogma-nekretnine.com/stan/peroj-dvosoban-stan-700-metara-od-mora1
+                  - img "PEROJ - DVOSOBAN STAN 700 METARA OD MORA!" [ref=e1577]
+              - generic [ref=e1578]:
+                - generic [ref=e1580]:
+                  - generic [ref=e1581]:
+                    - link "Stan Peroj" [ref=e1582] [cursor=pointer]:
+                      - /url: https://dogma-nekretnine.com/stan/peroj-dvosoban-stan-700-metara-od-mora1
+                    - generic [ref=e1583]:
+                      - term [ref=e1584]: ID Kod
+                      - definition [ref=e1585]: IS1521069
+                  - strong [ref=e1590]: 358.000€
+                - generic [ref=e1591]:
+                  - generic [ref=e1592]: PEROJ - DVOSOBAN STAN 700 METARA OD MORA!
+                  - generic [ref=e1593]:
+                    - generic [ref=e1594]:
+                      - term [ref=e1595]: "Lokacija:"
+                      - definition [ref=e1596]: Peroj - Vodnjan
+                    - text: ": :"
+                    - generic [ref=e1597]:
+                      - term [ref=e1598]: "Vrsta nekretnine:"
+                      - definition [ref=e1599]: Stan
+                    - generic [ref=e1600]:
+                      - term [ref=e1601]: "Površina:"
+                      - definition [ref=e1602]:
+                        - text: 89,50 m
+                        - superscript [ref=e1603]: "2"
+                    - text: ": : : :"
+                    - generic [ref=e1604]:
+                      - term [ref=e1605]: "Transakcija:"
+                      - definition [ref=e1606]: Za prodaju
+                - generic [ref=e1608]:
+                  - list [ref=e1611]:
+                    - listitem [ref=e1612]:
+                      - link "" [ref=e1613] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem: 
+                  - list [ref=e1615]:
+                    - listitem [ref=e1616]:
+                      - link "Filip Crnjac" [ref=e1617] [cursor=pointer]:
+                        - /url: "#"
+                        - generic:
+                          - img "Filip Crnjac"
+          - generic [ref=e1618]:
+            - text:  Ne možete pronaći ono što tražite?
+            - link "Spremite pretragu!" [ref=e1619] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e1621]:
+          - generic [ref=e1622]: "Prikazano: 1 - 24 od 5.792 oglas(a)"
+          - generic [ref=e1623]:
+            - text: "Stranice:"
+            - generic [ref=e1624]: "1"
+            - link "2" [ref=e1625] [cursor=pointer]:
+              - /url: https://dogma-nekretnine.com/prodaja/stanovi/svi-stanovi?page=1
+            - link "3" [ref=e1626] [cursor=pointer]:
+              - /url: https://dogma-nekretnine.com/prodaja/stanovi/svi-stanovi?page=2
+            - link "4" [ref=e1627] [cursor=pointer]:
+              - /url: https://dogma-nekretnine.com/prodaja/stanovi/svi-stanovi?page=3
+            - link "5" [ref=e1628] [cursor=pointer]:
+              - /url: https://dogma-nekretnine.com/prodaja/stanovi/svi-stanovi?page=4
+            - link "..." [ref=e1629] [cursor=pointer]:
+              - /url: https://dogma-nekretnine.com/prodaja/stanovi/svi-stanovi?page=5
+            - link "242" [ref=e1630] [cursor=pointer]:
+              - /url: https://dogma-nekretnine.com/prodaja/stanovi/svi-stanovi?page=241
+            - link "Sljedeća" [ref=e1631] [cursor=pointer]:
+              - /url: https://dogma-nekretnine.com/prodaja/stanovi/svi-stanovi?page=1
+    - contentinfo [ref=e1632]:
+      - generic [ref=e1633]:
+        - generic [ref=e1643]:
+          - link "Dream Dogma Real Estate Agency Magazine Pročitajte" [ref=e1646] [cursor=pointer]:
+            - /url: /o-nama/casopisi/dream-dogma-real-estate-agency-magazine
+            - generic [ref=e1651]:
+              - generic [ref=e1652]: Dream
+              - generic [ref=e1653]: Dogma Real Estate Agency Magazine
+              - generic [ref=e1654]: Pročitajte
+          - link "Prodajete nekretninu? Javite nam se" [ref=e1658] [cursor=pointer]:
+            - /url: https://dogma-nekretnine.com/o-nama/prodajte-nekretninu-brzo-i-efikasno
+            - generic [ref=e1663]:
+              - generic [ref=e1664]: Prodajete
+              - generic [ref=e1665]: nekretninu?
+              - generic [ref=e1666]: Javite nam se
+        - generic [ref=e1676]:
+          - generic [ref=e1677]:
+            - link "Dogma nekretnine" [ref=e1681] [cursor=pointer]:
+              - /url: https://dogma-nekretnine.com/
+              - img "Dogma nekretnine" [ref=e1682]
+            - generic [ref=e1686]:
+              - generic [ref=e1687]:
+                - text: Fiorella la Guardia 6
+                - text: 51 000 RIJEKA
+              - generic [ref=e1688]:
+                - text: "Tel./fax: +385 51 341 080"
+                - text: +385 51 341 081, +385 51 333 407
+              - generic [ref=e1689]:
+                - text: "E-mail:"
+                - link "info@dogma-nekretnine.com" [ref=e1690] [cursor=pointer]:
+                  - /url: "#"
+              - list [ref=e1692]:
+                - listitem [ref=e1693]:
+                  - link "" [ref=e1694] [cursor=pointer]:
+                    - /url: https://www.facebook.com/dogma.hr/
+                - listitem [ref=e1695]:
+                  - link "" [ref=e1696] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/dogmanekretnine
+                - listitem [ref=e1697]:
+                  - link "" [ref=e1698] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/dogma-nekretnine-d-o-o
+                - listitem [ref=e1699]:
+                  - link "" [ref=e1700] [cursor=pointer]:
+                    - /url: https://www.instagram.com/dogmarealestate/
+          - generic [ref=e1703]:
+            - heading "Dogma" [level=2] [ref=e1705]
+            - navigation "Lokalna navigacija" [ref=e1707]:
+              - list [ref=e1708]:
+                - listitem [ref=e1709]:
+                  - link "Dogma Istra" [ref=e1710] [cursor=pointer]:
+                    - /url: http://dogma-istra.com/
+                - listitem [ref=e1711]:
+                  - link "Dogma Opatija" [ref=e1712] [cursor=pointer]:
+                    - /url: http://dogma-opatija.com/
+                - listitem [ref=e1713]:
+                  - link "Dogma Zagreb" [ref=e1714] [cursor=pointer]:
+                    - /url: https://dogma-zagreb.com/
+                - listitem [ref=e1715]:
+                  - link "Dogma Krk" [ref=e1716] [cursor=pointer]:
+                    - /url: http://dogma-krk.com
+                - listitem [ref=e1717]:
+                  - link "Dogma Dalmacija" [ref=e1718] [cursor=pointer]:
+                    - /url: https://dogma-dalmacija.com/
+                - listitem [ref=e1719]:
+                  - link "Dogma Crikvenica" [ref=e1720] [cursor=pointer]:
+                    - /url: https://dogma-crikvenica.com/
+                - listitem [ref=e1721]:
+                  - link "Dogma Varaždin" [ref=e1722] [cursor=pointer]:
+                    - /url: https://dogma-varazdin.com/
+                - listitem [ref=e1723]:
+                  - link "Dogma exclusive" [ref=e1724] [cursor=pointer]:
+                    - /url: http://www.dogma-exclusive.com/
+          - generic [ref=e1727]:
+            - heading "Nekretnine Hrvatska" [level=2] [ref=e1729]
+            - navigation "Lokalna navigacija" [ref=e1731]:
+              - list [ref=e1732]:
+                - listitem [ref=e1733]:
+                  - link "Svi stanovi" [ref=e1734] [cursor=pointer]:
+                    - /url: https://dogma-nekretnine.com/prodaja/stanovi/svi-stanovi
+                - listitem [ref=e1735]:
+                  - link "Apartmani" [ref=e1736] [cursor=pointer]:
+                    - /url: https://dogma-nekretnine.com/prodaja/apartmani
+                - listitem [ref=e1737]:
+                  - link "Sve kuće" [ref=e1738] [cursor=pointer]:
+                    - /url: https://dogma-nekretnine.com/prodaja/kuce/sve-kuce
+                - listitem [ref=e1739]:
+                  - link "Ekskluzivne kuće" [ref=e1740] [cursor=pointer]:
+                    - /url: https://dogma-nekretnine.com/prodaja/kuce/ekskluzivne-kuce
+                - listitem [ref=e1741]:
+                  - link "Zemljišta" [ref=e1742] [cursor=pointer]:
+                    - /url: https://dogma-nekretnine.com/prodaja/zemljista
+                - listitem [ref=e1743]:
+                  - link "Poslovni prostori" [ref=e1744] [cursor=pointer]:
+                    - /url: https://dogma-nekretnine.com/prodaja/poslovni-prostori
+                - listitem [ref=e1745]:
+                  - link "Samo kod nas" [ref=e1746] [cursor=pointer]:
+                    - /url: https://dogma-nekretnine.com/prodaja/samo-kod-nas
+        - generic [ref=e1753]:
+          - generic [ref=e1756]:
+            - text: © 2023.
+            - link "Dogma nekretnine d.o.o." [ref=e1757] [cursor=pointer]:
+              - /url: https://dogma-nekretnine.com
+            - text: ", Sva prava pridržana"
+          - generic [ref=e1760]:
+            - link "Nekretnine1" [ref=e1761] [cursor=pointer]:
+              - /url: https://www.nekretnine1.hr
+            - text: "- program za agencije"
+  - generic [ref=e1762]:
+    - generic:
+      - link "Zatvori" [ref=e1764] [cursor=pointer]:
+        - /url: "#"
+      - generic [ref=e1769]:
+        - heading "Pretraživanje" [level=2] [ref=e1771]
+        - search [ref=e1773]:
+          - generic [ref=e1774]:
+            - link "Napredno pretraživanje" [ref=e1775] [cursor=pointer]:
+              - /url: "#"
+            - generic [ref=e1776]:
+              - generic [ref=e1777]:
+                - generic [ref=e1778]: "Transakcija:"
+                - list [ref=e1779]:
+                  - listitem [ref=e1780]:
+                    - text: 
+                    - textbox "Transakcija" [ref=e1781]: Za prodaju
+              - generic [ref=e1782]:
+                - generic [ref=e1783]: "Vrsta nekretnine:"
+                - list [ref=e1784]:
+                  - listitem [ref=e1785]:
+                    - text: 
+                    - textbox "Vrsta nekretnine" [ref=e1786]: Stan
+              - generic [ref=e1787]:
+                - generic [ref=e1788]: "Lokacija:"
+                - textbox "Lokacija" [ref=e1789]
+                - list:
+                  - listitem
+              - generic [ref=e1790]:
+                - generic [ref=e1791]: "Cijena:"
+                - generic [ref=e1792]:
+                  - textbox "od €" [ref=e1794]
+                  - textbox "do €" [ref=e1796]
+              - generic [ref=e1797]:
+                - generic [ref=e1798]: "Površina:"
+                - generic [ref=e1799]:
+                  - textbox "od m²" [ref=e1801]
+                  - textbox "do m²" [ref=e1803]
+              - generic [ref=e1804]:
+                - generic [ref=e1805]: "ID Kod:"
+                - textbox "ID Kod" [ref=e1806]
+            - button " Pretraživanje" [ref=e1808] [cursor=pointer]
+  - generic [ref=e1809]:
+    - link " Nazovite nas " [ref=e1810] [cursor=pointer]:
+      - /url: "#"
+      - text: 
+      - generic [ref=e1811]: Nazovite nas
+      - text: 
+    - generic [ref=e1812]:
+      - strong [ref=e1813]: Dogma nekretnine
+      - text: F. La Guardia 6
+      - text: 51 000 Rijeka - Croatia
+      - text: "Tel./fax:"
+      - link "+385 51 341 080" [ref=e1814] [cursor=pointer]:
+        - /url: tel:+38551341080
+      - link "+385 51 341 081" [ref=e1815] [cursor=pointer]:
+        - /url: tel:+38551341081
+      - link "+385 51 333 407" [ref=e1816] [cursor=pointer]:
+        - /url: tel:+38551333407
+  - generic [ref=e1817]:
+    - link "":
+      - /url: "#"
+    - strong [ref=e1819]: Stambeni krediti
+    - generic [ref=e1820]:
+      - strong [ref=e1821]: Dogma invest
+      - generic [ref=e1822]: Licencirani kreditni posrednik
+      - generic [ref=e1823]: Kupite nekretninu uz najpovoljnije uvjete financiranja
+      - text: "Tel:"
+      - link "051/321-086" [ref=e1824] [cursor=pointer]:
+        - /url: tel:+38551321086
+      - text: Korzo 35, Rijeka
+      - link "Saznajte više" [ref=e1825] [cursor=pointer]:
+        - /url: /usluge/krediti
+        - generic [ref=e1826]: Saznajte više

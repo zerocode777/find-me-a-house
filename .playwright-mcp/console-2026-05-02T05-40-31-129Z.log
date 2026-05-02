@@ -1,0 +1,13 @@
+[    1227ms] [WARNING] [GPT] PubAdsService.enableSingleRequest is deprecated, use googletag.setConfig({singleRequest: ...}) instead.
+https://goo.gle/gpt-message#170 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202604220101/pubads_impl.js?cb=31098170:18
+[    1228ms] [WARNING] [GPT] Slot.setCollapseEmptyDiv is deprecated, use Slot.setConfig({collapseDiv: ...}) instead.
+https://goo.gle/gpt-message#171 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202604220101/pubads_impl.js?cb=31098170:18
+[    1247ms] [WARNING] 3 is not a valid value for publisherSpecialPurposesIds @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.crozilla.com:1
+[    1247ms] [WARNING]  is not a valid value for uspDnsText @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.crozilla.com:1
+[    1270ms] [ERROR] Not signed in with the identity provider. @ https://www.crozilla.com/na_prodaju-stanovi/rijeka:0
+[    1270ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with AbortError: signal is aborted without reason @ https://accounts.google.com/gsi/client:85
+[    1270ms] [ERROR] Not signed in with the identity provider. @ https://www.crozilla.com/na_prodaju-stanovi/rijeka:0
+[    1394ms] [LOG] uspData set usp out of jurisiction value @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.crozilla.com:1
+[    1396ms] [LOG] Less than 30 minute have passed since the stored timestamp. @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.crozilla.com:1
+[    2016ms] [WARNING] listener not found @ https://d2xum1mt2y0nia.cloudfront.net/generated/46a1be2.js:1
+[    5344ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with NetworkError: Error retrieving a token. @ https://accounts.google.com/gsi/client:85

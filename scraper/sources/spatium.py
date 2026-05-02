@@ -9,14 +9,16 @@ from bs4 import BeautifulSoup
 from scraper.sources.base import SourceAdapter
 from shared.schema import RawListing, SourceSite
 
-BASE = "https://www.spatium-nekretnine.com"
+BASE = "https://spatium.hr"
 SEARCH_PATHS = [
-    "/ponuda/prodaja/stan",
-    "/ponuda/prodaja/kuca",
+    "/prodaja/stanovi",
+    "/prodaja/kuce",
 ]
-LISTING_ID_RE = re.compile(r"-(\d+)/?$")
-PRICE_RE = re.compile(r"([\d.,]+)\s*€")
-AREA_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*m²")
+# Spatium URLs lack a numeric ID — use the slug itself
+LISTING_ID_RE = re.compile(r"/(stan|kuca|nekretnina)/([^/?#]+)/?$")
+PRICE_RE = re.compile(r"(\d[\d.,]*)\s*(?:€|EUR)\b", re.IGNORECASE)
+AREA_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*m[²2]\b")
+IMAGE_HOST_RE = re.compile(r"https?://storage\.nekretnine1\.hr/sites/\d+/upload/listings/.+", re.IGNORECASE)
 
 
 class SpatiumAdapter(SourceAdapter):
@@ -36,7 +38,7 @@ class SpatiumAdapter(SourceAdapter):
             soup = BeautifulSoup(resp.text, "lxml")
             page_urls = [
                 urljoin(BASE, str(a["href"]))
-                for a in soup.select("a[href*='/ponuda/']")
+                for a in soup.select("a[href*='/stan/'], a[href*='/kuca/'], a[href*='/nekretnina/']")
                 if a.get("href")
             ]
             page_urls = list(dict.fromkeys(page_urls))
@@ -63,18 +65,31 @@ class SpatiumAdapter(SourceAdapter):
         area_m = AREA_RE.search(text)
         area_m2 = float(area_m.group(1).replace(",", ".")) if area_m else None
         listing_id_m = LISTING_ID_RE.search(url.rstrip("/"))
-        listing_id = listing_id_m.group(1) if listing_id_m else url
+        listing_id = listing_id_m.group(2) if listing_id_m else url
         # description
         desc_el = soup.select_one(".OglasDescription, .description, [data-testid='ad-description']")
         description = desc_el.get_text("\n", strip=True) if desc_el else None
-        # image URLs — filter to WordPress uploads only
+        # image URLs — Spatium hosts listings at storage.nekretnine1.hr
         image_urls: list[str] = []
+        seen: set[str] = set()
+        og_img = soup.select_one("meta[property='og:image']")
+        if og_img:
+            content = og_img.get("content")
+            if content:
+                src = str(content)
+                if IMAGE_HOST_RE.match(src):
+                    image_urls.append(src)
+                    seen.add(src)
         for img in soup.select("img"):
-            src = img.get("src") or img.get("data-src")
-            if src and isinstance(src, str) and src.startswith("http") and (
-                "/wp-content/" in src or "/uploads/" in src
-            ):
-                image_urls.append(src)
+            for attr in ("src", "data-src"):
+                raw = img.get(attr)
+                if not raw:
+                    continue
+                src = str(raw)
+                if IMAGE_HOST_RE.match(src) and src not in seen:
+                    seen.add(src)
+                    image_urls.append(src)
+                    break
         # detail dl/dt mapping
         details: dict[str, str] = {}
         for dt in soup.select("dt"):

@@ -1,4 +1,4 @@
-"""Index Oglasi adapter (oglasi.index.hr)."""
+"""Index Oglasi adapter (www.index.hr/oglasi)."""
 from __future__ import annotations
 
 import re
@@ -9,16 +9,15 @@ from bs4 import BeautifulSoup
 from scraper.sources.base import SourceAdapter
 from shared.schema import RawListing, SourceSite
 
-BASE = "https://oglasi.index.hr"
+BASE = "https://www.index.hr"
 SEARCH_PATHS = [
-    "/oglasi/nekretnine/prodaja-stanova/lokacija-rijeka",
-    "/oglasi/nekretnine/prodaja-kuca/lokacija-rijeka",
-    "/oglasi/nekretnine/prodaja-stanova/lokacija-primorsko-goranska-zupanija",
-    "/oglasi/nekretnine/prodaja-kuca/lokacija-primorsko-goranska-zupanija",
+    "/oglasi/nekretnine/prodaja-stanova",
+    "/oglasi/nekretnine/prodaja-kuca",
 ]
-LISTING_ID_RE = re.compile(r"/(\d+)/?$")
+LISTING_ID_RE = re.compile(r"/(\d{6,})/?$")
 PRICE_RE = re.compile(r"([\d.,]+)\s*€")
-AREA_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*m²")
+AREA_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*m[²2]\b")
+INDEX_IMAGE_RE = re.compile(r"https?://www\.index\.hr/oglasi/api/image/.+\.jpg", re.IGNORECASE)
 
 
 class IndexOglasiAdapter(SourceAdapter):
@@ -69,12 +68,28 @@ class IndexOglasiAdapter(SourceAdapter):
         # description
         desc_el = soup.select_one(".OglasDescription, .description, [data-testid='ad-description']")
         description = desc_el.get_text("\n", strip=True) if desc_el else None
-        # image URLs — match /upload/photo/ pattern used by oglasi.index.hr
+        # image URLs — Index Oglasi is a SPA; only og:image is reliably present in HTML
         image_urls: list[str] = []
+        seen: set[str] = set()
+        og_img = soup.select_one("meta[property='og:image']")
+        if og_img:
+            content = og_img.get("content")
+            if content:
+                src = str(content)
+                if INDEX_IMAGE_RE.match(src):
+                    image_urls.append(src)
+                    seen.add(src)
+        # also any inline imgs that happen to be present
         for img in soup.select("img"):
-            src = img.get("src") or img.get("data-src")
-            if src and isinstance(src, str) and src.startswith("http") and "/upload/photo" in src:
-                image_urls.append(src)
+            for attr in ("src", "data-src"):
+                raw = img.get(attr)
+                if not raw:
+                    continue
+                src = str(raw)
+                if INDEX_IMAGE_RE.match(src) and src not in seen:
+                    seen.add(src)
+                    image_urls.append(src)
+                    break
         # detail dl/dt mapping
         details: dict[str, str] = {}
         for dt in soup.select("dt"):

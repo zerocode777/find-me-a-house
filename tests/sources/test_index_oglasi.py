@@ -14,7 +14,7 @@ def _read(name: str) -> str:
 def test_index_oglasi_parse_extracts_core_fields():
     html = _read("listing_page.html")
     adapter = IndexOglasiAdapter(client=PoliteClient())
-    listing = adapter.parse(html, "https://oglasi.index.hr/oglasi/nekretnine/stan-rijeka/12345")
+    listing = adapter.parse(html, "https://www.index.hr/oglasi/nekretnine/prodaja-stanova/oglas/stan-pescenica-zitnjak-ferenscica-60m2-2-sobni/7356608")
     assert listing.source_site == SourceSite.INDEX_OGLASI
     assert listing.title
     assert listing.price_eur is not None and listing.price_eur > 0
