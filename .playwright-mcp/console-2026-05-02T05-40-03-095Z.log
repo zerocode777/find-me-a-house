@@ -1,8 +1,0 @@
-[    1914ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.crozilla.com/prodaja-stanova/rijeka/:0
-[    2251ms] [WARNING] [GPT] PubAdsService.enableSingleRequest is deprecated, use googletag.setConfig({singleRequest: ...}) instead.
-https://goo.gle/gpt-message#170 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202604220101/pubads_impl.js?cb=31098170:18
-[    2309ms] [WARNING] 3 is not a valid value for publisherSpecialPurposesIds @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.crozilla.com:1
-[    2309ms] [WARNING]  is not a valid value for uspDnsText @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.crozilla.com:1
-[    2362ms] [LOG] uspData set usp out of jurisiction value @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.crozilla.com:1
-[    2369ms] [LOG] Visit event sent successfully. @ https://cmp.inmobi.com/tcfv2/cmp2.js?referer=www.crozilla.com:1
-[    2508ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://block-ads.orangeclickmedia.com/crozilla.com/begone.txt:0
