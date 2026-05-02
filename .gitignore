@@ -19,6 +19,7 @@ build/
 node_modules/
 dashboard/web/dist/
 dashboard/web/.vite/
+dashboard/web/tsconfig.tsbuildinfo
 
 # App data (local only — never commit)
 data/findmeahouse.db
