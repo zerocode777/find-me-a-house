@@ -14,6 +14,7 @@ from sqlalchemy.orm import sessionmaker
 from scraper import server as scrape_server
 from scraper.http_client import PoliteClient
 from scraper.pipeline import PipelineConfig, ScraperPipeline
+from scraper.playwright_client import PlaywrightClient
 from scraper.sources.base import SourceAdapter
 from scraper.sources.burza import BurzaAdapter
 from scraper.sources.crozilla import CrozillaAdapter
@@ -29,21 +30,34 @@ from shared.schema import SourceSite
 
 log = structlog.get_logger()
 
-ADAPTER_CLASSES: list[type[SourceAdapter]] = [
+# Adapters split by fetcher requirement. Sites with bot detection (Cloudflare,
+# ShieldSquare) or SPA-rendered listings need a real headless browser.
+HTTPX_ADAPTER_CLASSES: list[type[SourceAdapter]] = [
+    DuxAdapter,
+    DogmaAdapter,
+    SpatiumAdapter,
+]
+PLAYWRIGHT_ADAPTER_CLASSES: list[type[SourceAdapter]] = [
     NjuskaloAdapter,
     IndexOglasiAdapter,
     CrozillaAdapter,
     PlaviOglasnikAdapter,
     BurzaAdapter,
     NekretnineHrAdapter,
-    SpatiumAdapter,
-    DuxAdapter,
-    DogmaAdapter,
 ]
+ADAPTER_CLASSES: list[type[SourceAdapter]] = HTTPX_ADAPTER_CLASSES + PLAYWRIGHT_ADAPTER_CLASSES
 
 
-def _build_adapters(client: PoliteClient, only: SourceSite | None) -> list[SourceAdapter]:
-    adapters: list[SourceAdapter] = [cls(client=client) for cls in ADAPTER_CLASSES]
+def _build_adapters(
+    httpx_client: PoliteClient,
+    playwright_client: PlaywrightClient,
+    only: SourceSite | None,
+) -> list[SourceAdapter]:
+    adapters: list[SourceAdapter] = []
+    for cls in HTTPX_ADAPTER_CLASSES:
+        adapters.append(cls(client=httpx_client))
+    for cls in PLAYWRIGHT_ADAPTER_CLASSES:
+        adapters.append(cls(client=playwright_client))  # type: ignore[arg-type]
     if only:
         adapters = [a for a in adapters if a.site_id == only]
     return adapters
@@ -55,12 +69,17 @@ def _build_pipeline(only: SourceSite | None = None) -> ScraperPipeline:
     Path(db_path).parent.mkdir(parents=True, exist_ok=True)
     engine = init_db(f"sqlite:///{db_path}")
     Session = sessionmaker(bind=engine)  # noqa: N806
-    client = PoliteClient()
+    httpx_client = PoliteClient()
+    playwright_client = PlaywrightClient()
     config = PipelineConfig(
         images_dir=Path(os.environ.get("IMAGES_DIR", "data/images")),
         geocode_cache_path=Path(os.environ.get("GEOCODE_CACHE_PATH", "data/geocode_cache.json")),
     )
-    return ScraperPipeline(adapters=_build_adapters(client, only), session_factory=Session, config=config)
+    return ScraperPipeline(
+        adapters=_build_adapters(httpx_client, playwright_client, only),
+        session_factory=Session,
+        config=config,
+    )
 
 
 async def _run_once(only: SourceSite | None) -> None:

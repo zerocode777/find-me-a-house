@@ -50,14 +50,49 @@ class ScraperPipeline:
         )
 
     async def run_all(self) -> None:
+        if not self.adapters:
+            return
+        # Each adapter declares its own client (PoliteClient or PlaywrightClient).
+        # We open every UNIQUE client object once for the whole run, share the
+        # entered version across adapters that use it, and close them all at the
+        # end. AsyncMock clients (used in tests) silently no-op.
+        unique_clients: list[object] = []
+        seen: set[int] = set()
         for adapter in self.adapters:
-            try:
-                await self._run_adapter(adapter)
-            except Exception as exc:
-                # _run_adapter normally records its own failure; this only fires
-                # if something escaped its inner handlers (e.g. session_factory).
-                log.error("adapter_top_level_failed", site=adapter.site_id.value, error=str(exc))
-                self._record_failure(adapter, str(exc), traceback.format_exc())
+            cid = id(adapter.client)
+            if cid not in seen:
+                seen.add(cid)
+                unique_clients.append(adapter.client)
+
+        opened: list[object] = []
+        try:
+            for client in unique_clients:
+                try:
+                    entered = await client.__aenter__()  # type: ignore[attr-defined]
+                except (AttributeError, TypeError):
+                    continue
+                opened.append(client)
+                # Re-point every adapter using this client to the entered version
+                for adapter in self.adapters:
+                    if id(adapter.client) == id(client):
+                        adapter.client = entered  # type: ignore[assignment]
+
+            for adapter in self.adapters:
+                try:
+                    await self._run_adapter(adapter)
+                except Exception as exc:
+                    log.error(
+                        "adapter_top_level_failed",
+                        site=adapter.site_id.value,
+                        error=str(exc),
+                    )
+                    self._record_failure(adapter, str(exc), traceback.format_exc())
+        finally:
+            for client in opened:
+                try:
+                    await client.__aexit__(None, None, None)  # type: ignore[attr-defined]
+                except Exception as exc:
+                    log.warning("client_close_failed", error=str(exc))
 
     async def _run_adapter(self, adapter: SourceAdapter) -> None:
         session = self.session_factory()
