@@ -1,6 +1,7 @@
 """Scraper pipeline orchestrator: adapter -> normalize -> dedup -> images -> DB."""
 from __future__ import annotations
 
+import re
 import traceback
 from collections.abc import Callable
 from dataclasses import dataclass
@@ -8,6 +9,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 import structlog
+import yaml
 from sqlalchemy.orm import Session
 
 from scraper.dedup import attach_or_create
@@ -15,9 +17,46 @@ from scraper.images import ImageFetcher
 from scraper.normalize import Normalizer
 from scraper.sources.base import SourceAdapter
 from shared.db import ScrapeRun
-from shared.schema import ScrapeStatus
+from shared.schema import RawListing, ScrapeStatus
 
 log = structlog.get_logger()
+
+# Hard region + sale filters applied at the pipeline level. Each adapter's
+# search URL is national (the sites don't always offer a clean PGZ-only filter
+# at the URL layer), so we drop everything outside the whitelist before write.
+_REFERENCE_DIR = Path(__file__).parent / "reference"
+
+
+def _load_pgz_municipalities() -> set[str]:
+    data = yaml.safe_load((_REFERENCE_DIR / "municipalities.yaml").read_text(encoding="utf-8"))
+    names: set[str] = set()
+    for n in data.get("priority", []):
+        names.add(n.lower())
+    for n in data.get("others", []):
+        names.add(n.lower())
+    return names
+
+
+PGZ_NAMES = _load_pgz_municipalities()
+
+# Patterns that mean "this is a rental listing" — we only want prodaja (sale).
+NAJAM_PATTERN = re.compile(
+    r"\b(najam|iznajml|za najam|rent|na najam|long[- ]?term)\b",
+    re.IGNORECASE,
+)
+
+
+def _is_pgz(municipality: str | None) -> bool:
+    if not municipality:
+        return False
+    return municipality.lower() in PGZ_NAMES
+
+
+def _is_najam(raw: RawListing) -> bool:
+    haystack = " ".join(
+        s for s in (raw.title, raw.description, raw.source_url) if s
+    )
+    return bool(NAJAM_PATTERN.search(haystack))
 
 
 @dataclass
@@ -116,7 +155,19 @@ class ScraperPipeline:
                 for listing_url in listing_urls:
                     try:
                         raw = await adapter.fetch_listing(listing_url)
+                        # Drop rentals — spec says buy-only.
+                        if _is_najam(raw):
+                            log.debug("listing_skipped_najam", url=listing_url)
+                            continue
                         canon = self.normalizer.normalize(raw)
+                        # Drop listings outside Primorsko-goranska zupanija.
+                        if not _is_pgz(canon.municipality):
+                            log.debug(
+                                "listing_skipped_outside_pgz",
+                                url=listing_url,
+                                municipality=canon.municipality,
+                            )
+                            continue
                         result = attach_or_create(session, canon, raw)
                         session.flush()
                         if raw.image_urls:
