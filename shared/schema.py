@@ -14,10 +14,13 @@ class SourceSite(StrEnum):
     CROZILLA = "crozilla"
     PLAVI_OGLASNIK = "plavi_oglasnik"
     BURZA = "burza"
+    BURZA_OGLASI = "burza_oglasi"
     NEKRETNINE_HR = "nekretnine_hr"
+    SVEHRNEKRETNINE = "svehrnekretnine"
     SPATIUM = "spatium"
     DUX = "dux"
     DOGMA = "dogma"
+    KVADRATKO = "kvadratko"
 
 
 class PropertyType(StrEnum):
@@ -131,6 +134,7 @@ class Listing(BaseModel):
     id: str | None = None  # UUID, set by DB layer
     title: str
     description: str | None = None
+    source_url: str | None = None  # Primary source URL
     price_eur: int
     area_m2: float
     lot_m2: float | None = None
@@ -178,6 +182,8 @@ class Filter(BaseModel):
     # location
     municipalities: list[str] = Field(default_factory=list)
     neighborhoods: list[str] = Field(default_factory=list)
+    # source sites
+    source_sites: list[SourceSite] = Field(default_factory=list)
     # building & condition
     year_built_min: int | None = None
     year_built_max: int | None = None

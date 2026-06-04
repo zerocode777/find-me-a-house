@@ -108,3 +108,17 @@ export const LISTED_BY = [
   { value: "private", label: "Privatno" },
   { value: "agency", label: "Agencija" },
 ] as const;
+
+export const SOURCES = [
+  { value: "njuskalo", label: "Njuskalo" },
+  { value: "index_oglasi", label: "Index Oglasi" },
+  { value: "nekretnine_hr", label: "Nekretnine.hr" },
+  { value: "burza", label: "Burza Nekretnina" },
+  { value: "burza_oglasi", label: "Burza Oglasi" },
+  { value: "svehrnekretnine", label: "SveHrNekretnine" },
+  { value: "plavi_oglasnik", label: "Plavi Oglasnik" },
+  { value: "spatium", label: "Spatium" },
+  { value: "dogma", label: "Dogma Nekretnine" },
+  { value: "dux", label: "Dux Nekretnine" },
+  { value: "kvadratko", label: "Kvadratko" },
+] as const;
