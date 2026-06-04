@@ -6,10 +6,13 @@ export type SourceSite =
   | "crozilla"
   | "plavi_oglasnik"
   | "burza"
+  | "burza_oglasi"
   | "nekretnine_hr"
+  | "svehrnekretnine"
   | "spatium"
   | "dux"
-  | "dogma";
+  | "dogma"
+  | "kvadratko";
 
 export type PropertyType =
   | "apartment"
@@ -55,6 +58,7 @@ export type ScrapeStatus = "running" | "success" | "partial" | "failed";
 export interface ListingCard {
   id: string;
   title: string;
+  source_url: string;
   price_eur: number;
   price_drop_eur: number | null;
   area_m2: number;
@@ -69,6 +73,7 @@ export interface ListingCard {
   listed_by: ListedBy;
   agency_name: string | null;
   source_sites: SourceSite[];
+  sources: SourceRef[];
   is_favorited: boolean;
   is_contacted: boolean;
   is_rejected: boolean;
@@ -89,7 +94,6 @@ export interface ListingDetail extends ListingCard {
   last_seen_at: string | null;
   status: string;
   notes: string | null;
-  sources: SourceRef[];
   images: ImageRef[];
   price_history: PricePoint[];
 }
@@ -126,6 +130,7 @@ export interface Filter {
   bedrooms_max?: number | null;
   municipalities?: string[];
   neighborhoods?: string[];
+  source_sites?: SourceSite[];
   year_built_min?: number | null;
   year_built_max?: number | null;
   conditions?: Condition[];
