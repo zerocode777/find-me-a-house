@@ -5,7 +5,7 @@ from __future__ import annotations
 import re
 from urllib.parse import urljoin
 
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, Tag
 
 from scraper.sources.base import SourceAdapter
 from shared.schema import RawListing, SourceSite
@@ -48,6 +48,21 @@ def _parse_area(text: str) -> float | None:
         return float(raw)
     except ValueError:
         return None
+
+
+def _extract_price(title_el: Tag | None) -> int | None:
+    """Extract price in EUR from the sibling div of the title element."""
+    if not title_el:
+        return None
+    price_container = title_el.find_next_sibling()
+    if not price_container:
+        return None
+    price_text = price_container.get_text(" ", strip=True)
+    m = PRICE_RE.match(price_text.strip())
+    if not m:
+        return None
+    num = m.group(1).replace(" ", "").replace(".", "").replace(",", "")
+    return int(num) if num.isdigit() else None
 
 
 class KvadratkoAdapter(SourceAdapter):
@@ -98,16 +113,7 @@ class KvadratkoAdapter(SourceAdapter):
         title = title_el.get_text(strip=True) if title_el else "Untitled"
 
         # Price: sibling div of h1 contains "243 000 € 4 498 €/m²"
-        price_eur: int | None = None
-        if title_el:
-            price_container = title_el.find_next_sibling()
-            if price_container:
-                price_text = price_container.get_text(" ", strip=True)
-                m = PRICE_RE.match(price_text.strip())
-                if m:
-                    num = m.group(1).replace(" ", "").replace(".", "").replace(",", "")
-                    if num.isdigit():
-                        price_eur = int(num)
+        price_eur = _extract_price(title_el)
 
         # Listing ID from URL
         id_m = LISTING_ID_RE.search(url)
