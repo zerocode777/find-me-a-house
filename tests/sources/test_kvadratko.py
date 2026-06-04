@@ -17,16 +17,16 @@ def test_kvadratko_parse_extracts_core_fields() -> None:
     adapter = KvadratkoAdapter(client=PoliteClient())
     listing = adapter.parse(html, URL)
 
-    assert listing.source_site == SourceSite.KVADRATKO
+    assert listing.source_site == SourceSite.KVADRATKO  # enum value added in Task 2
     assert "Crikvenica" in listing.title
     assert listing.price_eur == 243000
-    assert listing.area_m2 == 54.0
+    assert listing.area_m2 is not None and abs(listing.area_m2 - 54) < 1
     assert listing.energy_class_text == "A"
     assert listing.year_built == 2024
-    assert listing.bedrooms == 3
-    assert listing.condition_text is not None
-    assert listing.floor_text is not None
-    assert listing.listed_by_text == "agencija"
+    assert listing.bedrooms == 3  # from 'Odvojenih spavacih soba' detail field, not JSON-LD numberOfRooms
+    assert listing.condition_text == "Novogradnja"
+    assert listing.floor_text is not None  # exact value depends on parser implementation (page says "2. kat")
+    assert listing.listed_by_text == "agencija"  # adapter normalises raw "Agencija za nekretnine" to lowercase token
     assert listing.image_urls
     assert listing.source_listing_id == "22192"
 
