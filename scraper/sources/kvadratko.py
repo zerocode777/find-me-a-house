@@ -18,7 +18,7 @@ SEARCH_PATHS = [
     "/hr/prodaja/poslovni-prostor/primorsko-goranska",
 ]
 LISTING_ID_RE = re.compile(r"/o/(\d+)/")
-PRICE_RE = re.compile(r"([\d][\d\s]*\d)\s*€")
+PRICE_RE = re.compile(r"([\d][\d\s.]*\d)\s*€")
 AREA_RE = re.compile(r"([\d.,]+)\s*m")
 IMAGE_ID_RE = re.compile(r"/(ext-[a-f0-9]+)-\d+\.")
 
