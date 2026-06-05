@@ -17,15 +17,19 @@ from scraper.pipeline import PipelineConfig, ScraperPipeline
 from scraper.playwright_client import PlaywrightClient
 from scraper.sources.base import SourceAdapter
 from scraper.sources.burza import BurzaAdapter
+from scraper.sources.burza_oglasi import BurzaOglasiAdapter
 from scraper.sources.crozilla import CrozillaAdapter
 from scraper.sources.dogma import DogmaAdapter
 from scraper.sources.dux import DuxAdapter
 from scraper.sources.index_oglasi import IndexOglasiAdapter
+from scraper.sources.kvadratko import KvadratkoAdapter
 from scraper.sources.nekretnine_hr import NekretnineHrAdapter
 from scraper.sources.njuskalo import NjuskaloAdapter
 from scraper.sources.plavi_oglasnik import PlaviOglasnikAdapter
 from scraper.sources.spatium import SpatiumAdapter
+from scraper.sources.svehrnekretnine import SveHrNekretnineAdapter
 from shared.db import init_db
+from shared.logging import setup_logging
 from shared.schema import SourceSite
 
 log = structlog.get_logger()
@@ -33,17 +37,20 @@ log = structlog.get_logger()
 # Adapters split by fetcher requirement. Sites with bot detection (Cloudflare,
 # ShieldSquare) or SPA-rendered listings need a real headless browser.
 HTTPX_ADAPTER_CLASSES: list[type[SourceAdapter]] = [
+    CrozillaAdapter,
     DuxAdapter,
     DogmaAdapter,
     SpatiumAdapter,
+    KvadratkoAdapter,
 ]
 PLAYWRIGHT_ADAPTER_CLASSES: list[type[SourceAdapter]] = [
     NjuskaloAdapter,
     IndexOglasiAdapter,
-    CrozillaAdapter,
     PlaviOglasnikAdapter,
     BurzaAdapter,
+    BurzaOglasiAdapter,
     NekretnineHrAdapter,
+    SveHrNekretnineAdapter,
 ]
 ADAPTER_CLASSES: list[type[SourceAdapter]] = HTTPX_ADAPTER_CLASSES + PLAYWRIGHT_ADAPTER_CLASSES
 
@@ -107,6 +114,11 @@ def main() -> None:
     parser.add_argument("--dry-run", action="store_true", help="no DB writes (not yet implemented)")
     parser.add_argument("--repair", action="store_true", help="re-normalize from stored raw_data")
     args = parser.parse_args()
+
+    load_dotenv()
+    log_dir = Path(os.environ.get("LOGS_DIR", "data/logs"))
+    log_level = os.environ.get("LOG_LEVEL", "INFO")
+    setup_logging("scraper", log_dir, level=log_level)
 
     only = SourceSite(args.source) if args.source else None
 
